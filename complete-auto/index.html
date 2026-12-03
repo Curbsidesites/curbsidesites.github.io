@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Complete Auto Repair Center — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#14213d;--accent:#e85d04;--soft:#ffd6a5;--bg:#f6f4ef;--ink:#1b1d1f;--muted:#5f656b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit}.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 12px}.demo-bar b{color:var(--soft)}
+header{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:"DM Serif Display",serif;font-size:22px;text-decoration:none}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}.nav ul a{text-decoration:none;opacity:.85}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px;border:0;cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.7)}.btn.dark{background:var(--dark)}
+.hero{background:linear-gradient(120deg,var(--dark) 30%,rgba(0,0,0,.55)),repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 18px,transparent 18px 36px),var(--dark);color:#fff;padding:90px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px}
+.hero h1{font-size:clamp(40px,6vw,64px);margin:18px 0}.hero p{font-size:18px;opacity:.9;max-width:560px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.card{background:#fff;color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.card h3{font-size:24px;margin-bottom:6px}.card p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.card input,.card select{width:100%;padding:11px 12px;border:1px solid #d8d4ca;border-radius:9px;font:inherit;margin-bottom:10px;background:#faf8f3}.card .btn{width:100%}
+.strip{background:var(--soft)}.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:16px;padding:22px 20px;font-weight:700;font-size:15px;color:var(--dark)}
+section{padding:80px 0}.eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(32px,4.4vw,46px);margin:8px 0 12px;color:var(--dark)}.lead{color:var(--muted);font-size:18px;max-width:640px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:38px}
+.svc div{background:#fff;border-radius:16px;padding:26px;border:1px solid #e7e2d7}.svc h3{font-size:22px;color:var(--dark);margin-bottom:6px}.svc p{color:var(--muted);font-size:15px}
+.why{background:var(--dark);color:#fff}.why h2{color:#fff}.why .lead{color:rgba(255,255,255,.75)}
+.pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:34px}
+.pts div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px}
+.pts b{font-family:"DM Serif Display",serif;font-weight:400;font-size:22px;color:var(--soft);display:block;margin-bottom:6px}.pts p{font-size:14px;opacity:.85}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:36px}
+.quotes div{background:#fff;border-left:4px solid var(--accent);border-radius:0 14px 14px 0;padding:24px}
+.quotes .s{color:#e0a000;letter-spacing:2px}.quotes p{font-family:"DM Serif Display",serif;font-size:21px;margin:8px 0;color:var(--dark)}.quotes small{color:var(--muted)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}.info div{background:#fff;border-radius:16px;padding:26px;border:1px solid #e7e2d7}
+.info h3{font-size:22px;color:var(--dark);margin-bottom:10px}.info li{list-style:none;padding:4px 0;border-bottom:1px dashed #e6e1d6;font-size:15px}
+.cta{background:var(--accent);color:#fff;text-align:center;padding:70px 0}.cta h2{color:#fff}.cta p{font-size:18px;margin-bottom:24px;opacity:.92}
+footer{background:#111;color:#aaa;padding:36px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.nav ul,.nav>.btn{display:none}.hero-grid,.info{grid-template-columns:1fr}section{padding:60px 0}
+.callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12)}.callbar a{flex:1;text-align:center}body{padding-bottom:70px}}
+</style></head><body>
+<div class="demo-bar"><b>Concept preview</b> made for Complete Auto Repair Center by Curbside Sites. This is not an official website, and nothing on this page is live.</div>
+<header><div class="wrap nav"><a class="logo" href="#top">Complete Auto Repair</a>
+<ul><li><a href="#services">Services</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit us</a></li></ul>
+<a class="btn" href="tel:+18624068360">(862) 406-8360</a></div></header>
+<section class="hero" id="top"><div class="wrap hero-grid"><div>
+<span class="tag">Nutley · Belleville · Bloomfield · Clifton</span><h1>Honest repairs from a mechanic Nutley trusts.</h1><p>Brakes, tires, diagnostics and everyday maintenance. Felix explains exactly what&#x27;s wrong and never sells you work your car doesn&#x27;t need.</p>
+<div class="ctas"><a class="btn" href="#quote">Book a repair</a><a class="btn ghost" href="tel:+18624068360">Call (862) 406-8360</a></div></div>
+<form class="card" id="quote" onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<h3>Book a repair</h3><p>Tell us what&#x27;s going on and we&#x27;ll call you back to schedule.</p><input placeholder="Your name"><input placeholder="Phone number">
+<select><option>Brakes</option><option>Tires / flat repair</option><option>Check engine light</option><option>Oil change &amp; maintenance</option><option>Something else</option></select><button class="btn" type="submit">Request appointment</button></form></div></section>
+<div class="strip"><div class="wrap"><span>✓ 4.9★ on Google</span><span>✓ Open 6 days a week</span><span>✓ Fair, upfront pricing</span><span>✓ Walk-ins for flats</span></div></div>
+<section id="services"><div class="wrap"><div class="eyebrow">What we do</div><h2>Everything your car needs, under one roof</h2><p class="lead">From a nail in your tire to a full brake job, we take care of all of it.</p><div class="svc"><div><h3>Brakes</h3><p>Pads, rotors and full brake service, with a clear explanation before any work starts.</p></div><div><h3>Tires &amp; flats</h3><p>Flat repairs, tire replacement and balancing, usually done while you wait.</p></div><div><h3>Diagnostics</h3><p>We find what&#x27;s behind the check engine light, warning lights and strange noises.</p></div><div><h3>Maintenance</h3><p>Oil changes and scheduled service to keep your car on the road longer.</p></div></div></div></section>
+<section class="why"><div class="wrap"><div class="eyebrow" style="color:var(--soft)">Why customers come back</div><h2>No upselling. Just straight answers.</h2><div class="pts"><div><b>Honest advice</b><p>We tell you what needs doing now and what can wait.</p></div><div><b>Fast turnaround</b><p>Most jobs are done the same day.</p></div><div><b>Fair prices</b><p>You get the price before we start, with no surprises.</p></div></div></div></section>
+<section id="reviews"><div class="wrap"><div class="eyebrow">Reviews</div><h2>4.9★ on Google</h2>
+<p class="lead">These are short excerpts from public Google reviews. The live site would pull in your latest reviews automatically.</p><div class="quotes"><div><span class="s">★★★★★</span><p>“Felix is always friendly, professional, and incredibly helpful.”</p><small>Google review</small></div><div><span class="s">★★★★★</span><p>“Never tries to sell you work that your car doesn&#x27;t actually need.”</p><small>Google review</small></div><div><span class="s">★★★★★</span><p>“They&#x27;re our go to place for everything with our vehicles.”</p><small>Google review</small></div></div></div></section>
+<section id="visit" style="padding-top:0"><div class="wrap"><div class="eyebrow">Visit us</div><h2>Find us on Washington Ave</h2>
+<div class="info"><div><h3>Contact</h3><ul><li>📞 <a href="tel:+18624068360">(862) 406-8360</a></li><li>📍 577 Washington Ave, Nutley, NJ 07110</li></ul></div><div><h3>Hours</h3><ul><li>Mon–Fri: 8:00 AM – 6:30 PM</li><li>Saturday: 8:00 AM – 5:00 PM</li><li>Sunday: Closed</li></ul></div></div></div></section>
+<section class="cta"><div class="wrap"><h2>Car trouble? Call Felix.</h2><p>Same-day service on most repairs.</p><a class="btn dark" href="tel:+18624068360">Call (862) 406-8360</a></div></section>
+<footer><div class="wrap"><div><b style="color:#fff">Complete Auto Repair Center</b><br>577 Washington Ave, Nutley, NJ 07110</div><div>Concept preview · Not an official site · Built by Curbside Sites</div></div></footer>
+<div class="callbar"><a class="btn dark" href="tel:+18624068360">📞 Call</a><a class="btn" href="#quote">Book</a></div>
+</body></html>
