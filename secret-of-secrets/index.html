@@ -52,6 +52,8 @@ nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;
 .sizes button{padding:12px 0}
 .sizes button:disabled{color:#555;text-decoration:line-through;cursor:not-allowed}
 .btn{display:block;width:100%;background:var(--red);color:#fff;border:0;padding:16px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-top:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.two .btn{margin-top:0}
+.btn.alt{background:#fff;color:#000}
 .close{background:none;border:0;color:#999;font:inherit;width:100%;padding:12px;cursor:pointer}
 .fine{font-size:12px;color:#777;margin-top:10px}
 .store{background:var(--concrete);color:#000;padding:56px 18px}
@@ -66,9 +68,9 @@ footer{padding:26px 18px;color:#888;font-size:13px;display:flex;justify-content:
 @media(max-width:700px){.store .w{grid-template-columns:1fr}.feed{grid-template-columns:1fr}}
 </style></head><body>
 <div class="demo-bar">Concept preview made for SECRET Of Secrets Clothing by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
-<nav><a class="logo" href="#">SECRET</a><button class="bag" aria-live="polite">Bag <b id="count">0</b></button></nav>
+<nav><a class="logo" href="#">SECRET</a><button class="bag" aria-live="polite">Cart <b id="count">0</b></button></nav>
 <header class="hero"><img src="img/hero.jpg" alt="Model in a mint and blue S Sportwear tracksuit next to a sports car">
-<div class="in"><h1>Secret</h1><p>Newark, NJ · Pick up in store or ship worldwide</p></div></header>
+<div class="in"><h1>Secret</h1><p>Newark, NJ · Pick up, local delivery or ship worldwide</p></div></header>
 <div class="ticker" aria-hidden="true"><span>Sizes S–3X · Beanies to match every suit · Some sizes sold out from pre-orders · Sizes S–3X · Beanies to match every suit · Some sizes sold out from pre-orders · </span></div>
 <main class="feed" id="feed"></main>
 <section class="store"><div class="w"><h2>The Secret Brotique</h2>
@@ -80,7 +82,8 @@ footer{padding:26px 18px;color:#888;font-size:13px;display:flex;justify-content:
  <div class="body">
   <p class="label">Color</p><div class="colors" id="scolors" role="group" aria-label="Color"></div>
   <div id="sizewrap"><p class="label">Size <span style="color:#666">(crossed out = sold out)</span></p><div class="sizes" id="ssizes" role="group" aria-label="Size"></div></div>
-  <button class="btn" id="add">Add to bag</button>
+  <div class="two"><button class="btn" id="add">Add to cart</button><button class="btn alt" id="deliver">Get it delivered</button></div>
+  <p class="fine" style="margin-top:8px">Delivery is local, and the truck brings it to you. Shipping is available worldwide at checkout.</p>
   <p class="fine">The sold-out sizes shown here are examples. The live site updates them automatically from your stock.</p>
   <button class="close" id="close">Keep scrolling</button>
  </div></div></div>
@@ -113,10 +116,13 @@ function closeSheet(){shell.classList.remove('open');last&&last.focus()}
 document.getElementById('scrim').onclick=closeSheet;document.getElementById('close').onclick=closeSheet;
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 const toast=t=>{const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2600)};
-document.getElementById('add').onclick=()=>{
+function addItem(mode){
  if(cur.sizes&&!size){toast('Pick a size first');return}
  count.textContent=+count.textContent+1;closeSheet();
- toast(cur.name.split(' — ')[0]+(cur.colors.length>1?' ('+color+')':'')+(size?', size '+size:'')+' added. Demo only: the live site would go to checkout.');
-};
+ const what=cur.name.split(' — ')[0]+(cur.colors.length>1?' ('+color+')':'')+(size?', size '+size:'');
+ toast(mode==='deliver'?what+' added for delivery. Demo only: the live site would ask for your address.':what+' added to cart. Demo only: the live site would go to checkout.');
+}
+document.getElementById('add').onclick=()=>addItem('cart');
+document.getElementById('deliver').onclick=()=>addItem('deliver');
 </script>
 </body></html>
