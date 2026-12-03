@@ -5,129 +5,117 @@
 <title>SECRET Of Secrets Clothing — Concept Preview</title>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--black:#000;--white:#fff;--concrete:#e4e3df;--red:#e1251b;--mint:#7fe0c0;--grey:#8a8a8a}
+:root{--black:#000;--white:#fff;--concrete:#e4e3df;--red:#e1251b;--mint:#7fe0c0}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{background:var(--black);color:var(--white);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.5}
 h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.9;text-transform:uppercase}
 a{color:inherit}:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .demo-bar{background:var(--concrete);color:#000;font-size:13px;text-align:center;padding:8px 12px}
-nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(0,0,0,.9);backdrop-filter:blur(8px);border-bottom:1px solid #222}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);border-bottom:1px solid #222}
 .logo{font-family:"Big Shoulders Display";font-weight:900;font-size:28px;letter-spacing:.04em;text-decoration:none}
-.bag{display:flex;align-items:center;gap:8px;font-weight:700;background:none;border:1px solid #444;color:#fff;padding:8px 14px;border-radius:999px;font:inherit;cursor:pointer}
+.bag{display:flex;align-items:center;gap:8px;background:none;border:1px solid #444;color:#fff;padding:8px 14px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
 .bag b{background:var(--red);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
-.hero{position:relative;min-height:88vh;display:grid;align-items:end;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%;filter:contrast(1.05)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.92))}
-.hero .in{position:relative;z-index:1;padding:0 20px 48px;max-width:1200px;margin:0 auto;width:100%}
-.hero h1{font-size:clamp(84px,20vw,240px);letter-spacing:-.01em}
-.hero p{font-size:18px;max-width:440px;margin:10px 0 22px;color:#ddd}
-.btn{display:inline-block;background:var(--white);color:#000;text-decoration:none;font-weight:700;padding:15px 26px;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:16px}
-.btn.red{background:var(--red);color:#fff}
-.ticker{background:var(--red);overflow:hidden;white-space:nowrap;padding:12px 0;font-family:"Big Shoulders Display";font-weight:900;font-size:24px;text-transform:uppercase}
-.ticker span{display:inline-block;animation:tick 22s linear infinite}
+.hero{position:relative;height:62vh;min-height:420px;display:grid;align-items:end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,#000)}
+.hero .in{position:relative;z-index:1;padding:0 18px 26px;max-width:1100px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(88px,22vw,230px)}
+.hero p{color:#ddd;margin-top:6px}
+.ticker{background:var(--red);overflow:hidden;white-space:nowrap;padding:10px 0;font-family:"Big Shoulders Display";font-weight:900;font-size:22px;text-transform:uppercase}
+.ticker span{display:inline-block;animation:tick 24s linear infinite}
 @keyframes tick{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.ticker span{animation:none}}
-section{padding:72px 20px}.wrap{max-width:1200px;margin:0 auto}
-h2{font-size:clamp(52px,9vw,110px)}
-.sub{color:#bbb;max-width:520px;margin-top:10px}
-/* PRODUCT: colorway switcher */
-.product{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;margin-top:40px;align-items:center}
-.stage{background:#141414;aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden;position:relative}
-.stage img{height:100%;width:100%;object-fit:contain;transition:opacity .35s, transform .35s}
-.stage img.swap{opacity:0;transform:scale(.97)}
-.tag{position:absolute;top:14px;left:14px;background:var(--mint);color:#000;font-weight:700;font-size:13px;padding:5px 10px}
-.pinfo h3{font-size:clamp(40px,6vw,64px)}
-.price{font-size:22px;font-weight:700;margin:8px 0 22px}
-.label{font-size:14px;color:#aaa;margin-bottom:10px}
-.colors{display:flex;gap:10px;margin-bottom:24px}
-.colors button{width:48px;height:48px;border-radius:50%;border:2px solid #333;cursor:pointer;position:relative}
-.colors button[aria-pressed=true]{outline:2px solid #fff;outline-offset:3px}
-.sizes{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:26px}
-.sizes button{background:none;border:1px solid #444;color:#fff;padding:12px 0;font:inherit;font-weight:700;cursor:pointer}
-.sizes button[aria-pressed=true]{background:#fff;color:#000}
+.feed{max-width:1100px;margin:0 auto;padding:18px 18px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.item{background:#121212;border:0;color:#fff;text-align:left;cursor:pointer;font:inherit;display:block;width:100%;padding:0}
+.item .ph{aspect-ratio:4/5;overflow:hidden;background:#1a1a1a;position:relative}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.item:hover img{transform:scale(1.03)}
+.item .badge{position:absolute;top:12px;left:12px;background:var(--mint);color:#000;font-weight:700;font-size:12px;padding:4px 9px}
+.item .meta{display:flex;justify-content:space-between;align-items:end;padding:14px 16px 16px;gap:12px}
+.item h3{font-size:30px}
+.item small{display:block;color:#999;font-size:13px;margin-top:4px}
+.item .go{font-weight:700;font-size:14px;white-space:nowrap;border-bottom:2px solid var(--red)}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:88vh;overflow:auto;background:#0f0f0f;border-top:1px solid #333;transform:translateY(100%);transition:transform .3s ease;z-index:41;padding:18px 18px 26px}
+.open .scrim{opacity:1;pointer-events:auto}.open .sheet{transform:translateY(0)}
+.sheet .grab{width:44px;height:5px;border-radius:9px;background:#444;margin:0 auto 14px}
+.sheet .row{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;max-width:640px;margin:0 auto}
+.sheet img{width:120px;aspect-ratio:4/5;object-fit:cover;background:#1a1a1a}
+.sheet h3{font-size:38px}
+.sheet .price{color:#bbb;margin-top:4px}
+.sheet .body{max-width:640px;margin:18px auto 0}
+.label{font-size:14px;color:#aaa;margin:16px 0 10px}
+.colors{display:flex;flex-wrap:wrap;gap:8px}
+.colors button,.sizes button{background:none;border:1px solid #444;color:#fff;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer}
+.colors button[aria-pressed=true],.sizes button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.sizes{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.sizes button{padding:12px 0}
 .sizes button:disabled{color:#555;text-decoration:line-through;cursor:not-allowed}
-.add{width:100%}
-.fine{font-size:13px;color:#888;margin-top:12px}
-/* GRID */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
-.card{background:#141414;display:block;text-decoration:none}
-.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.card div{padding:14px 16px 18px}
-.card h3{font-size:30px}.card p{color:#aaa;font-size:14px;margin-top:4px}
-/* HOW IT WORKS */
-.how{background:var(--concrete);color:#000}
-.how h2{color:#000}
-.how ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:34px}
-.how li h3{font-size:34px;margin-bottom:6px}
-.how li p{color:#333}
-.store{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end}
-.store p{font-size:20px}
-footer{padding:30px 20px;border-top:1px solid #222;color:#888;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:#fff;color:#000;padding:14px 20px;font-weight:700;transition:transform .3s;z-index:50;max-width:92vw;text-align:center}
+.btn{display:block;width:100%;background:var(--red);color:#fff;border:0;padding:16px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-top:20px}
+.close{background:none;border:0;color:#999;font:inherit;width:100%;padding:12px;cursor:pointer}
+.fine{font-size:12px;color:#777;margin-top:10px}
+.store{background:var(--concrete);color:#000;padding:56px 18px}
+.store .w{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+.store h2{font-size:clamp(48px,8vw,96px)}
+.store p{font-size:18px}
+.store a{display:inline-block;margin-top:14px;background:#000;color:#fff;text-decoration:none;font-weight:700;padding:13px 20px}
+footer{padding:26px 18px;color:#888;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(140px);background:#fff;color:#000;padding:13px 18px;font-weight:700;transition:transform .3s;z-index:60;max-width:92vw;text-align:center}
 .toast.show{transform:translateX(-50%) translateY(0)}
-@media(max-width:820px){.product,.store{grid-template-columns:1fr}.how ul{grid-template-columns:1fr}section{padding:56px 20px}}
+@media (prefers-reduced-motion:reduce){.ticker span{animation:none}.sheet,.scrim,.item img{transition:none}}
+@media(max-width:700px){.store .w{grid-template-columns:1fr}.feed{grid-template-columns:1fr}}
 </style></head><body>
 <div class="demo-bar">Concept preview made for SECRET Of Secrets Clothing by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
 <nav><a class="logo" href="#">SECRET</a><button class="bag" aria-live="polite">Bag <b id="count">0</b></button></nav>
-
 <header class="hero"><img src="img/hero.jpg" alt="Model in a mint and blue S Sportwear tracksuit next to a sports car">
-<div class="in"><h1>Secret</h1><p>Heavyweight sweatsuits, track sets and beanies from Newark. Shop the drop online, then pick up in store or get it shipped.</p>
-<a class="btn red" href="#drop">Shop the drop</a></div></header>
-
-<div class="ticker" aria-hidden="true"><span>Sizes S–3X · Beanies to match every suit · Shipping worldwide · Pick up at 311 Clinton Ave · Sizes S–3X · Beanies to match every suit · Shipping worldwide · Pick up at 311 Clinton Ave · </span></div>
-
-<section id="drop"><div class="wrap"><h2>The track set</h2><p class="sub">Three colorways, sizes small to 3X. Pick a color, pick a size, and you're done. No DMs needed.</p>
-<div class="product">
- <div class="stage"><span class="tag">Pre-order</span><img id="pimg" src="img/track-navy.jpg" alt="Navy and light blue S garments track set"></div>
- <div class="pinfo"><h3 id="pname">Navy / Sky</h3><p class="price">$ — <span style="font-size:14px;color:#888;font-weight:400">(your price here)</span></p>
-  <p class="label">Color</p>
-  <div class="colors" role="group" aria-label="Color">
-   <button aria-label="Navy and sky blue" aria-pressed="true" data-img="img/track-navy.jpg" data-name="Navy / Sky" style="background:linear-gradient(135deg,#1c2541 50%,#7fb2e5 50%)"></button>
-   <button aria-label="Olive" aria-pressed="false" data-img="img/track-olive.jpg" data-name="Olive" style="background:linear-gradient(135deg,#4b5320 50%,#d4c400 50%)"></button>
-   <button aria-label="Black and grey" aria-pressed="false" data-img="img/track-black.jpg" data-name="Black / Grey" style="background:linear-gradient(135deg,#111 50%,#bdbdbd 50%)"></button>
-  </div>
-  <p class="label">Size <span style="color:#666">(crossed out = sold out from pre-orders)</span></p>
-  <div class="sizes" role="group" aria-label="Size">
-   <button aria-pressed="false">S</button><button aria-pressed="false" disabled>M</button><button aria-pressed="false">L</button><button aria-pressed="false">XL</button><button aria-pressed="false">2X</button><button aria-pressed="false" disabled>3X</button>
-  </div>
-  <button class="btn add" id="add">Add to bag</button>
-  <p class="fine">Beanies to match are sold separately. The sold-out sizes shown here are examples. The live site updates them automatically from your stock.</p>
- </div>
-</div></div></section>
-
-<section style="padding-top:0"><div class="wrap"><h2>More from the shop</h2>
-<div class="grid">
- <a class="card" href="#drop"><img src="img/terry.jpg" alt="Grey and black French terry sweatsuits with S garments logo"><div><h3>French terry sweatsuit</h3><p>Heavy, durable French terry with a raised PVC-print logo</p></div></a>
- <a class="card" href="#drop"><img src="img/beanies.jpg" alt="Six S garments beanies in different colorways"><div><h3>Beanies</h3><p>Six colorways to match every suit</p></div></a>
-</div></div></section>
-
-<section class="how"><div class="wrap"><h2>How it works</h2>
-<ul>
- <li><h3>Shop online</h3><p>Browse the drop, choose your size, and pay securely by card or Apple Pay.</p></li>
- <li><h3>Pick up or ship</h3><p>Grab it at the store in Newark, or get it shipped anywhere in the world.</p></li>
- <li><h3>Never miss a drop</h3><p>Join the list and get a text the moment new pieces go live.</p></li>
-</ul></div></section>
-
-<section><div class="wrap store"><div><h2>The Secret Brotique</h2></div>
-<div><p>311 Clinton Ave, Store front C<br>Newark, NJ 07108</p><p class="sub">Come through in person or order here first and pick up.</p><br><a class="btn" href="https://www.instagram.com/_secretofsecrets_/">Follow @_secretofsecrets_</a></div></div></section>
-
-<footer><span>SECRET Of Secrets Clothing · Newark, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></footer>
+<div class="in"><h1>Secret</h1><p>Newark, NJ · Pick up in store or ship worldwide</p></div></header>
+<div class="ticker" aria-hidden="true"><span>Sizes S–3X · Beanies to match every suit · Some sizes sold out from pre-orders · Sizes S–3X · Beanies to match every suit · Some sizes sold out from pre-orders · </span></div>
+<main class="feed" id="feed"></main>
+<section class="store"><div class="w"><h2>The Secret Brotique</h2>
+<div><p>311 Clinton Ave, Store front C<br>Newark, NJ 07108</p><a href="https://www.instagram.com/_secretofsecrets_/">Follow @_secretofsecrets_</a></div></div></section>
+<footer><span>SECRET Of Secrets Clothing</span><span>Concept preview by Curbside Sites. Not the official site.</span></footer>
+<div id="shell"><div class="scrim" id="scrim"></div>
+<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sname"><div class="grab"></div>
+ <div class="row"><img id="simg" alt=""><div><h3 id="sname"></h3><p class="price">$ — <span style="color:#777">(your price here)</span></p></div></div>
+ <div class="body">
+  <p class="label">Color</p><div class="colors" id="scolors" role="group" aria-label="Color"></div>
+  <div id="sizewrap"><p class="label">Size <span style="color:#666">(crossed out = sold out)</span></p><div class="sizes" id="ssizes" role="group" aria-label="Size"></div></div>
+  <button class="btn" id="add">Add to bag</button>
+  <p class="fine">The sold-out sizes shown here are examples. The live site updates them automatically from your stock.</p>
+  <button class="close" id="close">Keep scrolling</button>
+ </div></div></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
-const img=document.getElementById('pimg'),name=document.getElementById('pname');
-document.querySelectorAll('.colors button').forEach(b=>b.onclick=()=>{
- document.querySelectorAll('.colors button').forEach(x=>x.setAttribute('aria-pressed',x===b));
- name.textContent=b.dataset.name;img.classList.add('swap');setTimeout(()=>{img.src=b.dataset.img;img.alt=b.getAttribute('aria-label')+' S garments track set';img.classList.remove('swap')},200);
+const items=[
+ {name:"Track set — Navy / Sky",img:"img/track-navy.jpg",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Navy / Sky"],sizes:true,out:["M","3X"]},
+ {name:"Track set — Olive",img:"img/track-olive.jpg",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Olive"],sizes:true,out:["L"]},
+ {name:"Track set — Black / Grey",img:"img/track-black.jpg",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Black / Grey"],sizes:true,out:[]},
+ {name:"French terry sweatsuit",img:"img/terry.jpg",note:"Heavy French terry with a raised PVC-print logo",colors:["Grey / Red","Black / Blue"],sizes:true,out:["S"]},
+ {name:"Beanies",img:"img/beanies.jpg",note:"Six colorways to match every suit",colors:["Black / Red","Navy / Red","Black / Black","Burgundy / Olive","Brown / Cream","Red / Red"],sizes:false,out:[]}
+];
+const feed=document.getElementById('feed'),simg=document.getElementById('simg'),sname=document.getElementById('sname'),scolors=document.getElementById('scolors'),ssizes=document.getElementById('ssizes'),sizewrap=document.getElementById('sizewrap'),count=document.getElementById('count'),shell=document.getElementById('shell');
+items.forEach((it,i)=>{
+ const b=document.createElement('button');b.className='item';
+ b.innerHTML=`<div class="ph">${it.badge?`<span class="badge">${it.badge}</span>`:''}<img src="${it.img}" alt="${it.name}" loading="lazy"></div><div class="meta"><div><h3>${it.name}</h3><small>${it.note}${it.colors.length>1?' · '+it.colors.length+' colors':''}</small></div><span class="go">Choose size</span></div>`;
+ b.onclick=()=>openSheet(i);feed.appendChild(b);
 });
-let size=null;
-document.querySelectorAll('.sizes button').forEach(b=>b.onclick=()=>{
- document.querySelectorAll('.sizes button').forEach(x=>x.setAttribute('aria-pressed',x===b));size=b.textContent;
-});
+let cur=null,color=null,size=null,last=null;
+function pick(group,btn){group.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===btn))}
+function openSheet(i){
+ last=document.activeElement;cur=items[i];color=cur.colors[0];size=null;
+ simg.src=cur.img;simg.alt=cur.name;sname.textContent=cur.name;
+ scolors.innerHTML='';cur.colors.forEach((c,j)=>{const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed',j===0);b.onclick=()=>{color=c;pick(scolors,b)};scolors.appendChild(b)});
+ sizewrap.style.display=cur.sizes?'':'none';ssizes.innerHTML='';
+ if(cur.sizes)["S","M","L","XL","2X","3X"].forEach(s=>{const b=document.createElement('button');b.textContent=s;b.setAttribute('aria-pressed','false');if(cur.out.includes(s))b.disabled=true;b.onclick=()=>{size=s;pick(ssizes,b)};ssizes.appendChild(b)});
+ shell.classList.add('open');document.getElementById('add').focus();
+}
+function closeSheet(){shell.classList.remove('open');last&&last.focus()}
+document.getElementById('scrim').onclick=closeSheet;document.getElementById('close').onclick=closeSheet;
+addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 const toast=t=>{const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2600)};
 document.getElementById('add').onclick=()=>{
- if(!size){toast('Pick a size first');return}
- const c=document.getElementById('count');c.textContent=+c.textContent+1;
- toast(name.textContent+', size '+size+' added. (Demo only: the live site would take you to checkout.)');
+ if(cur.sizes&&!size){toast('Pick a size first');return}
+ count.textContent=+count.textContent+1;closeSheet();
+ toast(cur.name.split(' — ')[0]+(cur.colors.length>1?' ('+color+')':'')+(size?', size '+size:'')+' added. Demo only: the live site would go to checkout.');
 };
 </script>
 </body></html>
