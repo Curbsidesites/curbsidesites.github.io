@@ -26,7 +26,8 @@ nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;
 @keyframes tick{to{transform:translateX(-50%)}}
 .feed{max-width:1100px;margin:0 auto;padding:18px 18px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
 .item{background:#121212;border:0;color:#fff;text-align:left;cursor:pointer;font:inherit;display:block;width:100%;padding:0}
-.item .ph{aspect-ratio:4/5;overflow:hidden;background:#1a1a1a;position:relative}
+.item .ph{aspect-ratio:4/5;overflow:hidden;background:#ececea;position:relative}
+.item .ph.cut img{object-fit:contain;padding:22px}
 .item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .item:hover img{transform:scale(1.03)}
 .item .badge{position:absolute;top:12px;left:12px;background:var(--mint);color:#000;font-weight:700;font-size:12px;padding:4px 9px}
@@ -39,7 +40,7 @@ nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;
 .open .scrim{opacity:1;pointer-events:auto}.open .sheet{transform:translateY(0)}
 .sheet .grab{width:44px;height:5px;border-radius:9px;background:#444;margin:0 auto 14px}
 .sheet .row{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;max-width:640px;margin:0 auto}
-.sheet img{width:120px;aspect-ratio:4/5;object-fit:cover;background:#1a1a1a}
+.sheet img{width:120px;aspect-ratio:4/5;object-fit:contain;background:#ececea;padding:6px}
 .sheet h3{font-size:38px}
 .sheet .price{color:#bbb;margin-top:4px}
 .sheet .body{max-width:640px;margin:18px auto 0}
@@ -86,16 +87,16 @@ footer{padding:26px 18px;color:#888;font-size:13px;display:flex;justify-content:
 <div class="toast" id="toast" role="status"></div>
 <script>
 const items=[
- {name:"Track set — Navy / Sky",img:"img/track-navy.jpg",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Navy / Sky"],sizes:true,out:["M","3X"]},
- {name:"Track set — Olive",img:"img/track-olive.jpg",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Olive"],sizes:true,out:["L"]},
- {name:"Track set — Black / Grey",img:"img/track-black.jpg",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Black / Grey"],sizes:true,out:[]},
+ {name:"Track set — Navy / Sky",img:"img/track-navy.png",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Navy / Sky"],sizes:true,out:["M","3X"]},
+ {name:"Track set — Olive",img:"img/track-olive.png",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Olive"],sizes:true,out:["L"]},
+ {name:"Track set — Black / Grey",img:"img/track-black.png",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Black / Grey"],sizes:true,out:[]},
  {name:"French terry sweatsuit",img:"img/terry.jpg",note:"Heavy French terry with a raised PVC-print logo",colors:["Grey / Red","Black / Blue"],sizes:true,out:["S"]},
  {name:"Beanies",img:"img/beanies.jpg",note:"Six colorways to match every suit",colors:["Black / Red","Navy / Red","Black / Black","Burgundy / Olive","Brown / Cream","Red / Red"],sizes:false,out:[]}
 ];
 const feed=document.getElementById('feed'),simg=document.getElementById('simg'),sname=document.getElementById('sname'),scolors=document.getElementById('scolors'),ssizes=document.getElementById('ssizes'),sizewrap=document.getElementById('sizewrap'),count=document.getElementById('count'),shell=document.getElementById('shell');
 items.forEach((it,i)=>{
  const b=document.createElement('button');b.className='item';
- b.innerHTML=`<div class="ph">${it.badge?`<span class="badge">${it.badge}</span>`:''}<img src="${it.img}" alt="${it.name}" loading="lazy"></div><div class="meta"><div><h3>${it.name}</h3><small>${it.note}${it.colors.length>1?' · '+it.colors.length+' colors':''}</small></div><span class="go">Choose size</span></div>`;
+ b.innerHTML=`<div class="ph${it.img.endsWith('.png')?' cut':''}">${it.badge?`<span class="badge">${it.badge}</span>`:''}<img src="${it.img}" alt="${it.name}" loading="lazy"></div><div class="meta"><div><h3>${it.name}</h3><small>${it.note}${it.colors.length>1?' · '+it.colors.length+' colors':''}</small></div><span class="go">Choose size</span></div>`;
  b.onclick=()=>openSheet(i);feed.appendChild(b);
 });
 let cur=null,color=null,size=null,last=null;
