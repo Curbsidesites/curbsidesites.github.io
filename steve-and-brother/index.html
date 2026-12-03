@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Steve &amp; Brother Landscaping — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#173a2e;--moss:#3f6b4f;--sage:#dfe8dc;--stone:#f4f1ea;--clay:#b9693f;--ink:#1a1f1c;--muted:#5f6a63}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--stone);line-height:1.6}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar b{color:#e9b38f}
+header{position:sticky;top:0;z-index:20;background:rgba(23,58,46,.97);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:"DM Serif Display",serif;font-size:22px;text-decoration:none}
+.logo span{color:#e9b38f}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.85}
+.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px;border:0;cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.7)}
+.btn.dark{background:var(--forest)}
+.hero{background:linear-gradient(120deg,rgba(23,58,46,.95),rgba(23,58,46,.7)),repeating-linear-gradient(45deg,#2d5a43 0 18px,#335f48 18px 36px);color:#fff;padding:90px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:.03em}
+.hero h1{font-size:clamp(40px,6vw,66px);margin:18px 0}
+.hero p{font-size:18px;opacity:.9;max-width:560px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-card{background:#fff;color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero-card h3{font-size:24px;margin-bottom:6px}
+.hero-card p{font-size:14px;color:var(--muted);margin-bottom:14px;opacity:1}
+.hero-card input,.hero-card select{width:100%;padding:11px 12px;border:1px solid #d8d4ca;border-radius:9px;font:inherit;margin-bottom:10px;background:#faf8f3}
+.hero-card .btn{width:100%}
+.strip{background:var(--sage)}
+.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:16px;padding:22px 20px;font-weight:700;font-size:15px;color:var(--forest)}
+section{padding:80px 0}
+.eyebrow{color:var(--clay);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(32px,4.4vw,46px);margin:8px 0 12px;color:var(--forest)}
+.lead{color:var(--muted);font-size:18px;max-width:640px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:38px}
+.svc div{background:#fff;border-radius:16px;padding:26px;border:1px solid #e7e2d7}
+.svc h3{font-size:22px;color:var(--forest);margin-bottom:6px}
+.svc p{color:var(--muted);font-size:15px}
+.svc small{display:block;margin-top:10px;color:var(--moss);font-weight:700;font-size:13px}
+.season{background:var(--forest);color:#fff}
+.season h2{color:#fff}
+.season .lead{color:#c9d8cc}
+.months{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.months div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px}
+.months b{font-family:"DM Serif Display",serif;font-size:22px;font-weight:400;color:#e9b38f;display:block;margin-bottom:6px}
+.months p{font-size:14px;color:#d9e4dc}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:180px 180px;gap:12px;margin-top:36px}
+.gallery div{border-radius:14px;background:linear-gradient(140deg,#7ea27f,#2e5a43);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:flex-end;padding:12px}
+.gallery div:first-child{grid-row:span 2;background:linear-gradient(140deg,#a7b89a,#3f6b4f 55%,#8a5a3c)}
+.gallery div:nth-child(3){background:linear-gradient(140deg,#c9b79a,#7a5a3e)}
+.gallery div:nth-child(4){background:linear-gradient(140deg,#9cc0a0,#1f4a37)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:36px}
+.quotes div{background:#fff;border-left:4px solid var(--clay);border-radius:0 14px 14px 0;padding:24px}
+.quotes .s{color:#e0a000;letter-spacing:2px}
+.quotes p{font-family:"DM Serif Display",serif;font-size:21px;margin:8px 0;color:var(--forest)}
+.quotes small{color:var(--muted)}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.towns span{background:#fff;border:1px solid #e1dccf;border-radius:999px;padding:8px 14px;font-size:14px}
+.cta{background:var(--clay);color:#fff;text-align:center;padding:70px 0}
+.cta h2{color:#fff}
+.cta p{opacity:.92;font-size:18px;margin-bottom:24px}
+footer{background:#0f2a20;color:#a9bcae;padding:36px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .nav ul,.nav>.btn{display:none}
+ .hero-grid{grid-template-columns:1fr}
+ .months{grid-template-columns:repeat(2,1fr)}
+ .gallery{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px}
+ .gallery div:first-child{grid-column:span 2;grid-row:auto}
+ section{padding:60px 0}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
+ .callbar a{flex:1;text-align:center}
+ body{padding-bottom:70px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><b>Concept preview</b> made for Steve &amp; Brother Landscaping by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top">Steve <span>&amp;</span> Brother</a>
+  <ul>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#seasons">Year-round care</a></li>
+   <li><a href="#work">Our work</a></li>
+   <li><a href="#reviews">Reviews</a></li>
+  </ul>
+  <a class="btn" href="tel:+19735708558">(973) 570-8558</a>
+ </div>
+</header>
+
+<section class="hero" id="top">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="tag">Montclair · Glen Ridge · Bloomfield · West Orange</span>
+   <h1>Yards that make the whole block look twice.</h1>
+   <p>Steve &amp; Brother handles landscape design, stonework, lawn care and seasonal cleanups across Essex County, with a crew that turns up when it says it will.</p>
+   <div class="ctas">
+    <a class="btn" href="#quote">Get a free quote</a>
+    <a class="btn ghost" href="tel:+19735708558">Call (973) 570-8558</a>
+   </div>
+  </div>
+  <form class="hero-card" id="quote" onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+   <h3>Free quote</h3>
+   <p>Tell us what you need and we'll call you back.</p>
+   <input placeholder="Your name">
+   <input placeholder="Phone number">
+   <select><option>Landscape design &amp; planting</option><option>Patio, walkway or retaining wall</option><option>Weekly lawn care</option><option>Spring / fall cleanup</option><option>Holiday lighting</option><option>Something else</option></select>
+   <button class="btn" type="submit">Request my quote</button>
+  </form>
+ </div>
+</section>
+
+<div class="strip"><div class="wrap">
+ <span>✓ Licensed NJ contractor #13VH07520300</span><span>✓ Free estimates</span><span>✓ Residential &amp; commercial</span><span>✓ Mon–Sat, 7am–5pm</span>
+</div></div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="eyebrow">What we do</div>
+  <h2>One crew for the whole property</h2>
+  <p class="lead">Whether it's a weekly mow or a complete backyard rebuild, you deal with the same people from planning through to the final cleanup.</p>
+  <div class="svc">
+   <div><h3>Landscape design</h3><p>Plantings, custom gardens and full front- and back-yard makeovers, planned around how you actually use the space.</p><small>Planting · Gardens · Sod</small></div>
+   <div><h3>Hardscaping &amp; stonework</h3><p>Flagstone patios, walkways, driveways, retaining walls and custom stone features.</p><small>Patios · Walls · Walkways</small></div>
+   <div><h3>Lawn care</h3><p>Mowing, fertilization and lawn treatments that keep the grass thick and green from spring to fall.</p><small>Weekly · Bi-weekly</small></div>
+   <div><h3>Cleanups</h3><p>Spring and fall cleanups, leaf removal, mulching, trimming and pruning.</p><small>Seasonal</small></div>
+   <div><h3>Drainage &amp; fencing</h3><p>Drainage systems that stop pooling water, plus fence installation and power washing.</p><small>Problem-solving</small></div>
+   <div><h3>Holiday lighting</h3><p>Professional outdoor lighting and holiday décor. We put it up and we take it down.</p><small>Booking now for the season</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="season" id="seasons">
+ <div class="wrap">
+  <div class="eyebrow" style="color:#e9b38f">Year-round care</div>
+  <h2>Your yard, handled all year</h2>
+  <p class="lead">Most clients start with one job and end up handing us the whole year. Here's what that covers.</p>
+  <div class="months">
+   <div><b>Spring</b><p>Cleanup, edging, mulch, first fertilization, new plantings</p></div>
+   <div><b>Summer</b><p>Weekly mowing, trimming, lawn treatments, patio projects</p></div>
+   <div><b>Fall</b><p>Leaf removal, fall cleanup, seeding, bed prep</p></div>
+   <div><b>Winter</b><p>Holiday lighting and décor, planning next year's projects</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="wrap">
+  <div class="eyebrow">Our work</div>
+  <h2>Recent projects</h2>
+  <p class="lead">These tiles would show your real project photos. Your Instagram posts could be brought in automatically.</p>
+  <div class="gallery">
+   <div>Backyard transformation · Glen Ridge</div><div>Flagstone patio</div><div>Retaining wall</div><div>Fresh sod install</div><div>Holiday lighting</div>
+  </div>
+ </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+ <div class="wrap">
+  <div class="eyebrow">Reviews</div>
+  <h2>What neighbors are saying</h2>
+  <p class="lead">These are short excerpts from public Google reviews. The live site would pull in your latest reviews automatically.</p>
+  <div class="quotes">
+   <div><span class="s">★★★★★</span><p>“Chris was responsive, creative and provided outstanding customer service.”</p><small>Google review</small></div>
+   <div><span class="s">★★★★★</span><p>“Their crew is on top of their game and reliable.”</p><small>Google review</small></div>
+   <div><span class="s">★★★★★</span><p>“His suggestions resulted in an environment that exceeds our expectations.”</p><small>Google review</small></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="eyebrow">Service area</div>
+  <h2>Serving Essex County</h2>
+  <div class="towns">
+   <span>Montclair</span><span>Glen Ridge</span><span>Bloomfield</span><span>Belleville</span><span>Clifton</span><span>The Caldwells</span><span>West Orange</span><span>Little Falls</span><span>Cedar Grove</span><span>Verona</span><span>Livingston</span>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap">
+  <h2>Ready for a yard you're proud of?</h2>
+  <p>Free estimates, and you'll get a straight answer on price.</p>
+  <a class="btn dark" href="tel:+19735708558">Call (973) 570-8558</a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div><b style="color:#fff">Steve &amp; Brother Landscaping Renovators LLC</b><br>P.O. Box 1158, Montclair, NJ 07042 · NJ HIC #13VH07520300</div>
+  <div>Concept preview · Not the official site · Built by Curbside Sites</div>
+ </div>
+</footer>
+
+<div class="callbar">
+ <a class="btn dark" href="tel:+19735708558">📞 Call</a>
+ <a class="btn" href="#quote">Free quote</a>
+</div>
+</body>
+</html>
