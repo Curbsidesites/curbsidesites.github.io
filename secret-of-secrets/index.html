@@ -40,7 +40,7 @@ nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;
 .open .scrim{opacity:1;pointer-events:auto}.open .sheet{transform:translateY(0)}
 .sheet .grab{width:44px;height:5px;border-radius:9px;background:#444;margin:0 auto 14px}
 .sheet .row{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;max-width:640px;margin:0 auto}
-.sheet img{width:120px;aspect-ratio:4/5;object-fit:contain;background:#ececea;padding:6px}
+.sheet img{width:120px;aspect-ratio:4/5;object-fit:contain;background:#fff;padding:6px}
 .sheet h3{font-size:38px}
 .sheet .price{color:#bbb;margin-top:4px}
 .sheet .body{max-width:640px;margin:18px auto 0}
@@ -54,6 +54,19 @@ nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;
 .btn{display:block;width:100%;background:var(--red);color:#fff;border:0;padding:16px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-top:20px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.two .btn{margin-top:0}
 .btn.alt{background:#fff;color:#000}
+.swipe{position:relative;background:#fff}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/5}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:center;padding:30px;background:#fff}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.75);color:#fff;font-size:20px;cursor:pointer}
+.arrow.l{left:10px}.arrow.r{right:10px}
+.dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#bbb}.dots i.on{background:#000}
+.bcard{background:#121212}
+.bcard .meta{display:block;padding:14px 16px 16px}
+.bcard .cname{color:#fff;font-weight:700;margin-top:6px}
+.bcard .cname span{color:#999;font-weight:400}
+.bcard .btn{margin-top:14px}
 .close{background:none;border:0;color:#999;font:inherit;width:100%;padding:12px;cursor:pointer}
 .fine{font-size:12px;color:#777;margin-top:10px}
 .store{background:var(--concrete);color:#000;padding:56px 18px}
@@ -84,7 +97,7 @@ footer{padding:26px 18px;color:#888;font-size:13px;display:flex;justify-content:
   <div id="sizewrap"><p class="label">Size <span style="color:#666">(crossed out = sold out)</span></p><div class="sizes" id="ssizes" role="group" aria-label="Size"></div></div>
   <div class="two"><button class="btn" id="add">Add to cart</button><button class="btn alt" id="deliver">Get it delivered</button></div>
   <p class="fine" style="margin-top:8px">Delivery is local, and the truck brings it to you. Shipping is available worldwide at checkout.</p>
-  <p class="fine">The sold-out sizes shown here are examples. The live site updates them automatically from your stock.</p>
+  <p class="fine" id="soldnote">The sold-out sizes shown here are examples. The live site updates them automatically from your stock.</p>
   <button class="close" id="close">Keep scrolling</button>
  </div></div></div>
 <div class="toast" id="toast" role="status"></div>
@@ -94,21 +107,34 @@ const items=[
  {name:"Track set — Olive",img:"img/track-olive.png",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Olive"],sizes:true,out:["L"]},
  {name:"Track set — Black / Grey",img:"img/track-black.png",note:"Nylon track jacket and pants",badge:"Pre-order",colors:["Black / Grey"],sizes:true,out:[]},
  {name:"French terry sweatsuit",img:"img/terry.jpg",note:"Heavy French terry with a raised PVC-print logo",colors:["Grey / Red","Black / Blue"],sizes:true,out:["S"]},
- {name:"Beanies",img:"img/beanies.jpg",note:"Six colorways to match every suit",colors:["Black / Red","Navy / Red","Black / Black","Burgundy / Olive","Brown / Cream","Red / Red"],sizes:false,out:[]}
+ {name:"Beanies",img:"img/SECRET-beanie-black-red.jpg",note:"Six colorways to match every suit",swipe:true,colors:["Black / Red","Navy / Red","Black / Black","Burgundy / Olive","Brown / Cream","Red / Red"],imgs:["img/SECRET-beanie-black-red.jpg","img/SECRET-beanie-navy-red.jpg","img/SECRET-beanie-black-black.jpg","img/SECRET-beanie-burgundy-olive.jpg","img/SECRET-beanie-brown-cream.jpg","img/SECRET-beanie-red-red.jpg"],sizes:false,out:[]}
 ];
 const feed=document.getElementById('feed'),simg=document.getElementById('simg'),sname=document.getElementById('sname'),scolors=document.getElementById('scolors'),ssizes=document.getElementById('ssizes'),sizewrap=document.getElementById('sizewrap'),count=document.getElementById('count'),shell=document.getElementById('shell');
 items.forEach((it,i)=>{
+ if(it.swipe){feed.appendChild(swipeCard(it,i));return}
  const b=document.createElement('button');b.className='item';
  b.innerHTML=`<div class="ph${it.img.endsWith('.png')?' cut':''}">${it.badge?`<span class="badge">${it.badge}</span>`:''}<img src="${it.img}" alt="${it.name}" loading="lazy"></div><div class="meta"><div><h3>${it.name}</h3><small>${it.note}${it.colors.length>1?' · '+it.colors.length+' colors':''}</small></div><span class="go">Choose size</span></div>`;
  b.onclick=()=>openSheet(i);feed.appendChild(b);
 });
+function swipeCard(it,i){
+ const d=document.createElement('div');d.className='bcard';
+ d.innerHTML=`<div class="swipe"><div class="track" tabindex="0" aria-label="Swipe to choose a color">${it.imgs.map((src,j)=>`<img src="${src}" alt="${it.colors[j]} beanie" loading="lazy">`).join('')}</div><button class="arrow l" aria-label="Previous color">‹</button><button class="arrow r" aria-label="Next color">›</button><div class="dots">${it.imgs.map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div></div><div class="meta"><h3>${it.name}</h3><p class="cname">Choose a color: <span>${it.colors[0]}</span></p><button class="btn">Add ${it.colors[0]} beanie</button></div>`;
+ const track=d.querySelector('.track'),dots=d.querySelectorAll('.dots i'),label=d.querySelector('.cname span'),btn=d.querySelector('.btn');
+ let idx=0;
+ const set=j=>{idx=j;dots.forEach((x,k)=>x.classList.toggle('on',k===j));label.textContent=it.colors[j];btn.textContent='Add '+it.colors[j]+' beanie'};
+ track.addEventListener('scroll',()=>{const j=Math.round(track.scrollLeft/track.clientWidth);if(j!==idx)set(j)},{passive:true});
+ const go=j=>{j=(j+it.imgs.length)%it.imgs.length;track.scrollTo({left:j*track.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});set(j)};
+ d.querySelector('.arrow.l').onclick=()=>go(idx-1);d.querySelector('.arrow.r').onclick=()=>go(idx+1);
+ btn.onclick=()=>openSheet(i,idx);
+ return d;
+}
 let cur=null,color=null,size=null,last=null;
 function pick(group,btn){group.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===btn))}
-function openSheet(i){
- last=document.activeElement;cur=items[i];color=cur.colors[0];size=null;
- simg.src=cur.img;simg.alt=cur.name;sname.textContent=cur.name;
- scolors.innerHTML='';cur.colors.forEach((c,j)=>{const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed',j===0);b.onclick=()=>{color=c;pick(scolors,b)};scolors.appendChild(b)});
- sizewrap.style.display=cur.sizes?'':'none';ssizes.innerHTML='';
+function openSheet(i,ci=0){
+ last=document.activeElement;cur=items[i];color=cur.colors[ci];size=null;
+ simg.src=cur.imgs?cur.imgs[ci]:cur.img;simg.alt=cur.name;sname.textContent=cur.name;
+ scolors.innerHTML='';cur.colors.forEach((c,j)=>{const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed',j===ci);b.onclick=()=>{color=c;pick(scolors,b);if(cur.imgs)simg.src=cur.imgs[j]};scolors.appendChild(b)});
+ sizewrap.style.display=cur.sizes?'':'none';document.getElementById('soldnote').style.display=cur.sizes?'':'none';ssizes.innerHTML='';
  if(cur.sizes)["S","M","L","XL","2X","3X"].forEach(s=>{const b=document.createElement('button');b.textContent=s;b.setAttribute('aria-pressed','false');if(cur.out.includes(s))b.disabled=true;b.onclick=()=>{size=s;pick(ssizes,b)};ssizes.appendChild(b)});
  shell.classList.add('open');document.getElementById('add').focus();
 }
