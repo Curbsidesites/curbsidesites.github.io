@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carpets 46 — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#26243f;--plum:#3d2f5b;--oak:#c18a52;--cream:#faf5ec;--muted:#625e72;--gold:#e8b44c}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Lexend,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;max-width:1120px;margin:0 auto}
+.brand{font-family:Gloock;font-size:24px;text-decoration:none}
+.call{background:var(--plum);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px}
+/* HERO: planks slide in */
+.hero{position:relative;overflow:hidden;background:var(--plum);color:#fff}
+.planks{position:absolute;inset:auto 0 0 0;height:46%;display:grid;grid-template-rows:repeat(6,1fr);gap:3px;opacity:.55}
+.planks i{display:block;background:linear-gradient(90deg,#b07a45,#c99560 30%,#a8703d 60%,#c18a52);transform:translateX(-105%);animation:slide .8s cubic-bezier(.2,.7,.2,1) forwards;border-radius:2px}
+.planks i:nth-child(2){animation-delay:.12s;background-position:40px 0}.planks i:nth-child(3){animation-delay:.24s}.planks i:nth-child(4){animation-delay:.36s}.planks i:nth-child(5){animation-delay:.48s}.planks i:nth-child(6){animation-delay:.6s}
+@keyframes slide{to{transform:none}}
+.hero .content{position:relative;padding:70px 20px 160px;max-width:1120px;margin:0 auto}
+.kick{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:clamp(46px,9vw,110px);max-width:11ch;margin-top:10px}
+.hero p{font-size:19px;max-width:540px;margin:18px 0 26px;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:26px;font-weight:600}.rating span{color:var(--gold);letter-spacing:2px}
+section{padding:84px 0}
+h2{font-size:clamp(34px,5vw,56px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* floor picker */
+.room-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;margin-top:38px}
+.room{width:100%;border-radius:18px;overflow:hidden;display:block;box-shadow:0 30px 60px -34px rgba(38,36,63,.6)}
+#floor{transition:opacity .35s}
+.opts{display:grid;gap:10px}
+.op{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid transparent;padding:10px 12px;border-radius:12px;cursor:pointer;font:inherit;font-size:16px;text-align:left;color:var(--ink)}
+.op i{width:46px;height:34px;border-radius:6px;flex:none}
+.op small{display:block;color:var(--muted);font-size:13px}
+.op[aria-pressed=true]{border-color:var(--plum)}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+/* products */
+.prod{background:var(--ink);color:#fff}.prod h2{color:#fff}.prod .lead{color:rgba(255,255,255,.75)}
+.grid3{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
+.grid3 div{border-top:1px solid rgba(255,255,255,.25);padding:20px 0}
+.grid3 h3{font-size:24px;margin-bottom:6px}.grid3 p{color:rgba(255,255,255,.72);font-size:16px}
+.brands{margin-top:34px;color:var(--gold);font-weight:500;letter-spacing:.04em}
+/* reviews */
+.stars{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-top:30px}
+.big{font-family:Gloock;font-size:clamp(70px,12vw,140px);line-height:1;color:var(--plum)}
+.stars p{font-size:19px;max-width:420px}
+.stars b{color:var(--oak);letter-spacing:3px}
+/* quote */
+.quote{background:var(--oak)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:var(--ink)}
+form{background:#fff;border-radius:18px;padding:26px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d9d3c8;border-radius:10px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.small{font-size:13px;color:var(--muted)}
+.contact{margin-top:22px;font-weight:500;line-height:1.9}.contact a{text-decoration:none;font-weight:700}
+footer{padding:30px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (prefers-reduced-motion:reduce){.planks i{animation:none;transform:none}#floor{transition:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.room-wrap,.grid3,.quote .grid{grid-template-columns:1fr}section{padding:60px 0}.hero .content{padding-bottom:130px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Carpets 46 by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Carpets 46</a><a class="call" href="tel:+19733408283">(973) 340-8283</a></nav>
+<header class="hero"><div class="planks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="content"><div class="kick">A gallery of fine flooring since 1969</div><h1>Floors you'll love coming home to.</h1><p>Carpet, hardwood, laminate, LVT and vinyl, picked with you and installed by our team. Family owned in Garfield.</p>
+<div class="btns"><a class="btn solid" href="#quote">Book a free in-home estimate</a><a class="btn line" href="tel:+19733408283">Call (973) 340-8283</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 stars from 150 Yelp reviews</div></div></header>
+
+<section><div class="wrap"><h2>Try a floor in this room</h2><p class="lead">Tap a style to re-floor the room. When you're ready, Luke and the team can bring real samples to your home.</p>
+<div class="room-wrap">
+<svg class="room" viewBox="0 0 600 420" role="img" aria-label="Living room illustration with a floor that changes style">
+<defs>
+<pattern id="oak" width="120" height="24" patternUnits="userSpaceOnUse"><rect width="120" height="24" fill="#c18a52"/><rect width="120" height="1.5" fill="#8f5f33"/><rect x="70" width="1.5" height="24" fill="#8f5f33"/><path d="M5 9 q30 -4 60 0 M80 16 q20 -3 36 0" stroke="#a87443" fill="none"/></pattern>
+<pattern id="lvt" width="160" height="30" patternUnits="userSpaceOnUse"><rect width="160" height="30" fill="#a9a59e"/><rect width="160" height="1.5" fill="#7d7a74"/><rect x="100" width="1.5" height="30" fill="#7d7a74"/><path d="M10 12 q40 -5 80 0 M110 20 q20 -3 40 0" stroke="#96928b" fill="none"/></pattern>
+<pattern id="herr" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#9a6538"/><path d="M0 40 L20 20 L40 40 M0 0 L20 20 L40 0" stroke="#6e4422" stroke-width="2" fill="none"/><path d="M0 20 L20 0 M20 40 L40 20" stroke="#b67a47" stroke-width="2"/></pattern>
+<pattern id="carpet" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#6f7f95"/><circle cx="3" cy="3" r="1.2" fill="#7d8da3"/></pattern>
+<pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#e9e4da"/><rect width="60" height="2" fill="#c9c2b5"/><rect width="2" height="60" fill="#c9c2b5"/></pattern>
+</defs>
+<rect width="600" height="270" fill="#e8dfd2"/>
+<polygon id="floor" points="0,270 600,270 600,420 0,420" fill="url(#oak)"/>
+<rect x="0" y="264" width="600" height="8" fill="#fbf7f0"/>
+<rect x="60" y="50" width="150" height="120" fill="#fbf7f0" rx="3"/><rect x="70" y="60" width="130" height="100" fill="#cfe2ec"/><line x1="135" y1="60" x2="135" y2="160" stroke="#fbf7f0" stroke-width="5"/>
+<rect x="380" y="70" width="130" height="90" fill="#3d2f5b" rx="3"/><rect x="388" y="78" width="114" height="74" fill="#e8b44c" opacity=".8"/>
+<rect x="290" y="210" width="260" height="70" rx="14" fill="#3d2f5b"/><rect x="280" y="236" width="28" height="56" rx="10" fill="#2f2447"/><rect x="532" y="236" width="28" height="56" rx="10" fill="#2f2447"/>
+<rect x="312" y="196" width="70" height="38" rx="10" fill="#e8b44c"/><rect x="458" y="196" width="70" height="38" rx="10" fill="#c18a52"/>
+<rect x="296" y="292" width="10" height="16" fill="#2f2447"/><rect x="534" y="292" width="10" height="16" fill="#2f2447"/>
+<rect x="100" y="230" width="12" height="44" fill="#5b4636"/><ellipse cx="106" cy="214" rx="32" ry="28" fill="#5f8a5b"/>
+</svg>
+<div><div class="opts" role="group" aria-label="Floor styles">
+<button class="op" data-f="oak" aria-pressed="true"><i style="background:#c18a52"></i><span>Natural oak hardwood<small>Solid or engineered</small></span></button>
+<button class="op" data-f="herr" aria-pressed="false"><i style="background:#9a6538"></i><span>Herringbone wood<small>A classic pattern</small></span></button>
+<button class="op" data-f="lvt" aria-pressed="false"><i style="background:#a9a59e"></i><span>Gray luxury vinyl plank<small>Water resistant LVT</small></span></button>
+<button class="op" data-f="carpet" aria-pressed="false"><i style="background:#6f7f95"></i><span>Plush carpet<small>Including pet-friendly options</small></span></button>
+<button class="op" data-f="tile" aria-pressed="false"><i style="background:#e9e4da;border:1px solid #c9c2b5"></i><span>Vinyl sheet / tile look<small>Easy to clean</small></span></button>
+</div><p class="note">Just a preview. Real samples look different in your own light.</p></div>
+</div></div></section>
+
+<section class="prod"><div class="wrap"><h2>Every kind of floor, under one roof.</h2><p class="lead">Visit the showroom on Jewell Street or shop at home with samples brought to you.</p>
+<div class="grid3">
+<div><h3>Carpet</h3><p>Plush, pet-friendly and commercial carpet, plus custom area rugs.</p></div>
+<div><h3>Hardwood</h3><p>Solid and engineered wood floors, installation and resurfacing.</p></div>
+<div><h3>Laminate, LVT &amp; vinyl</h3><p>Laminate, luxury vinyl tile and plank, linoleum and vinyl sheet.</p></div>
+</div><p class="brands">Mohawk · Shaw · Kane · Tuftex · Mullican · Congoleum</p></div></section>
+
+<section><div class="wrap"><h2>Neighbors keep coming back.</h2>
+<div class="stars"><div class="big">4.9</div><p><b>★★★★★</b><br>From 150 reviews on Yelp. The live site would show your newest reviews right here, automatically.</p></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Book a free in-home estimate</h2><p class="lead">Tell us about the rooms and we'll call to set up a visit with samples.</p>
+<p class="contact">📞 <a href="tel:+19733408283">(973) 340-8283</a><br>📍 99 Jewell Street, Garfield, NJ 07026<br>🚚 Serving Bergen, Passaic, Hudson, Essex and Morris Counties</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Flooring<select><option>Carpet</option><option>Hardwood</option><option>Hardwood resurfacing</option><option>Laminate</option><option>LVT / vinyl</option><option>Not sure yet</option></select></label>
+<label>Rooms &amp; details<textarea placeholder="Which rooms, rough size, timing…"></textarea></label>
+<button class="btn solid" type="submit" style="background:var(--plum);color:#fff">Request my estimate</button><p class="small">Demo only. This form doesn't send anything.</p></form></div></section>
+
+<footer><div class="wrap"><span><b>Carpets 46</b> · Garfield, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19733408283">Call</a><a class="btn" style="background:var(--plum);color:#fff" href="#quote">Free estimate</a></div>
+<script>
+document.querySelectorAll('.op').forEach(function(b){b.addEventListener('click',function(){
+ document.getElementById('floor').setAttribute('fill','url(#'+b.dataset.f+')');
+ document.querySelectorAll('.op').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+});});
+</script>
+</body></html>

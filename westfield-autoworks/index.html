@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Westfield Autoworks | Auto Repair in Westfield, NJ (Concept Preview)</title>
+<meta name="description" content="Concept preview for Westfield Autoworks, an auto repair shop at 400 Central Ave in Westfield, NJ, specializing in Japanese and European vehicles.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0f3b2e;--deep:#0a2a21;--cream:#f4efe4;--amber:#ffb627;--red:#ff5a4e;--ink:#13201b;--muted:#5b6660;--line:rgba(19,32,27,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif;line-height:1;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{background:var(--green);color:var(--cream)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.brand{font-family:'Chakra Petch',system-ui,sans-serif;font-weight:700;font-size:20px;text-decoration:none;letter-spacing:.04em;text-transform:uppercase}
+.brand b{color:var(--amber)}
+.call{background:var(--amber);color:var(--deep);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;font-size:15px}
+/* HERO with ignition bulb-check */
+.hero{background:var(--green);color:var(--cream);padding:40px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.kicker{font-family:'Chakra Petch',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--amber)}
+.hero h1{font-size:clamp(44px,8vw,96px);font-weight:700;margin:14px 0 18px;max-width:11ch}
+.hero p{font-size:19px;max-width:500px;opacity:.85}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--amber);color:var(--deep)}
+.btn.line{border:2px solid var(--cream);color:var(--cream)}
+.rating{margin-top:26px;font-weight:700}.rating span{color:var(--amber);letter-spacing:2px}
+.dash{background:#06140f;border-radius:22px;padding:26px 22px 22px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.06),0 30px 60px -25px rgba(0,0,0,.6)}
+.dash-top{display:flex;justify-content:space-between;font-family:'Chakra Petch',system-ui,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,239,228,.5);margin-bottom:16px}
+.lights{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lt{aspect-ratio:1.25;border-radius:14px;background:rgba(255,255,255,.03);display:grid;place-items:center;border:1px solid rgba(255,255,255,.06)}
+.lt svg{width:46%;height:auto;fill:none;stroke:#2a3a33;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;animation:bulb 2.4s ease-out .4s forwards}
+.lt.r svg{--on:var(--red)}.lt.a svg{--on:var(--amber)}
+@keyframes bulb{0%{stroke:#2a3a33;filter:none}12%,58%{stroke:var(--on);filter:drop-shadow(0 0 7px var(--on))}100%{stroke:#2a3a33;filter:none}}
+.dash-msg{margin-top:16px;font-family:'Chakra Petch',system-ui,sans-serif;font-size:15px;color:var(--amber);min-height:22px;text-align:center}
+.dash-msg{animation:msg 2.8s steps(1) forwards}
+@keyframes msg{0%{opacity:.3}85%{opacity:.3}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.lt svg{animation:none}.dash-msg{animation:none}html{scroll-behavior:auto}}
+section{padding:84px 0}
+h2{font-size:clamp(34px,5vw,54px);font-weight:700;max-width:17ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SERVICES */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.svc div{padding:24px 20px 26px 0;border-bottom:1px solid var(--line)}
+.svc .n{font-family:'Chakra Petch',system-ui,sans-serif;color:var(--green);font-size:14px;letter-spacing:.1em}
+.svc h3{font-size:24px;margin:8px 0 6px}.svc p{color:var(--muted);font-size:16px}
+.spec{margin-top:34px;display:inline-block;background:var(--green);color:var(--cream);padding:12px 18px;border-radius:6px;font-weight:700}
+/* WARNING LIGHT PICKER */
+.picker{background:var(--deep);color:var(--cream)}
+.picker h2{color:var(--cream)}.picker .lead{color:rgba(244,239,228,.72)}
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:40px;align-items:start}
+.pick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pb{background:#06140f;border:2px solid rgba(255,255,255,.08);border-radius:14px;padding:16px 8px 12px;color:var(--cream);cursor:pointer;font:inherit;font-size:14px;display:grid;justify-items:center;gap:8px}
+.pb svg{width:44px;height:36px;fill:none;stroke:#5d6e66;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s,filter .2s}
+.pb[aria-pressed=true]{border-color:var(--amber)}
+.pb[aria-pressed=true] svg{stroke:var(--c);filter:drop-shadow(0 0 6px var(--c))}
+.answer{background:var(--cream);color:var(--ink);border-radius:16px;padding:28px}
+.answer .tag{font-family:'Chakra Petch',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700}
+.answer h3{font-size:30px;margin:8px 0 10px}
+.answer p{color:var(--muted)}
+.answer .btn{margin-top:18px}
+.fine{font-size:14px;color:rgba(244,239,228,.55);margin-top:16px}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quotes blockquote{background:#fff;border-radius:16px;padding:26px;font-family:'Chakra Petch',system-ui,sans-serif;font-size:23px;font-weight:600;line-height:1.2;border-top:6px solid var(--amber)}
+.quotes cite{display:block;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:14px}
+/* QUOTE FORM */
+.quote{background:var(--green);color:var(--cream)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote h2{color:var(--cream)}.quote .lead{color:rgba(244,239,228,.8)}
+.info{margin-top:24px;display:grid;gap:6px;font-weight:500}.info a{text-decoration:none;font-weight:700}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:26px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:12px;border:1.5px solid #d3d6d4;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:90px}
+.demo-note{font-size:13px;color:var(--muted)}
+footer{padding:30px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.hero .wrap,.pk,.quote .grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}section{padding:62px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}.pb{font-size:13px}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Westfield Autoworks by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><div class="wrap"><a class="brand" href="#">Westfield <b>Autoworks</b></a><a class="call" href="tel:+19082329717">(908) 232-9717</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<div><div class="kicker">400 Central Ave · Westfield, NJ</div>
+<h1>All lights off. Back on the road.</h1>
+<p>Trusted repair and maintenance for Japanese and European vehicles, from oil changes and brakes to engine diagnostics.</p>
+<div class="btns"><a class="btn solid" href="#book">Book a service</a><a class="btn line" href="#lights">What's that light?</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 on Google · 104 reviews</div></div>
+<div class="dash" aria-hidden="true"><div class="dash-top"><span>Ignition</span><span>Bulb check</span></div>
+<div class="lights">
+<div class="lt a"><svg viewBox="0 0 48 40"><path d="M10 14h6l3-4h10l3 4h4v4h3v8h-3v4H16l-3-4H8v-8h2z"/><path d="M4 18v8"/></svg></div>
+<div class="lt r"><svg viewBox="0 0 48 40"><circle cx="24" cy="20" r="11"/><path d="M8 9a20 20 0 0 0 0 22M40 9a20 20 0 0 1 0 22M24 14v7M24 25v1"/></svg></div>
+<div class="lt r"><svg viewBox="0 0 48 40"><rect x="7" y="12" width="34" height="20" rx="2"/><path d="M13 12V8h6v4M29 12V8h6v4M14 22h6M31 19v6M28 22h6"/></svg></div>
+<div class="lt r"><svg viewBox="0 0 48 40"><path d="M6 24h22l8-8h6M14 24v-6h10l4 6M36 16l2 4"/><path d="M40 26c0 2-1.5 3-1.5 3S37 28 37 26s1.5-3 1.5-3S40 24 40 26z"/></svg></div>
+<div class="lt a"><svg viewBox="0 0 48 40"><path d="M12 10c-4 6-4 14 0 20h24c4-6 4-14 0-20"/><path d="M24 14v8M24 26v1"/></svg></div>
+<div class="lt r"><svg viewBox="0 0 48 40"><path d="M24 6v18M24 10h6M24 15h6"/><circle cx="24" cy="28" r="4"/><path d="M8 32c4-2 6 2 10 0s6 2 10 0 6 2 10 0"/></svg></div>
+</div><div class="dash-msg">SYSTEM CHECK OK</div></div>
+</div></header>
+
+<section><div class="wrap"><h2>Everything your car needs, under one roof.</h2><p class="lead">Routine care and real repairs, done right and explained clearly.</p>
+<div class="svc">
+<div><span class="n">01</span><h3>Oil changes</h3><p>Routine oil changes to keep your engine running clean.</p></div>
+<div><span class="n">02</span><h3>Brakes</h3><p>Brake inspection and repair, from pads to a full check.</p></div>
+<div><span class="n">03</span><h3>Engine diagnostics</h3><p>Check engine light on? We find out why.</p></div>
+<div><span class="n">04</span><h3>Tires</h3><p>Tire rotation and balancing for a smoother, longer-lasting ride.</p></div>
+<div><span class="n">05</span><h3>Transmission</h3><p>Transmission service to keep shifts smooth.</p></div>
+<div><span class="n">06</span><h3>Safety inspection</h3><p>A full vehicle safety inspection, top to bottom.</p></div>
+</div><span class="spec">Specializing in Japanese &amp; European vehicles</span></div></section>
+
+<section class="picker" id="lights"><div class="wrap"><h2>What's that light on your dash?</h2><p class="lead">Tap the light you're seeing. We'll tell you what it usually means and how soon to bring it in.</p>
+<div class="pk">
+<div class="pick-grid" role="group" aria-label="Dashboard warning lights">
+<button class="pb" data-k="engine" style="--c:#ffb627" aria-pressed="true"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M10 14h6l3-4h10l3 4h4v4h3v8h-3v4H16l-3-4H8v-8h2z"/><path d="M4 18v8"/></svg>Check engine</button>
+<button class="pb" data-k="brake" style="--c:#ff5a4e" aria-pressed="false"><svg viewBox="0 0 48 40" aria-hidden="true"><circle cx="24" cy="20" r="11"/><path d="M8 9a20 20 0 0 0 0 22M40 9a20 20 0 0 1 0 22M24 14v7M24 25v1"/></svg>Brakes</button>
+<button class="pb" data-k="battery" style="--c:#ff5a4e" aria-pressed="false"><svg viewBox="0 0 48 40" aria-hidden="true"><rect x="7" y="12" width="34" height="20" rx="2"/><path d="M13 12V8h6v4M29 12V8h6v4M14 22h6M31 19v6M28 22h6"/></svg>Battery</button>
+<button class="pb" data-k="oil" style="--c:#ff5a4e" aria-pressed="false"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M6 24h22l8-8h6M14 24v-6h10l4 6M36 16l2 4"/><path d="M40 26c0 2-1.5 3-1.5 3S37 28 37 26s1.5-3 1.5-3S40 24 40 26z"/></svg>Oil pressure</button>
+<button class="pb" data-k="tire" style="--c:#ffb627" aria-pressed="false"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M12 10c-4 6-4 14 0 20h24c4-6 4-14 0-20"/><path d="M24 14v8M24 26v1"/></svg>Tire pressure</button>
+<button class="pb" data-k="temp" style="--c:#ff5a4e" aria-pressed="false"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M24 6v18M24 10h6M24 15h6"/><circle cx="24" cy="28" r="4"/><path d="M8 32c4-2 6 2 10 0s6 2 10 0 6 2 10 0"/></svg>Temperature</button>
+</div>
+<div class="answer" aria-live="polite"><div class="tag" id="aTag" style="color:#b57800">Book soon</div><h3 id="aTitle">Check engine light</h3><p id="aText">It can be something small, like a loose gas cap, or an engine or emissions problem. If it's flashing, ease off and call us right away. A diagnostic scan tells us exactly what's going on.</p><a class="btn solid" id="aBtn" href="#book">Book engine diagnostics</a></div>
+</div><p class="fine">General guidance only. Every car is different, so call us if you're not sure.</p></div></section>
+
+<section><div class="wrap"><h2>104 five-star reviews. Here are a few.</h2><p class="lead">Short excerpts from public Google reviews. The live site would show your newest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“The great reviews for this place are legit!”<cite>Fiona L. · Google review</cite></blockquote>
+<blockquote>“Mark did it again! Same liftgate, different issue.”<cite>Gi R. · Google review</cite></blockquote>
+<blockquote>“Very genuine guy, will be coming back for any services I need”<cite>Luis A. · Google review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="book"><div class="wrap grid"><div><h2>Book a service</h2><p class="lead">Tell us about your car and what's going on. We'll call you back to set up a time.</p>
+<div class="info"><a href="tel:+19082329717">(908) 232-9717</a><span>400 Central Ave., Westfield, NJ 07090</span><span>Mon–Fri 8:00 AM – 5:00 PM · Sat 8:00 AM – 1:00 PM · Sun closed</span></div></div>
+<form id="f" onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: the live site would send this to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Year, make &amp; model<input placeholder="e.g. 2017 Subaru Outback"></label>
+<label>Service<select id="svcSel"><option>Engine diagnostics</option><option>Brake inspection &amp; repair</option><option>Oil change</option><option>Tire rotation &amp; balancing</option><option>Transmission service</option><option>Full vehicle safety inspection</option><option>Something else</option></select></label>
+<label>What's going on?<textarea placeholder="Lights, sounds, when it started…"></textarea></label>
+<button class="btn solid" type="submit">Request my appointment</button><p class="demo-note">Demo only. Nothing is sent from this page.</p></form></div></section>
+
+<footer><div class="wrap"><span><b>Westfield Autoworks</b> · 400 Central Ave., Westfield, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19082329717">Call</a><a class="btn" style="background:var(--green);color:#fff" href="#book">Book service</a></div>
+<script>
+const A={
+engine:['Book soon','#b57800','Check engine light','It can be something small, like a loose gas cap, or an engine or emissions problem. If it\'s flashing, ease off and call us right away. A diagnostic scan tells us exactly what\'s going on.','Book engine diagnostics','Engine diagnostics'],
+brake:['Get it checked now','#c62f24','Brake warning light','Check that the parking brake is fully off. If the light stays on, it can mean low brake fluid or a brake system problem. Brakes aren\'t worth waiting on.','Book a brake inspection','Brake inspection & repair'],
+battery:['Get it checked now','#c62f24','Battery / charging light','Your car may be running on battery alone. This usually points to the alternator, the battery or a belt. Head to the shop before the car stalls.','Book a charging check','Engine diagnostics'],
+oil:['Pull over safely','#c62f24','Oil pressure light','Low oil pressure can damage an engine quickly. Pull over when it\'s safe, turn the engine off and give us a call.','Call the shop','Oil change'],
+tire:['Book soon','#b57800','Tire pressure light','One or more tires is low. Top them up, and if the light comes back, you may have a slow leak. We can check it and rotate and balance while the car is here.','Book a tire check','Tire rotation & balancing'],
+temp:['Pull over safely','#c62f24','Engine temperature light','Your engine is running hot. Pull over, let it cool, and don\'t open the radiator cap while it\'s hot. Then give us a call.','Call the shop','Engine diagnostics']};
+const sel=document.getElementById('svcSel');
+document.querySelectorAll('.pb').forEach(b=>b.addEventListener('click',()=>{
+ const d=A[b.dataset.k];
+ document.querySelectorAll('.pb').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const t=document.getElementById('aTag');t.textContent=d[0];t.style.color=d[1];
+ document.getElementById('aTitle').textContent=d[2];document.getElementById('aText').textContent=d[3];
+ const btn=document.getElementById('aBtn');btn.textContent=d[4];
+ btn.href=d[4]==='Call the shop'?'tel:+19082329717':'#book';
+ [...sel.options].forEach(o=>{if(o.text===d[5])sel.value=o.value});
+}));
+</script>
+</body></html>
