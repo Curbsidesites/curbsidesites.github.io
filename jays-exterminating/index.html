@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jay's Exterminating Services — Concept Preview</title>
+<meta name="description" content="Family-owned pest control in Livingston, NJ since 1966. Residential and commercial service for ants, rodents, termites, bees, bed bugs and more.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#123a2c;--pine2:#1c5440;--cream:#f5f0e4;--orange:#ea6a1f;--ink:#14201b;--muted:#5a6660}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Archivo;font-weight:900;font-size:21px;text-decoration:none;color:var(--pine)}
+.brand small{display:block;font-family:'IBM Plex Sans';font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.call{background:var(--pine);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:8px;font-size:15px}
+.hero{background:var(--pine);color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
+.hero:after{content:"1966";position:absolute;right:-20px;bottom:-60px;font-family:Archivo;font-weight:900;font-size:clamp(160px,28vw,360px);color:rgba(255,255,255,.05);line-height:1}
+.hero h1{font-size:clamp(48px,9vw,116px);font-weight:900;max-width:10ch;position:relative;z-index:1}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{font-size:19px;max-width:540px;margin:20px 0 28px;opacity:.88;position:relative;z-index:1}
+.btns{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 24px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--orange);color:#1a0d04}
+.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.rating{margin-top:30px;font-weight:600;position:relative;z-index:1}.rating span{color:#ffc24a;letter-spacing:2px}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.4vw,60px);font-weight:900;max-width:15ch;color:var(--pine)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* PEST PICKER */
+.picker{margin-top:40px;display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start}
+.pests{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pest{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid #e2dccd;border-radius:12px;padding:14px;font:inherit;font-weight:600;font-size:16px;cursor:pointer;text-align:left;color:var(--ink);transition:transform .15s,border-color .15s}
+.pest:hover{transform:translateY(-2px)}
+.pest[aria-pressed=true]{border-color:var(--orange);background:#fff7f1}
+.pest svg{width:30px;height:30px;flex:none}
+.card{background:var(--pine);color:#fff;border-radius:18px;padding:32px;min-height:300px;position:sticky;top:20px}
+.card .tag{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#ffc24a;font-weight:600}
+.card h3{font-size:clamp(30px,4vw,44px);margin:10px 0 14px;font-weight:900}
+.card p{opacity:.88}.card ul{margin:16px 0 24px 20px;opacity:.9}
+.card.flash{animation:pop .35s ease}
+@keyframes pop{from{opacity:.4;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* SERVICES */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
+.svc div{padding:22px 0;border-top:2px solid var(--pine)}
+.svc h3{font-size:22px;margin-bottom:6px;color:var(--pine)}.svc p{color:var(--muted);font-size:16px}
+/* STORY */
+.story{background:#ebe3d1}
+.timeline{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.timeline b{font-family:Archivo;font-weight:900;font-size:48px;color:var(--orange);display:block;line-height:1}
+.timeline p{color:var(--ink);margin-top:8px}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.quotes blockquote{background:#fff;border-radius:16px;padding:26px;font-family:Archivo;font-weight:800;font-size:22px;line-height:1.2;color:var(--pine)}
+.quotes cite{display:block;font-family:'IBM Plex Sans';font-size:14px;font-weight:500;font-style:normal;color:var(--muted);margin-top:14px}
+/* FORM */
+.quote{background:var(--pine);color:#fff}
+.quote h2{color:#fff}.quote .lead{color:rgba(255,255,255,.8)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4d0c6;border-radius:10px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:500;line-height:1.9}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:820px){.picker,.quote .grid,.svc,.timeline,.quotes{grid-template-columns:1fr}section{padding:64px 0}.card{position:static;min-height:0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Jay's Exterminating Services by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Jay's Exterminating<small>Livingston, NJ · Since 1966</small></a><a class="call" href="tel:+19739925131">(973) 992-5131</a></nav>
+
+<header class="hero"><div class="wrap">
+<h1>Pests out. <em>Family</em> in.</h1>
+<p>Family-owned pest control for homes and businesses in Livingston and Northern New Jersey. Ants, rodents, termites, bees, bed bugs and more.</p>
+<div class="btns"><a class="btn solid" href="#bugging">What's bugging you?</a><a class="btn line" href="tel:+19739925131">Call (973) 992-5131</a></div>
+<div class="rating"><span>★★★★★</span> 4.7 stars from 37 customer reviews</div>
+</div></header>
+
+<section id="bugging"><div class="wrap"><h2>What's bugging you?</h2><p class="lead">Tap the pest you're seeing. We'll show you how Jay's handles it and get your inspection started.</p>
+<div class="picker">
+<div class="pests" role="group" aria-label="Choose a pest">
+<button class="pest" data-k="ants" aria-pressed="true"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="16" r="4" fill="#123a2c"/><circle cx="17" cy="16" r="3" fill="#123a2c"/><ellipse cx="25" cy="16" rx="5" ry="4" fill="#123a2c"/><path d="M14 12l-3-5M18 12l2-5M14 20l-3 5M18 20l2 5" stroke="#123a2c" stroke-width="1.6"/></svg>Ants</button>
+<button class="pest" data-k="rodents" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="15" cy="19" rx="10" ry="7" fill="#123a2c"/><circle cx="23" cy="12" r="3.5" fill="#123a2c"/><path d="M5 20c-3 0-4 4-1 6" stroke="#123a2c" stroke-width="1.8" fill="none"/></svg>Mice &amp; rats</button>
+<button class="pest" data-k="termites" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="18" rx="5" ry="9" fill="#123a2c"/><circle cx="16" cy="7" r="3.5" fill="#ea6a1f"/><path d="M11 15H5M11 20H5M21 15h6M21 20h6" stroke="#123a2c" stroke-width="1.6"/></svg>Termites</button>
+<button class="pest" data-k="bees" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="18" rx="8" ry="6" fill="#ffc24a"/><path d="M13 12.5v11M18 12.5v11" stroke="#123a2c" stroke-width="2.4"/><ellipse cx="12" cy="10" rx="5" ry="3" fill="#cfe1d8"/><ellipse cx="20" cy="10" rx="5" ry="3" fill="#cfe1d8"/></svg>Bees &amp; wasps</button>
+<button class="pest" data-k="bedbugs" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="18" rx="8" ry="9" fill="#8a3b1c"/><circle cx="16" cy="8" r="3" fill="#8a3b1c"/><path d="M8 14H4M8 20H4M24 14h4M24 20h4" stroke="#8a3b1c" stroke-width="1.6"/></svg>Bed bugs</button>
+<button class="pest" data-k="mosquitoes" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24L16 14l8 10" stroke="#123a2c" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="13" rx="2.5" ry="7" fill="#123a2c"/><ellipse cx="10" cy="9" rx="5" ry="2.4" fill="#cfe1d8"/><ellipse cx="22" cy="9" rx="5" ry="2.4" fill="#cfe1d8"/></svg>Mosquitoes &amp; ticks</button>
+<button class="pest" data-k="crickets" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="15" cy="17" rx="8" ry="5" fill="#7a5a3a"/><path d="M20 20l6 8M10 20l-4 7M22 13l6-8" stroke="#7a5a3a" stroke-width="1.8"/></svg>Spider crickets</button>
+<button class="pest" data-k="centipedes" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22c6-10 18-10 24 0" stroke="#123a2c" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M8 15l-2-4M13 12l-1-4M19 12l1-4M24 15l2-4" stroke="#123a2c" stroke-width="1.4"/></svg>Centipedes</button>
+</div>
+<div class="card" id="card" aria-live="polite"><span class="tag" id="ctag">Ant control</span><h3 id="ch">Ants in the kitchen?</h3><p id="cp">Ants can show up overnight and keep coming back. Jay's handles ant control for homes and businesses across Northern New Jersey.</p><ul id="cl"><li>Residential and commercial service</li><li>Ask about seasonal home service plans</li></ul><a class="btn solid" href="#quote" id="cbtn">Book an ant inspection</a></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Homes and businesses</h2><div class="svc">
+<div><h3>Residential service</h3><p>Treatment for the pests that move into Northern New Jersey homes, season after season.</p></div>
+<div><h3>Commercial service</h3><p>Pest control for local businesses, offices and properties.</p></div>
+<div><h3>Home service plans</h3><p>Ongoing coverage so you're not calling only after there's a problem.</p></div>
+<div><h3>Termite control</h3><p>Inspection and treatment to protect the structure of your home.</p></div>
+<div><h3>Mosquito &amp; tick control</h3><p>Yard treatments for the warmer months.</p></div>
+<div><h3>Event sprays</h3><p>One-time treatments before a backyard party or outdoor event.</p></div>
+</div></div></section>
+
+<section class="story"><div class="wrap"><h2>Three generations, one family</h2><p class="lead">Jay's has been a family business from day one.</p>
+<div class="timeline"><div><b>1966</b><p>Joseph and Loretta Siegel start a small family pest control company.</p></div><div><b>1983</b><p>Dan Siegel takes over as owner-operator.</p></div><div><b>Today</b><p>Dan's sons Brenden and Matthew are part of the business.</p></div></div></div></section>
+
+<section><div class="wrap"><h2>What customers say</h2><p class="lead">Short excerpts from public Google reviews. The live site would show your newest reviews automatically.</p>
+<div class="quotes"><blockquote>“Very pleased that I found this local company in a pinch”<cite>Brian B. · Google review</cite></blockquote><blockquote>“Wonderful service and very effective.”<cite>Patrick L. · Google review</cite></blockquote><blockquote>“Your technician did an outstanding job, very friendly and polite”<cite>Ron M. · Google review</cite></blockquote></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Book an inspection</h2><p class="lead">Tell us what you're seeing and where. We'll call you back to set up a visit.</p>
+<p class="contact">📞 <a href="tel:+19739925131">(973) 992-5131</a><br>✉️ <a href="mailto:info@jaysexterminating.com">info@jaysexterminating.com</a><br>📍 631 W Mt Pleasant Ave, Livingston, NJ 07039</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to Jay\'s';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>What are you seeing?<select id="pestsel"><option value="ants">Ants</option><option value="rodents">Mice &amp; rats</option><option value="termites">Termites</option><option value="bees">Bees &amp; wasps</option><option value="bedbugs">Bed bugs</option><option value="mosquitoes">Mosquitoes &amp; ticks</option><option value="crickets">Spider crickets</option><option value="centipedes">Centipedes</option><option value="other">Something else</option></select></label>
+<label>Home or business?<select><option>Home</option><option>Business</option></select></label>
+<label>Details<textarea placeholder="Where you're seeing them, how long it's been going on…"></textarea></label>
+<button class="btn solid" type="submit">Request my inspection</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Jay's Exterminating Services</b> · Livingston, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19739925131">Call</a><a class="btn" style="background:var(--pine);color:#fff" href="#quote">Book inspection</a></div>
+<script>
+const P={
+ants:["Ant control","Ants in the kitchen?","Ants can show up overnight and keep coming back. Jay's handles ant control for homes and businesses across Northern New Jersey.",["Residential and commercial service","Ask about seasonal home service plans"],"ant"],
+rodents:["Rodent control","Hearing scratching in the walls?","Mice and rats look for a way in when the weather turns. Jay's handles rodent control for homes and businesses.",["Homes, garages and basements","Commercial properties too"],"rodent"],
+termites:["Termite control","Worried about termites?","Termites can do damage for a long time before you see it. An inspection tells you what's going on and what it takes to protect the house.",["Termite control for homes","Call to set up an inspection"],"termite"],
+bees:["Bee control","Bees or wasps by the door?","A nest near an entrance or deck makes it hard to enjoy the yard. Jay's takes care of it so you can use your space again.",["Nests on homes, decks and sheds","Call before you try to knock it down"],"bee"],
+bedbugs:["Bed bug control","Think it's bed bugs?","Bed bugs spread fast and are hard to get rid of on your own. Jay's offers bed bug control.",["Homes and businesses","Call to set up an inspection"],"bed bug"],
+mosquitoes:["Mosquito & tick control","Can't enjoy the backyard?","Yard treatments help cut down on mosquitoes and ticks through the warmer months. One-time event sprays are available too.",["Seasonal yard treatments","One-time special event sprays"],"yard"],
+crickets:["Spider cricket control","Spider crickets in the basement?","They jump, they multiply, and they love damp basements. Jay's offers spider cricket control.",["Basements and crawl spaces","Seasonal specials available"],"spider cricket"],
+centipedes:["Centipede & millipede control","Centipedes on the floor?","House centipedes and millipedes usually point to moisture. Jay's offers centipede and millipede control.",["Basements, bathrooms and garages","Clover mite treatment too"],"centipede"]};
+const card=document.getElementById('card');
+document.querySelectorAll('.pest').forEach(b=>b.addEventListener('click',()=>{
+ const d=P[b.dataset.k];
+ document.getElementById('ctag').textContent=d[0];document.getElementById('ch').textContent=d[1];document.getElementById('cp').textContent=d[2];
+ document.getElementById('cl').innerHTML=d[3].map(x=>'<li>'+x+'</li>').join('');
+ document.getElementById('cbtn').textContent='Book a '+d[4]+' inspection';
+ document.getElementById('pestsel').value=b.dataset.k;
+ document.querySelectorAll('.pest').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');
+}));
+</script>
+</body></html>
