@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Airtek Mechanical Heating &amp; Cooling — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1b2a;--paper:#f4f6f8;--muted:#5a6672;--cold:#1f6fd1;--warm:#e2572b;--h:205;--accent:#ffd166}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto;gap:12px}
+.brand{font-family:Unbounded,system-ui,sans-serif;font-weight:800;font-size:18px;text-decoration:none}
+.brand small{display:block;font-family:Karla,system-ui,sans-serif;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO: thermostat shifts the room from cold to warm */
+.hero{position:relative;overflow:hidden;color:#fff;background:#1d5bb8;transition:background .35s ease}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.18),transparent 45%),radial-gradient(circle at 10% 90%,rgba(0,0,0,.25),transparent 50%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero h1{font-size:clamp(38px,7.4vw,92px);font-weight:800;max-width:11ch}
+.hero p{font-size:19px;max-width:520px;margin:18px 0 26px;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--accent);color:var(--ink)}
+.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:26px;font-weight:700}.rating span{color:var(--accent);letter-spacing:2px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:28px;padding:26px;text-align:center;backdrop-filter:blur(4px)}
+.dial{position:relative;width:min(240px,62vw);aspect-ratio:1;margin:0 auto}
+.dial svg{width:100%;height:100%;transform:rotate(135deg)}
+.dial .track{fill:none;stroke:rgba(255,255,255,.22);stroke-width:14;stroke-linecap:round}
+.dial .fill{fill:none;stroke:#fff;stroke-width:14;stroke-linecap:round;transition:stroke-dashoffset .25s ease}
+.dial .read{position:absolute;inset:0;display:grid;place-content:center}
+.dial b{font-family:Unbounded,system-ui,sans-serif;font-size:clamp(44px,12vw,64px);font-weight:800;line-height:1}
+.dial em{font-style:normal;font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-top:6px}
+.stat input{width:100%;margin-top:18px;accent-color:#fff;height:28px;cursor:pointer}
+.stat .hint{font-size:14px;opacity:.85;margin-top:6px;min-height:44px}
+.flake,.flame{position:absolute;font-size:22px;opacity:0;transition:opacity .4s}
+@media (prefers-reduced-motion:reduce){.hero,.dial .fill,.flake,.flame{transition:none}}
+section{padding:88px 0}
+h2{font-size:clamp(30px,4.6vw,52px);font-weight:800;max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc div{background:#fff;border-radius:18px;padding:24px;border-top:6px solid var(--c)}
+.svc h3{font-size:18px;margin-bottom:8px}.svc p{color:var(--muted);font-size:16px}
+.brands{margin-top:28px;color:var(--muted);font-size:15px}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Unbounded,system-ui,sans-serif;font-size:clamp(19px,2.2vw,24px);font-weight:500;line-height:1.3;border-left:6px solid var(--warm);padding-left:18px}
+.quotes cite{display:block;font-family:Karla,system-ui,sans-serif;font-size:15px;font-style:normal;color:var(--muted);margin-top:10px}
+.towns{background:var(--ink);color:#fff}.towns h2{color:#fff}.towns .lead{color:rgba(255,255,255,.72)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.chips span{border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;font-weight:700}
+.quote{background:linear-gradient(135deg,var(--cold),var(--warm));color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:#fff;opacity:.9}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d3d8de;border-radius:10px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:600}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.hero .wrap,.quote .grid{grid-template-columns:1fr}.svc,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1}body{padding-bottom:72px}nav .call{display:none}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Airtek Mechanical Heating &amp; Cooling by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Airtek Mechanical<small>Heating &amp; Cooling · Lyndhurst, NJ</small></a><a class="call" href="tel:+12016686366">(201) 668-6366</a></nav>
+<header class="hero" id="hero"><div class="wrap">
+<div><h1 id="headline">Too cold? Too hot? We fix that.</h1>
+<p>Heating and air conditioning repair, boilers, water heaters and tune-ups for homes and businesses in Lyndhurst, Nutley, Belleville and nearby.</p>
+<div class="btns"><a class="btn solid" href="#quote">Book a service call</a><a class="btn line" href="tel:+12016686366">Call (201) 668-6366</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 stars on Google</div></div>
+<div class="stat"><div class="dial"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="50" stroke-dasharray="235.6 314.2"/><circle class="fill" id="arc" cx="60" cy="60" r="50" stroke-dasharray="235.6 314.2" stroke-dashoffset="0"/></svg>
+<div class="read"><b id="temp">62°</b><em id="mode">Brrr</em></div></div>
+<label for="t" style="font-size:15px">Drag to set the temperature</label>
+<input id="t" type="range" min="58" max="80" value="62" aria-describedby="hint">
+<p class="hint" id="hint">Furnace or boiler not keeping up? We repair and service most makes.</p></div>
+</div></header>
+
+<section><div class="wrap"><h2>Heating, cooling and everything in between</h2><p class="lead">Residential, commercial and industrial service. One call gets you a technician who knows your system.</p>
+<div class="svc">
+<div style="--c:#1f6fd1"><h3>Air conditioning</h3><p>Central AC, ductless mini-split systems, rooftop package units and window units.</p></div>
+<div style="--c:#e2572b"><h3>Heating &amp; boilers</h3><p>Furnace, boiler and radiant heat repair, including steam boilers and combi units.</p></div>
+<div style="--c:#f2a541"><h3>Water heaters</h3><p>Hot water heater repair and replacement when yours quits.</p></div>
+<div style="--c:#2a9d8f"><h3>Maintenance tune-ups</h3><p>A 10-point check that keeps your system running when you need it most.</p></div>
+<div style="--c:#6c63ff"><h3>Indoor air quality</h3><p>Aprilaire whole-house air quality systems for cleaner air in every room.</p></div>
+<div style="--c:#0d1b2a"><h3>System replacement</h3><p>Carrier, Lennox and York equipment when it's time for something new.</p></div>
+</div>
+<p class="brands">Boilers we work on include Baxi, Celtic, Laars, Navien, Munchkin, Dunkirk and Embassy.</p></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>5.0 stars from Google reviewers</h2><p class="lead">Short excerpts from public Google reviews. The live site would show your latest reviews automatically.</p>
+<div class="quotes"><blockquote>“…did a fantastic job performing maintenance on my steam boiler.”<cite>Google review</cite></blockquote><blockquote>“replaced the busted capacitor and we were back up and cooling within the hour.”<cite>Google review</cite></blockquote><blockquote>“very knowledgeable about hvac and does a very good job in repairs and maintenance”<cite>Google review</cite></blockquote></div></div></section>
+
+<section class="towns"><div class="wrap"><h2>Where we work</h2><p class="lead">Based in Lyndhurst, with an office in Upper Montclair, serving Northern New Jersey.</p>
+<div class="chips"><span>Lyndhurst</span><span>Nutley</span><span>Belleville</span><span>Kearny</span><span>Secaucus</span><span>Rutherford</span><span>Upper Montclair</span></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Book a service call</h2><p class="lead">Tell us what's going on with your system and we'll call you back to set a time.</p>
+<p class="contact">📞 <a href="tel:+12016686366">(201) 668-6366</a> · Lyndhurst<br>📞 <a href="tel:+19734532787">(973) 453-2787</a> · Upper Montclair</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label><label>Town<input autocomplete="address-level2"></label>
+<label>What do you need?<select><option>No heat / boiler problem</option><option>AC not cooling</option><option>Ductless mini-split</option><option>Water heater</option><option>Maintenance tune-up</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="Make of your system, what it's doing, best time to reach you…"></textarea></label>
+<button class="btn solid" type="submit">Request service</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Airtek Mechanical Heating &amp; Cooling LLC</b> · Lyndhurst, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+12016686366">Call</a><a class="btn" style="background:var(--ink);color:#fff" href="#quote">Book service</a></div>
+<script>
+(function(){
+ var r=document.getElementById('t'),hero=document.getElementById('hero'),temp=document.getElementById('temp'),mode=document.getElementById('mode'),hint=document.getElementById('hint'),arc=document.getElementById('arc'),h1=document.getElementById('headline');
+ function set(){var v=+r.value,f=(v-58)/22;
+  var a=[29,91,184],b=[214,72,24];hero.style.background='rgb('+a.map(function(x,i){return Math.round(x+(b[i]-x)*f)}).join(',')+')';
+  temp.textContent=v+'°';arc.setAttribute('stroke-dashoffset',(235.6*(1-f)).toFixed(1));
+  if(v<66){mode.textContent='Brrr';hint.textContent='Furnace or boiler not keeping up? We repair and service most makes.';h1.textContent='Too cold? We fix that.';}
+  else if(v<73){mode.textContent='Just right';hint.textContent='Keep it this way with a 10-point maintenance tune-up.';h1.textContent='Comfort, all year long.';}
+  else{mode.textContent='Too hot';hint.textContent='AC blowing warm air? Central, ductless and rooftop units repaired.';h1.textContent='Too hot? We fix that.';}
+ }
+ r.addEventListener('input',set);set();
+})();
+</script>
+</body></html>
