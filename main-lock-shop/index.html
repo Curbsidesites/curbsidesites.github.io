@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Main Lock Shop | Concept Preview</title>
+<meta name="description" content="Locksmith on Main Street in Hackensack, NJ: home, car, business, safes and security. Concept preview by Curbside Sites.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#121212;--coal:#1d1d1f;--brass:#d4a017;--brass2:#f1c94b;--steel:#e9e7e2;--muted:#6a6862}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--black);background:var(--steel);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;line-height:.92;text-transform:uppercase;letter-spacing:.005em}
+a{color:inherit}:focus-visible{outline:3px solid var(--brass2);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--brass);color:#000;font-size:13px;text-align:center;padding:8px 12px;font-weight:500}
+.top{background:var(--black);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Big Shoulders Display';font-weight:900;font-size:26px;text-decoration:none;text-transform:uppercase}.brand span{color:var(--brass)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:3px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.brass{background:var(--brass);color:#000}.btn.line{border:2px solid #fff;color:#fff}.btn.dark{background:var(--black);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding-top:40px;padding-bottom:70px}
+.hero h1{font-size:clamp(60px,11vw,150px)}.hero h1 span{color:var(--brass)}
+.hero p{font-size:19px;opacity:.8;max-width:500px;margin:16px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.stars{margin-top:22px;font-weight:700}.stars i{color:var(--brass2);font-style:normal;letter-spacing:2px}
+.lock{width:100%;max-width:300px;justify-self:center}
+.shackle{animation:open .6s ease-out 1.5s forwards}
+.key{transform-origin:150px 214px;animation:turn .7s ease-in-out .8s forwards}
+@keyframes turn{to{transform:rotate(90deg)}}
+@keyframes open{to{transform:translateY(-26px)}}
+section{padding:84px 0}
+h2{font-size:clamp(44px,7vw,84px);max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:12px}
+.need{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:34px}
+.need button{font:inherit;font-weight:700;font-size:17px;padding:22px 10px;border:2px solid var(--black);background:#fff;cursor:pointer;border-radius:4px;display:grid;gap:6px;justify-items:center}
+.need button span{font-size:30px}
+.need button[aria-pressed=true]{background:var(--black);color:var(--brass2)}
+.out{margin-top:20px;background:#fff;padding:28px;border-left:10px solid var(--brass);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.out h3{font-size:40px;margin-bottom:8px}.out ul{list-style:none;columns:2;column-gap:24px;color:var(--muted)}
+.out li::before{content:"— ";color:var(--brass)}
+.brands{background:var(--coal);color:#fff}.brands .lead{color:rgba(255,255,255,.7)}
+.logos{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.logos span{border:1.5px solid rgba(255,255,255,.3);padding:12px 20px;font-weight:700;font-size:18px;border-radius:3px}
+.rate{display:flex;align-items:center;gap:26px;margin-top:30px;background:#fff;padding:28px;border-radius:4px;flex-wrap:wrap}
+.rate b{font-family:'Big Shoulders Display';font-size:92px;line-height:.8}
+.rate i{color:var(--brass);font-style:normal;font-size:26px;letter-spacing:3px}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:20px}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.15)}
+.contact{line-height:2;font-size:18px}.contact a{text-decoration:none;font-weight:700}
+form{background:#fff;padding:26px;display:grid;gap:12px;border-radius:4px;margin-top:22px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfccc4;border-radius:3px;font:inherit;font-size:16px}
+footer{padding:30px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.callbar{display:none}
+@media(prefers-reduced-motion:reduce){.key{animation:none;transform:rotate(90deg)}.shackle{animation:none;transform:translateY(-26px)}html{scroll-behavior:auto}}
+@media(max-width:860px){.hero .wrap,.visit .grid,.out{grid-template-columns:1fr}.need{grid-template-columns:repeat(3,1fr)}.out ul{columns:1}section{padding:60px 0}.lock{max-width:200px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .btn{display:none}}
+@media(max-width:460px){.need{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Main Lock Shop by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">Main <span>Lock</span> Shop</a><a class="btn brass" href="tel:+12013420530">201-342-0530</a></nav>
+<header class="hero"><div class="wrap"><div>
+<h1>Locked out? <span>We're on Main.</span></h1>
+<p>Home, car and business locks, safes and security systems from the lock shop at 762 Main Street, proudly serving Bergen County.</p>
+<div class="btns"><a class="btn brass" href="tel:+12013420530">Call 201-342-0530</a><a class="btn line" href="#need">What do you need?</a></div>
+<div class="stars"><i>★★★★★</i> 4.7 stars from 28 reviews on Yelp</div></div>
+<svg class="lock" viewBox="0 0 300 320" role="img" aria-label="A key turns and a padlock opens">
+<path class="shackle" d="M95 140 V95 a55 55 0 0 1 110 0 V140" fill="none" stroke="#bfbfbf" stroke-width="22"/>
+<rect x="60" y="130" width="180" height="170" rx="18" fill="#d4a017"/><rect x="60" y="130" width="180" height="20" rx="10" fill="#f1c94b"/>
+<g class="key"><circle cx="150" cy="214" r="18" fill="#121212"/><rect x="144" y="214" width="12" height="44" fill="#121212"/></g></svg>
+</div></header></div>
+
+<section id="need"><div class="wrap"><h2>What do you need?</h2><p class="lead">Tap one. Then give us a call or stop by the shop.</p>
+<div class="need" role="group" aria-label="Choose a service"><button aria-pressed="true" data-k="0"><span>🏠</span>Home</button><button aria-pressed="false" data-k="1"><span>🚗</span>Car</button><button aria-pressed="false" data-k="2"><span>🏢</span>Business</button><button aria-pressed="false" data-k="3"><span>🔐</span>Safe</button><button aria-pressed="false" data-k="4"><span>📹</span>Security</button></div>
+<div class="out" aria-live="polite"><div><h3 id="oh"></h3><ul id="ol"></ul></div><a class="btn dark" href="tel:+12013420530">Call the shop</a></div></div></section>
+
+<section class="brands"><div class="wrap"><h2>High-security locks</h2><p class="lead">When a standard lock isn't enough, we carry and install the brands that are hard to pick and hard to copy.</p>
+<div class="logos"><span>Medeco</span><span>Kaba Peaks</span><span>Mul-T-Lock</span><span>Shabbos locks</span><span>Key duplication</span></div></div></section>
+
+<section><div class="wrap"><h2>Hackensack trusts us</h2>
+<div class="rate"><b>4.7</b><div><i>★★★★★</i><p>From 28 reviews on Yelp. The live site would show your newest reviews right here, automatically.</p></div></div></div></section>
+
+<section class="visit" style="padding-top:0"><div class="wrap"><h2>Visit the shop</h2><div class="grid">
+<div><p class="contact">📍 762 Main St, Hackensack, NJ 07601<br>📞 <a href="tel:+12013420530">201-342-0530</a><br>📞 Toll free <a href="tel:+18004473454">800-447-3454</a><br>✉️ <a href="mailto:mainlockshop@aol.com">mainlockshop@aol.com</a></p>
+<ul class="hours" style="margin-top:16px"><li><span>Mon–Fri</span><span>8:15am – 5pm</span></li><li><span>Saturday</span><span>9am – 1pm</span></li></ul></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select><option>Home locks</option><option>Car keys</option><option>Business / access control</option><option>Safe</option><option>Security system</option></select></label>
+<label>Details<textarea rows="3" placeholder="What's going on?"></textarea></label>
+<button class="btn brass" type="submit">Request a callback</button></form></div></div></section>
+<footer><div class="wrap"><span><b>Main Lock Shop</b> · Hackensack, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn brass" href="tel:+12013420530">Call</a><a class="btn dark" href="#need">Services</a></div>
+<script>
+var N=[['Home',['Home locks','Cylinder rekeying','Same-day lockout service','Key duplication','Fire & burglary safes','Padlocks']],
+['Car',['Car lock installation & repair','Transponder keys','Foreign car keys','Lost key replacement']],
+['Business',['Card access control','Exit devices','Master key systems','Electromagnetic locks','Door hardware']],
+['Safe',['Safe & vault repair','Combination changes','Safe lock installation','Fire & burglary safes']],
+['Security',['Intercoms','Alarms','Classroom lockdown systems','Access control systems']]];
+function pick(i){document.getElementById('oh').textContent=N[i][0];document.getElementById('ol').innerHTML=N[i][1].map(function(s){return '<li>'+s+'</li>'}).join('');
+document.querySelectorAll('.need button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k==i)})}
+document.querySelectorAll('.need button').forEach(function(b){b.onclick=function(){pick(+b.dataset.k)}});pick(0);
+</script>
+</body></html>

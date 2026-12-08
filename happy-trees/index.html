@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Happy Trees | Concept Preview</title>
+<meta name="description" content="Tree removal, trimming and stump removal in Bloomfield, Montclair, Nutley and nearby towns. Concept preview by Curbside Sites.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1e3d2f;--leaf:#4f8a3c;--lime:#c6e36b;--cream:#f6f1e6;--bark:#6b4a2f;--muted:#5d665e}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--forest);background:var(--cream);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid #e07a1f;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Fraunces;font-weight:900;font-size:24px;text-decoration:none}.brand span{color:var(--leaf)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.lime{background:var(--lime);color:var(--forest)}.btn.forest{background:var(--forest);color:#fff}.btn.line{border:2px solid var(--forest)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center;padding-top:40px;padding-bottom:70px}
+.hero h1{font-size:clamp(52px,9vw,116px);font-weight:900}
+.hero h1 em{font-style:italic;color:var(--leaf)}
+.hero p{font-size:19px;color:var(--muted);max-width:500px;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.stars{margin-top:22px;font-weight:700}.stars i{color:#e0a100;font-style:normal;letter-spacing:2px}
+.grow{width:100%;max-width:420px;justify-self:center}
+.grow .c{transform-origin:200px 300px;transform:scale(0);animation:pop .7s cubic-bezier(.3,1.5,.5,1) forwards}
+.grow .c2{animation-delay:.25s}.grow .c3{animation-delay:.45s}.grow .c4{animation-delay:.6s}
+@keyframes pop{to{transform:scale(1)}}
+section{padding:84px 0}
+h2{font-size:clamp(36px,5.4vw,62px);font-weight:900;max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:12px}
+/* trim slider */
+.trim{background:var(--forest);color:#fff}.trim .lead{color:rgba(255,255,255,.75)}
+.ba{position:relative;margin-top:36px;border-radius:20px;overflow:hidden;max-width:860px;aspect-ratio:16/10;background:#a9cfe0;touch-action:pan-y}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-2px);pointer-events:none}
+.ba .bar::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--forest);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:20px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba:has(input:focus-visible){outline:3px solid #e07a1f;outline-offset:4px}
+.tag{position:absolute;top:14px;background:rgba(0,0,0,.55);color:#fff;font-size:14px;font-weight:700;padding:6px 12px;border-radius:99px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.svc div{background:#fff;border-radius:16px;padding:24px}
+.svc h3{font-size:24px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.towns span{background:#e6eddc;padding:7px 14px;border-radius:99px;font-weight:500;font-size:15px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
+blockquote{font-family:Fraunces;font-size:clamp(24px,3vw,34px);font-weight:600;line-height:1.2;border-top:6px solid var(--leaf);padding-top:18px}
+cite{display:block;font-family:'DM Sans';font-style:normal;font-size:15px;color:var(--muted);margin-top:10px}
+.quote{background:#e6eddc}.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{background:#fff;border-radius:18px;padding:26px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd8c6;border-radius:10px;font:inherit;font-size:16px}
+.contact{margin-top:22px;font-weight:500;line-height:1.9}.contact a{text-decoration:none;font-weight:700}
+footer{padding:30px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.callbar{display:none}
+@media(prefers-reduced-motion:reduce){.grow .c{animation:none;transform:none}html{scroll-behavior:auto}}
+@media(max-width:860px){.hero .wrap,.quotes,.quote .grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}section{padding:60px 0}.grow{max-width:300px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .btn{display:none}}
+@media(max-width:500px){.svc{grid-template-columns:1fr}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Happy Trees by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Happy <span>Trees</span></a><a class="btn forest" href="tel:+19733380506">(973) 338-0506</a></nav>
+<header class="hero"><div class="wrap"><div>
+<h1>Healthier trees. <em>Happier</em> yards.</h1>
+<p>Tree removal, trimming and stump grinding across Bloomfield, Montclair, Nutley and the Caldwells. Founder Marvin Monge and his crew leave the yard clean.</p>
+<div class="btns"><a class="btn lime" href="#quote">Free quote</a><a class="btn line" href="tel:+19736413396">Emergency: (973) 641-3396</a></div>
+<div class="stars"><i>★★★★★</i> 4.9 stars from 54 reviews on Angi</div></div>
+<svg class="grow" viewBox="0 0 400 340" role="img" aria-label="A tree grows its canopy">
+<ellipse cx="200" cy="322" rx="140" ry="12" fill="#d8d0bd"/><path d="M188 320 L192 200 L170 160 L184 156 L200 186 L214 150 L228 156 L208 204 L212 320 Z" fill="#6b4a2f"/>
+<circle class="c" cx="200" cy="130" r="92" fill="#4f8a3c"/><circle class="c c2" cx="130" cy="160" r="60" fill="#5e9a48"/><circle class="c c3" cx="272" cy="156" r="62" fill="#3f7a31"/><circle class="c c4" cx="205" cy="70" r="56" fill="#6aa852"/></svg>
+</div></header>
+
+<section class="trim"><div class="wrap"><h2>Drag to see a proper trim.</h2><p class="lead">Thinning and shaping let in light and air, take weight off heavy limbs, and keep branches off the roof.</p>
+<div class="ba" id="ba">
+<svg viewBox="0 0 800 500" aria-hidden="true"><rect width="800" height="500" fill="#a9cfe0"/><rect y="400" width="800" height="100" fill="#7fae5a"/><rect x="520" y="250" width="220" height="150" fill="#e8e1d2"/><path d="M500 255 L630 170 L760 255 Z" fill="#7b5a44"/>
+<rect x="388" y="250" width="26" height="160" fill="#6b4a2f"/><circle cx="400" cy="200" r="150" fill="#2f5e25"/><circle cx="300" cy="230" r="100" fill="#376b2b"/><circle cx="520" cy="210" r="120" fill="#2b5622"/><circle cx="420" cy="100" r="100" fill="#3a6f2d"/><circle cx="600" cy="250" r="70" fill="#2f5e25"/></svg>
+<svg class="after" viewBox="0 0 800 500" aria-hidden="true"><rect width="800" height="500" fill="#bfe0ee"/><rect y="400" width="800" height="100" fill="#8cc063"/><rect x="520" y="250" width="220" height="150" fill="#f3eee3"/><path d="M500 255 L630 170 L760 255 Z" fill="#7b5a44"/>
+<rect x="388" y="230" width="24" height="180" fill="#6b4a2f"/><path d="M400 250 L340 190 M400 230 L460 170" stroke="#6b4a2f" stroke-width="12"/><circle cx="400" cy="170" r="92" fill="#4f8a3c"/><circle cx="335" cy="200" r="52" fill="#5e9a48"/><circle cx="465" cy="190" r="56" fill="#4a8237"/></svg>
+<span class="tag" style="left:14px">Overgrown</span><span class="tag" style="right:14px">After a trim</span>
+<div class="bar" id="bar"></div><input type="range" min="0" max="100" value="50" id="slide" aria-label="Compare overgrown and trimmed tree"></div>
+</div></section>
+
+<section><div class="wrap"><h2>What we do</h2>
+<div class="svc"><div><h3>Tree removal</h3><p>Dead, damaged or unwanted trees taken down safely.</p></div><div><h3>Tree trimming</h3><p>Trimming, thinning, shaping and elevation.</p></div><div><h3>Stump removal</h3><p>Stumps ground out so you get the yard back.</p></div><div><h3>Emergency service</h3><p>Storm damage and fallen limbs. Call (973) 641-3396.</p></div><div><h3>Cabling</h3><p>Support for weak limbs and split trunks.</p></div><div><h3>Holiday lighting</h3><p>Lights hung high in the trees. Free wood chips too.</p></div></div>
+<div class="towns"><span>Bloomfield</span><span>Montclair</span><span>Nutley</span><span>Clifton</span><span>Caldwell</span><span>Essex Fells</span><span>Verona</span><span>Cedar Grove</span><span>North Caldwell</span><span>West Caldwell</span><span>Livingston</span></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Neighbors say</h2><p class="lead">Short excerpts from public reviews. The live site would show your newest reviews automatically.</p>
+<div class="quotes"><blockquote>“They are courteous and friendly and leave our property clean of any debris.”<cite>Melissa S., Angi review</cite></blockquote><blockquote>“Amazing work, will definitely be calling Happy Trees again.”<cite>Octavius I., Angi review</cite></blockquote></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free quote</h2><p class="lead">Tell us about the tree. Marvin will call you back.</p>
+<p class="contact">📞 <a href="tel:+19733380506">(973) 338-0506</a><br>🚨 Emergency: <a href="tel:+19736413396">(973) 641-3396</a><br>✉️ <a href="mailto:marvin@happytreesbymgm.com">marvin@happytreesbymgm.com</a><br>📍 Bloomfield, NJ</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select><option>Tree removal</option><option>Tree trimming</option><option>Stump removal</option><option>Emergency</option><option>Cabling</option><option>Holiday lighting</option></select></label>
+<label>Details<textarea rows="3" placeholder="Town, how many trees, roughly how tall…"></textarea></label>
+<button class="btn forest" type="submit">Request my quote</button></form></div></section>
+<footer><div class="wrap"><span><b>Happy Trees by MGM Tree Service, LLC</b> · Bloomfield, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn forest" href="tel:+19733380506">Call</a><a class="btn lime" href="#quote">Free quote</a></div>
+<script>
+var s=document.getElementById('slide'),a=document.querySelector('.ba .after'),bar=document.getElementById('bar');
+function u(){a.style.clipPath='inset(0 0 0 '+s.value+'%)';bar.style.left=s.value+'%'}s.addEventListener('input',u);u();
+</script>
+</body></html>
