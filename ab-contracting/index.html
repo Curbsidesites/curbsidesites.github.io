@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A&amp;B Contracting &amp; Home Improvements — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2421;--green:#23463a;--clay:#c2643c;--sand:#efe6d8;--grout:#d9cdb9;--paper:#faf7f2;--muted:#5d655f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'DM Serif Display';font-size:22px;text-decoration:none}
+.brand small{display:block;font-family:'Work Sans';font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.call{background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px;white-space:nowrap}
+/* HERO: tiles get laid one by one */
+.hero{position:relative;overflow:hidden;background:var(--green);color:#fff}
+.tiles{position:absolute;inset:0;display:grid;grid-template-columns:repeat(12,1fr);gap:4px;padding:4px;background:var(--green)}
+.tiles i{background:#2c5446;border-radius:2px;opacity:0;transform:scale(.6);animation:lay .45s cubic-bezier(.2,.8,.2,1) forwards}
+.tiles i.c{background:#335e4f}
+@keyframes lay{to{opacity:1;transform:none}}
+.hero .content{position:relative;padding:90px 22px 70px;max-width:1120px;margin:0 auto}
+.hero .panel{background:rgba(29,36,33,.82);padding:34px 30px;border-radius:4px;max-width:640px;backdrop-filter:blur(2px)}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f0b892;font-weight:700}
+.hero h1{font-size:clamp(46px,8.6vw,100px);margin-top:10px}
+.hero h1 em{font-style:italic;color:#f0b892}
+.hero p{font-size:19px;margin:18px 0 26px;opacity:.9;max-width:34ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--clay);color:#fff}
+.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:24px;font-weight:700}.rating span{color:#f5b301;letter-spacing:2px}
+@media (prefers-reduced-motion:reduce){.tiles i{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+section{padding:84px 0}
+h2{font-size:clamp(36px,5.4vw,60px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+/* ROOM PICKER */
+.picker{margin-top:38px;display:grid;grid-template-columns:280px 1fr;gap:34px;align-items:start}
+.rooms{display:grid;gap:10px}
+.room{display:flex;justify-content:space-between;align-items:center;background:#fff;border:2px solid var(--grout);padding:16px 18px;border-radius:6px;font:inherit;font-weight:700;font-size:17px;cursor:pointer;text-align:left;color:var(--ink)}
+.room[aria-pressed=true]{border-color:var(--green);background:var(--green);color:#fff}
+.room span{font-size:22px}
+.detail{background:var(--sand);border-radius:6px;padding:34px;min-height:290px;position:relative;overflow:hidden}
+.detail::after{content:"";position:absolute;right:-40px;bottom:-40px;width:200px;height:200px;background:repeating-linear-gradient(0deg,transparent 0 46px,var(--grout) 46px 50px),repeating-linear-gradient(90deg,transparent 0 46px,var(--grout) 46px 50px);opacity:.7;transform:rotate(8deg)}
+.detail h3{font-size:38px}.detail p{margin:10px 0 16px;color:var(--muted);max-width:46ch}
+.detail ul{list-style:none;display:grid;gap:8px;position:relative;z-index:1}
+.detail li{padding-left:28px;position:relative}.detail li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;background:var(--clay);border-radius:2px}
+.detail .btn{margin-top:22px;position:relative;z-index:1}
+/* ALSO */
+.also{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.also span{border:1px solid var(--grout);padding:8px 14px;border-radius:999px;font-size:15px;background:#fff}
+/* REVIEWS */
+.reviews{background:var(--ink);color:#fff}
+.reviews .lead{color:rgba(255,255,255,.7)}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:'DM Serif Display';font-size:clamp(24px,2.6vw,32px);line-height:1.15;border-top:6px solid var(--clay);padding-top:18px}
+.quotes cite{display:block;font-family:'Work Sans';font-size:15px;font-style:normal;color:rgba(255,255,255,.65);margin-top:12px}
+/* QUOTE FORM */
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact{margin-top:24px;line-height:2}
+form{background:#fff;border:1px solid var(--grout);border-radius:6px;padding:26px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #bfb5a3;border-radius:4px;background:var(--paper);color:var(--ink)}
+textarea{min-height:100px}
+footer{padding:30px 0 100px;border-top:1px solid var(--grout);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (max-width:760px){
+ .picker,.quote .grid,.quotes{grid-template-columns:1fr}
+ .hero .content{padding:56px 16px 48px}.hero .panel{padding:26px 20px}
+ .tiles{grid-template-columns:repeat(6,1fr)}
+ section{padding:60px 0}.wrap{padding:0 16px}nav{padding:14px 16px}
+ .call{display:none}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px;background:rgba(250,247,242,.96);border-top:1px solid var(--grout);z-index:9}
+ .callbar .btn{text-align:center}
+}
+</style></head><body>
+<div class="demo-bar">Concept preview made for A&amp;B Contracting &amp; Home Improvements by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">A&amp;B Contracting<small>Home Improvements · West Orange</small></a><a class="call" href="tel:+19737310731">(973) 731-0731</a></nav>
+<header class="hero"><div class="tiles" aria-hidden="true" id="tiles"></div>
+<div class="content"><div class="panel"><div class="eyebrow">Owner operated by Paul Goldstein</div><h1>If you can dream it, <em>we can build it.</em></h1><p>Bathrooms, kitchens, tile, basements and more for homeowners in West Orange, Livingston and nearby towns.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free quote</a><a class="btn line" href="tel:+19737310731">Call (973) 731-0731</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 stars on Google</div></div></div></header>
+
+<section><div class="wrap"><h2>Which room are we starting with?</h2><p class="lead">Pick a room to see what we take care of. Your choice carries straight into the quote form below.</p>
+<div class="picker">
+<div class="rooms" role="group" aria-label="Choose a room">
+<button class="room" data-r="bath" aria-pressed="true">Bathroom <span aria-hidden="true">→</span></button>
+<button class="room" data-r="kitchen" aria-pressed="false">Kitchen &amp; tile <span aria-hidden="true">→</span></button>
+<button class="room" data-r="base" aria-pressed="false">Basement <span aria-hidden="true">→</span></button>
+<button class="room" data-r="elec" aria-pressed="false">Electrical / plumbing <span aria-hidden="true">→</span></button>
+</div>
+<div class="detail" aria-live="polite" id="detail"></div>
+</div>
+<div class="also"><span>Door installations</span><span>Interior &amp; exterior painting</span><span>Carpentry</span><span>Building maintenance</span><span>General contracting</span></div>
+</div></section>
+
+<section class="reviews"><div class="wrap"><h2>What homeowners say</h2><p class="lead">Short excerpts from public Google reviews. The live site would show your latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Exceeded my expectations with their recent interior house painting project.”<cite>Google review</cite></blockquote>
+<blockquote>“An excellent communicator, which is SO rare.”<cite>Google review</cite></blockquote>
+<blockquote>“Easy to work with, understood my concerns.”<cite>Google review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free quote</h2><p class="lead">Tell us about the project and we'll call you back to set up a visit.</p>
+<p class="contact">📞 <a href="tel:+19737310731">(973) 731-0731</a><br>✉️ <a href="mailto:WestOrangeContractors@gmail.com">WestOrangeContractors@gmail.com</a><br>📍 West Orange, NJ<br>🪪 NJ HIC #13VH02143900</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Project<select id="proj"><option value="bath">Bathroom</option><option value="kitchen">Kitchen &amp; tile</option><option value="base">Basement</option><option value="elec">Electrical / plumbing</option><option value="other">Something else</option></select></label>
+<label>Town<input placeholder="West Orange, Livingston…"></label>
+<label>Details<textarea placeholder="What you'd like done, timing…"></textarea></label>
+<button class="btn solid" type="submit">Request my quote</button></form></div></section>
+
+<footer><div class="wrap"><span><b>A&amp;B Contracting &amp; Home Improvements Company, LLC</b> · West Orange, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19737310731">Call</a><a class="btn" style="background:var(--green);color:#fff" href="#quote">Free quote</a></div>
+<script>
+var R={bath:{t:'Bathrooms',p:'Full remodels or simple updates, start to finish.',l:['Remodeling and updates','Ceramic tile floors and walls','Fixtures and plumbing hookups','Clean, neat job site every day']},
+kitchen:{t:'Kitchens & tile',p:'Kitchen design and ceramic tile work.',l:['Kitchen design and remodeling','Ceramic tile backsplashes and floors','Carpentry and finishing','Painting to tie it all together']},
+base:{t:'Basements',p:'Turn unused space into rooms you’ll actually use.',l:['Basement finishing','Framing and carpentry','Electrical and plumbing','Doors, trim and paint']},
+elec:{t:'Electrical / plumbing',p:'The work behind the walls, done right.',l:['Electrical upgrades','Plumbing work','Part of a bigger remodel or on its own','Call to talk it through']}};
+function show(k){var d=R[k];document.getElementById('detail').innerHTML='<h3>'+d.t+'</h3><p>'+d.p+'</p><ul>'+d.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><a class="btn solid" href="#quote">Quote my '+d.t.toLowerCase()+'</a>';
+document.getElementById('proj').value=k;
+document.querySelectorAll('.room').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k)});}
+document.querySelectorAll('.room').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.r)})});show('bath');
+var t=document.getElementById('tiles'),n=window.innerWidth<760?60:120;
+for(var i=0;i<n;i++){var e=document.createElement('i');if((i*7)%5===0)e.className='c';e.style.animationDelay=(((i%12)+Math.floor(i/12))*45)+'ms';t.appendChild(e);}
+</script>
+</body></html>
