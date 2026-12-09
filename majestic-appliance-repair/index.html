@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Majestic Appliance Repair — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#24123d;--plum2:#3a1f5f;--gold:#f2b640;--frost:#cfeeff;--ice:#7fd3ff;--paper:#f6f4fa;--line:#ddd6ea;--muted:#5d5670;--warm:#ff7a59}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--plum);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.02;letter-spacing:-.03em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--plum);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Unbounded;font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.02em}
+.brand b{color:var(--gold);font-weight:800}
+.call{background:var(--gold);color:var(--plum);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;font-size:15px;white-space:nowrap}
+/* HERO: a fridge readout cools from warm to cold */
+.hero{background:radial-gradient(120% 90% at 85% 10%,var(--plum2),var(--plum) 60%);color:#fff;overflow:hidden;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:72px 22px 84px;max-width:1120px;margin:0 auto}
+.tag{display:inline-block;border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:999px;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,7.4vw,92px);font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 28px;color:rgba(255,255,255,.84)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:10px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--gold);color:var(--plum)}
+.btn.line{border:2px solid rgba(255,255,255,.75);color:#fff}
+.btn.dark{background:var(--plum);color:#fff}
+.rating{margin-top:26px;font-weight:700}.rating span{color:var(--gold);letter-spacing:2px}
+.fridge{justify-self:center;width:min(300px,100%);aspect-ratio:3/4.4;border-radius:26px;background:linear-gradient(160deg,#f3f1f7,#c9c3d6);position:relative;box-shadow:0 30px 60px rgba(0,0,0,.35);color:var(--plum)}
+.fridge:before{content:"";position:absolute;left:0;right:0;top:36%;height:4px;background:#a79fbb}
+.fridge .handle{position:absolute;right:18px;width:8px;border-radius:6px;background:#8d84a3}
+.fridge .h1{top:10%;height:18%}.fridge .h2{top:44%;height:30%}
+.panel{position:absolute;left:12%;top:7%;width:58%;background:#120a20;border-radius:12px;padding:12px 14px;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.panel small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.temp{font-family:Unbounded;font-weight:800;font-size:44px;line-height:1.05;color:var(--warm);transition:color .3s}
+.temp sup{font-size:18px}
+.temp.cold{color:var(--ice)}
+.status{font-size:12px;font-weight:700;margin-top:2px;color:var(--warm)}
+.status.cold{color:var(--ice)}
+.frost{position:absolute;inset:0;border-radius:26px;background:radial-gradient(circle at 30% 70%,rgba(127,211,255,.35),transparent 40%),radial-gradient(circle at 70% 85%,rgba(127,211,255,.3),transparent 35%);opacity:0;transition:opacity 1.2s}
+.frost.on{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frost,.temp{transition:none}}
+section{padding:84px 0}
+h2{font-size:clamp(30px,4.8vw,54px);font-weight:800;max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* DIAGNOSER */
+.steps{margin-top:36px;display:grid;gap:22px}
+.steplabel{font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px 16px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;color:var(--plum);display:flex;gap:10px;align-items:center}
+.chip i{font-style:normal;font-size:22px}
+.chip[aria-pressed=true]{border-color:var(--plum);background:var(--plum);color:#fff}
+.result{margin-top:8px;background:var(--plum);color:#fff;border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.result h3{font-size:24px}.result p{color:rgba(255,255,255,.8);margin-top:8px;max-width:56ch}
+.result .btns{flex-direction:column}
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px;font-weight:700;font-size:17px}
+.svc div small{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+/* REVIEWS */
+.rev{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rev .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
+.big{font-family:Unbounded;font-weight:800;font-size:clamp(64px,10vw,120px);line-height:1;color:var(--plum)}
+.big span{color:var(--gold)}
+.quotes{display:grid;gap:26px}
+.quotes blockquote{font-family:Unbounded;font-weight:600;font-size:clamp(19px,2.2vw,25px);line-height:1.25;padding-left:20px;border-left:6px solid var(--gold);letter-spacing:-.02em}
+.quotes cite{display:block;font-family:'DM Sans';font-weight:500;font-size:15px;font-style:normal;color:var(--muted);margin-top:8px;letter-spacing:0}
+/* AREAS */
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.areas span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:15px}
+/* FORM */
+.req{background:var(--frost)}
+.req .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact{margin-top:22px;line-height:2}
+form{background:#fff;border-radius:16px;padding:26px;display:grid;gap:14px;box-shadow:0 10px 30px rgba(36,18,61,.08)}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #c4bcd4;border-radius:8px;background:var(--paper);color:var(--plum);width:100%}
+textarea{min-height:100px}
+.demo-note{font-size:14px;color:var(--muted);display:none}
+footer{padding:30px 0 100px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (max-width:820px){
+ .hero .grid{grid-template-columns:1fr;padding:48px 16px 60px;gap:34px}
+ .fridge{width:220px}
+ .temp{font-size:34px}
+ .result,.rev .grid,.req .grid{grid-template-columns:1fr}
+ .result .btns{flex-direction:row}
+ .svc{grid-template-columns:1fr 1fr}
+ section{padding:60px 0}.wrap{padding:0 16px}nav{padding:14px 16px}
+ .call{display:none}.chip{padding:10px 13px;font-size:15px}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px;background:rgba(246,244,250,.96);border-top:1px solid var(--line);z-index:9}
+}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Majestic Appliance Repair by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">Majestic <b>Appliance Repair</b></a><a class="call" href="tel:+18623397214">(862) 339-7214</a></nav></div>
+<header class="hero"><div class="grid">
+<div><span class="tag">Appliance &amp; HVAC repair · North Jersey</span>
+<h1>Broken appliance? <span>Fixed right.</span></h1>
+<p>Refrigerators, washers, dryers, dishwashers, ovens and A/C, repaired in homes across Essex, Hudson, Union and Middlesex counties.</p>
+<div class="btns"><a class="btn solid" href="#diagnose">What's it doing?</a><a class="btn line" href="tel:+18623397214">Call (862) 339-7214</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 average across 270+ customer reviews</div></div>
+<div class="fridge" aria-hidden="true"><div class="frost" id="frost"></div><div class="handle h1"></div><div class="handle h2"></div>
+<div class="panel"><small>Fridge temp</small><div class="temp" id="temp">52<sup>°F</sup></div><div class="status" id="status">Too warm</div></div></div>
+</div></header>
+
+<section id="diagnose"><div class="wrap"><h2>What's your appliance doing?</h2><p class="lead">Two taps. We'll tell you the next step and fill in your service request for you.</p>
+<div class="steps">
+<div><div class="steplabel">1. Pick the appliance</div><div class="chips" id="apps" role="group" aria-label="Appliance">
+<button class="chip" data-a="fridge" aria-pressed="true"><i aria-hidden="true">🧊</i>Refrigerator</button>
+<button class="chip" data-a="washer" aria-pressed="false"><i aria-hidden="true">🫧</i>Washer</button>
+<button class="chip" data-a="dryer" aria-pressed="false"><i aria-hidden="true">🌀</i>Dryer</button>
+<button class="chip" data-a="dish" aria-pressed="false"><i aria-hidden="true">🍽️</i>Dishwasher</button>
+<button class="chip" data-a="oven" aria-pressed="false"><i aria-hidden="true">🔥</i>Oven &amp; stove</button>
+<button class="chip" data-a="ac" aria-pressed="false"><i aria-hidden="true">❄️</i>A/C &amp; HVAC</button>
+</div></div>
+<div><div class="steplabel">2. What's happening?</div><div class="chips" id="syms" role="group" aria-label="Symptom"></div></div>
+<div class="result" aria-live="polite"><div><h3 id="rT"></h3><p id="rP"></p></div><div class="btns"><a class="btn solid" href="tel:+18623397214">Call now</a><a class="btn line" href="#request">Request a visit</a></div></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>What we repair</h2>
+<div class="svc">
+<div>Refrigerators<small>not cooling, leaks, noise</small></div><div>Ice makers<small>no ice, jams</small></div><div>Freezers<small>incl. deep freezers</small></div>
+<div>Washers &amp; dryers<small>won't spin, drain or heat</small></div><div>Dishwashers<small>not cleaning or draining</small></div><div>Ovens &amp; stoves<small>not heating evenly</small></div>
+<div>Cooktops<small>burners &amp; igniters</small></div><div>Microwaves<small>built-in &amp; countertop</small></div><div>Wine coolers<small>temperature issues</small></div>
+<div>Air conditioners<small>cooling repair</small></div><div>HVAC<small>heating &amp; maintenance</small></div><div>Diagnostics<small>not sure what's wrong?</small></div>
+</div></div></section>
+
+<section class="rev"><div class="wrap grid"><div><div class="big">4.9<span>★</span></div><p class="lead">Average across 270+ customer reviews. On the live site these would pull straight from Google.</p></div>
+<div class="quotes">
+<blockquote>“Shawn did an excellent job with repairing my refrigerator.”<cite>Eric K., customer review</cite></blockquote>
+<blockquote>“Prompt and courteous. Would definitely use them again.”<cite>Diane W., customer review</cite></blockquote>
+<blockquote>“Service was excellent and the refrigerator is quiet and functioning perfectly now.”<cite>Brenda E., customer review</cite></blockquote>
+</div></div></section>
+
+<section><div class="wrap"><h2>Where we work</h2><p class="lead">Homes across North Jersey, including:</p>
+<div class="areas"><span>Newark</span><span>Kearny</span><span>East Orange</span><span>Maplewood</span><span>Bloomfield</span><span>Montclair</span><span>Jersey City</span><span>Hoboken</span><span>Bayonne</span><span>Elizabeth</span><span>Union</span><span>Linden</span><span>Rahway</span><span>Roselle</span><span>Cranford</span><span>Westfield</span><span>Summit</span><span>Woodbridge</span><span>Carteret</span></div>
+</div></section>
+
+<section class="req" id="request"><div class="wrap grid"><div><h2>Request a repair</h2><p class="lead">Tell us what's going on. On the live site this goes straight to Majestic's phone and inbox.</p>
+<p class="contact">📞 <a href="tel:+18623397214">(862) 339-7214</a><br>✉️ <a href="mailto:majesticappliancerepair36@gmail.com">majesticappliancerepair36@gmail.com</a><br>🕒 Open 24 hours, 7 days a week</p></div>
+<form id="f">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Appliance<select id="fApp"><option value="fridge">Refrigerator</option><option value="washer">Washer</option><option value="dryer">Dryer</option><option value="dish">Dishwasher</option><option value="oven">Oven &amp; stove</option><option value="ac">A/C &amp; HVAC</option><option value="other">Something else</option></select></label>
+<label>Town<input placeholder="Newark, Kearny, Union…"></label>
+<label>What's happening?<textarea id="fMsg"></textarea></label>
+<button class="btn dark" type="submit">Send my request</button>
+<p class="demo-note" id="dn" role="status">Demo only: on the live site this would send the request to Majestic.</p></form></div></section>
+
+<footer><div class="wrap"><span><b>Majestic Appliance Repair, LLC</b> · North Jersey</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn dark" href="tel:+18623397214">Call</a><a class="btn solid" href="#request">Request repair</a></div>
+<script>
+var S={fridge:[['Not cooling','Check the temperature setting, then call. Food safety matters, so we treat a warm fridge as urgent.'],['Leaking water','Wipe it up and note where it pools (front, back, under). That detail helps us bring the right part.'],['Loud or clicking','Note when the noise happens. Fans, compressors and ice makers all sound different.'],['No ice','Ice maker trouble is a common, quick fix. Request a visit.']],
+washer:[['Won’t spin','Make sure the load is balanced, then book a visit if it still won’t spin.'],['Won’t drain','Don’t run another cycle. Call and we’ll get it draining again.'],['Leaking','Turn off the water supply if you can, then call.'],['Shaking hard','Stop the cycle and request a visit before it damages the floor.']],
+dryer:[['No heat','Clothes still damp? Call. A dryer that won’t heat needs a look.'],['Takes forever','Clean the lint screen first. If it’s still slow, book a visit.'],['Won’t start','Check the breaker, then call us.'],['Squeaking','Belts and rollers wear out. Request a visit.']],
+dish:[['Not cleaning','Tell us what’s left on the dishes and we’ll diagnose it.'],['Water left inside','Standing water usually means a drain issue. Request a visit.'],['Leaking','Stop using it and call.'],['Won’t start','Check the door latch, then call us.']],
+oven:[['Not heating','Electric or gas? Tell us when you call so we come prepared.'],['Uneven baking','Request a visit and we’ll test the temperature.'],['Burner won’t light','If you smell gas, leave and call your gas utility first. Otherwise, request a visit.'],['Door or display','Request a visit for doors, panels and controls.']],
+ac:[['Not cooling','Book a service visit and we’ll find out why it’s blowing warm.'],['No heat','Call now. Heating problems can’t wait in a Jersey winter.'],['Strange noise','Note when it happens and request a visit.'],['Tune-up','Request a maintenance visit before the season starts.']]};
+var cur='fridge';
+function setSym(i){var s=S[cur][i];document.getElementById('rT').textContent=s[0];document.getElementById('rP').textContent=s[1];
+document.querySelectorAll('#syms .chip').forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});
+document.getElementById('fApp').value=cur;document.getElementById('fMsg').value=s[0]+'. ';}
+function setApp(a){cur=a;document.querySelectorAll('#apps .chip').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.a===a)});
+var box=document.getElementById('syms');box.innerHTML='';S[a].forEach(function(s,i){var b=document.createElement('button');b.className='chip';b.textContent=s[0];b.addEventListener('click',function(){setSym(i)});box.appendChild(b)});setSym(0);}
+document.querySelectorAll('#apps .chip').forEach(function(b){b.addEventListener('click',function(){setApp(b.dataset.a)})});setApp('fridge');
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dn').style.display='block';});
+// hero: fridge cools down
+(function(){var t=document.getElementById('temp'),st=document.getElementById('status'),fr=document.getElementById('frost');
+function done(){t.innerHTML='37<sup>°F</sup>';t.classList.add('cold');st.textContent='Back to cold';st.classList.add('cold');fr.classList.add('on');}
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){done();return;}
+var v=52;setTimeout(function step(){v--;t.innerHTML=v+'<sup>°F</sup>';if(v<=44){t.classList.add('cold')}if(v>37){setTimeout(step,110)}else{done()}},700);})();
+</script>
+</body></html>

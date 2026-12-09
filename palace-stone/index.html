@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Palace Stone LLC — Concept Preview</title>
+<meta name="description" content="Concept preview for Palace Stone LLC, a countertop fabrication and installation showroom in Lodi, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700;6..96,900&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--onyx:#151413;--ink:#24211e;--cream:#f3efe8;--paper:#faf8f4;--brass:#b8894a;--brass2:#d9ad6c;--line:#ddd5c8;--muted:#6b645b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Albert Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;line-height:1;letter-spacing:-.02em;font-weight:900}
+a{color:inherit}:focus-visible{outline:3px solid var(--brass2);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px;line-height:1.4}
+nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 24px;max-width:1140px;margin:0 auto}
+.top{background:var(--onyx);color:var(--cream)}
+.brand{font-family:"Bodoni Moda",serif;font-weight:900;font-size:24px;text-decoration:none;letter-spacing:.01em}
+.brand small{font-family:"Albert Sans";font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass2);margin-left:8px}
+.links{display:flex;gap:22px;align-items:center;font-size:15px}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
+.call{background:var(--brass);color:#fff !important;opacity:1 !important;font-weight:700;padding:10px 16px;border-radius:2px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--onyx);color:var(--cream);position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:64px 24px 84px;max-width:1140px;margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass2);font-weight:700}
+.hero h1{font-size:clamp(52px,8.6vw,112px);margin:16px 0 22px}
+.hero h1 em{font-style:italic;color:var(--brass2);font-weight:700}
+.hero p{font-size:19px;max-width:470px;color:rgba(243,239,232,.82)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:2px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--brass);color:#fff}
+.btn.ghost{border:1.5px solid rgba(243,239,232,.6);color:var(--cream)}
+.btn.dark{background:var(--onyx);color:var(--cream)}
+.stars{margin-top:26px;font-weight:700;font-size:15px}.stars span{color:#f2b33d;letter-spacing:2px;margin-right:6px}
+/* slab with polish sweep */
+.slab{position:relative;aspect-ratio:4/5;border-radius:3px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.slab svg{position:absolute;inset:0;width:100%;height:100%}
+.slab::before{content:"";position:absolute;inset:0;z-index:2;background:var(--onyx);transform-origin:right;animation:cut 1.3s cubic-bezier(.7,0,.2,1) .25s forwards}
+.slab::after{content:"";position:absolute;top:-20%;bottom:-20%;width:38%;left:-60%;z-index:3;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-16deg);animation:shine 1.4s ease-out 1.5s forwards}
+.slab .label{position:absolute;left:16px;bottom:16px;z-index:4;background:rgba(21,20,19,.82);color:var(--cream);font-size:13px;padding:8px 12px;letter-spacing:.08em;text-transform:uppercase}
+.blade{position:absolute;top:0;bottom:0;width:2px;background:var(--brass2);z-index:4;right:100%;box-shadow:0 0 18px var(--brass2);animation:blade 1.3s cubic-bezier(.7,0,.2,1) .25s forwards;opacity:0}
+@keyframes cut{to{transform:scaleX(0)}}
+@keyframes blade{0%{right:100%;opacity:1}95%{opacity:1}100%{right:0;opacity:0}}
+@keyframes shine{to{left:130%}}
+@media (prefers-reduced-motion:reduce){.slab::before,.blade{display:none}.slab::after{display:none}html{scroll-behavior:auto}.island-top{transition:none !important}}
+section{padding:90px 0}
+h2{font-size:clamp(38px,5.6vw,68px);max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:16px}
+/* STONE PICKER */
+.picker{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;margin-top:42px}
+.stage{background:linear-gradient(#ebe5dc,#e1d9cd);border-radius:3px;padding:20px 10px 0;position:relative}
+.stage svg{display:block;width:100%;height:auto}
+.island-top{transition:opacity .45s ease}
+.chips{display:grid;gap:10px}
+.chip{display:flex;align-items:center;gap:14px;background:#fff;border:1.5px solid var(--line);border-radius:3px;padding:12px 14px;font:inherit;font-weight:700;font-size:17px;color:var(--ink);cursor:pointer;text-align:left}
+.chip i{width:46px;height:46px;border-radius:2px;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.chip span small{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.chip[aria-pressed=true]{border-color:var(--onyx);box-shadow:inset 0 0 0 1px var(--onyx);background:var(--cream)}
+.sw-quartz{background:linear-gradient(125deg,#f7f6f3 40%,#cfcac2 44%,#f7f6f3 48%)}
+.sw-granite{background:radial-gradient(#7a6f66 1.5px,transparent 2px) 0 0/7px 7px,radial-gradient(#d8d1c7 1px,transparent 1.6px) 3px 3px/6px 6px,#2b2826}
+.sw-marble{background:linear-gradient(140deg,#fbfaf7 35%,#8f8a84 37%,#fbfaf7 40%,#fbfaf7 62%,#b9b3ab 63%,#fbfaf7 65%)}
+.sw-quartzite{background:linear-gradient(160deg,#cbbba5 30%,#efe6d8 36%,#b29e84 46%,#e8dccb 60%)}
+.sw-porcelain{background:radial-gradient(rgba(0,0,0,.06) 1px,transparent 1.5px) 0 0/5px 5px,#9c9890}
+.note{margin-top:16px;font-size:15px;color:var(--muted)}
+/* SERVICES */
+.dark{background:var(--onyx);color:var(--cream)}
+.dark .lead{color:rgba(243,239,232,.7)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(243,239,232,.14);margin-top:40px;border:1px solid rgba(243,239,232,.14)}
+.svc div{background:var(--onyx);padding:28px 22px;font-family:"Bodoni Moda",serif;font-weight:700;font-size:24px;line-height:1.1}
+.svc div small{display:block;font-family:"Albert Sans";font-weight:400;font-size:14px;color:rgba(243,239,232,.6);margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.steps b{font-family:"Bodoni Moda",serif;font-size:56px;color:var(--brass2);display:block;line-height:1}
+.steps h3{font-size:26px;margin:10px 0 8px}
+.steps p{color:rgba(243,239,232,.72);font-size:16px}
+/* REVIEWS */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.quotes blockquote{background:#fff;border:1px solid var(--line);border-top:4px solid var(--brass);padding:26px;font-family:"Bodoni Moda",serif;font-weight:700;font-size:24px;line-height:1.2}
+.quotes cite{display:block;font-family:"Albert Sans";font-style:normal;font-weight:500;font-size:14px;color:var(--muted);margin-top:14px}
+/* FORM */
+.req .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact{margin-top:24px;line-height:2;font-size:17px}
+.contact b{font-weight:700}
+form{background:#fff;border:1px solid var(--line);padding:28px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #c9bfb1;border-radius:2px;background:var(--paper);color:var(--ink);width:100%}
+textarea{min-height:100px}
+.demo-note{font-size:14px;color:#7a4b12;background:#fbf0de;padding:10px 12px;display:none}
+footer{padding:32px 0 110px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (max-width:860px){
+ .hero .grid,.picker,.req .grid{grid-template-columns:1fr}
+ .hero .grid{padding:44px 16px 60px;gap:34px}
+ .slab{aspect-ratio:16/11}
+ .svc{grid-template-columns:1fr 1fr}.steps,.quotes{grid-template-columns:1fr}
+ section{padding:62px 0}.wrap{padding:0 16px}nav{padding:14px 16px}
+ .links a:not(.call){display:none}.call{display:none}
+ .svc div{padding:22px 16px;font-size:21px}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px;background:rgba(250,248,244,.97);border-top:1px solid var(--line);z-index:9}
+}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Palace Stone LLC by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<filter id="f-marble" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency="0.006 0.018" numOctaves="4" seed="7"/><feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.43  0 0 0 0 0.41  0 0 0 -2.4 1.25"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="f-quartz" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency="0.004 0.012" numOctaves="3" seed="21"/><feColorMatrix type="matrix" values="0 0 0 0 0.62  0 0 0 0 0.6  0 0 0 0 0.57  0 0 0 -3 1.05"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="f-granite" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="3"/><feColorMatrix type="matrix" values="0 0 0 0 0.82  0 0 0 0 0.77  0 0 0 0 0.7  0 0 0 9 -4.6"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="f-quartzite" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency="0.003 0.02" numOctaves="5" seed="11"/><feColorMatrix type="matrix" values="0 0 0 0 0.95  0 0 0 0 0.92  0 0 0 0 0.86  0 0 0 -1.6 1.1"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="f-porcelain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="5"/><feColorMatrix type="matrix" values="0 0 0 0 0.5  0 0 0 0 0.49  0 0 0 0 0.46  0 0 0 1.4 -0.55"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs></svg>
+
+<div class="top"><nav><a class="brand" href="#">Palace Stone<small>Lodi, NJ</small></a>
+<div class="links"><a href="#stone">Stone</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#quote">Quote</a><a class="call" href="tel:+12019413617">(201) 941-3617</a></div></nav></div>
+
+<header class="hero"><div class="grid">
+<div><span class="eyebrow">Countertop fabrication &amp; installation</span>
+<h1>Stone, cut to fit <em>your</em> kitchen.</h1>
+<p>Granite, quartz, marble, quartzite and porcelain. Measured, fabricated in our own shop and installed by our in-house team.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free quote</a><a class="btn ghost" href="tel:+12019413617">Call (201) 941-3617</a></div>
+<div class="stars"><span aria-hidden="true">★★★★★</span>4.5 on Google · Showroom on Route 46, Lodi</div></div>
+<div class="slab" role="img" aria-label="Polished marble slab">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#f4f1ec"/><rect width="400" height="500" fill="#fff" filter="url(#f-marble)"/></svg>
+<span class="blade" aria-hidden="true"></span><span class="label">Fabricated in our Lodi shop</span></div>
+</div></header>
+
+<section id="stone"><div class="wrap">
+<span class="eyebrow">Try it on</span>
+<h2>Pick a stone for this island.</h2>
+<p class="lead">Tap a material to see how it changes the room. Then come see real slabs in the showroom.</p>
+<div class="picker">
+<div class="stage">
+<svg viewBox="0 0 600 380" role="img" aria-labelledby="islandLabel"><title id="islandLabel">Kitchen island with the selected countertop</title>
+<rect x="40" y="20" width="520" height="150" fill="#d8cfc2"/>
+<rect x="60" y="40" width="110" height="90" fill="#cbc1b2"/><rect x="190" y="40" width="110" height="90" fill="#cbc1b2"/><rect x="430" y="40" width="110" height="90" fill="#cbc1b2"/>
+<line x1="320" y1="30" x2="320" y2="120" stroke="#3a3632" stroke-width="3"/><circle cx="320" cy="132" r="16" fill="#e9c88f"/>
+<line x1="380" y1="30" x2="380" y2="110" stroke="#3a3632" stroke-width="3"/><circle cx="380" cy="122" r="16" fill="#e9c88f"/>
+<rect x="0" y="330" width="600" height="50" fill="#bfb4a4"/>
+<g id="top">
+<polygon points="80,200 520,200 560,236 40,236" fill="#f4f1ec" id="topBase"/>
+<polygon class="island-top" points="80,200 520,200 560,236 40,236" fill="#fff" id="topTex" filter="url(#f-quartz)"/>
+<rect x="40" y="236" width="520" height="12" id="edge" fill="#e2ddd5"/>
+</g>
+<rect x="60" y="248" width="480" height="84" fill="#2f3a3a"/>
+<rect x="76" y="262" width="140" height="58" fill="#36433f"/><rect x="230" y="262" width="140" height="58" fill="#36433f"/><rect x="384" y="262" width="140" height="58" fill="#36433f"/>
+<rect x="134" y="288" width="24" height="4" fill="#b8894a"/><rect x="288" y="288" width="24" height="4" fill="#b8894a"/><rect x="442" y="288" width="24" height="4" fill="#b8894a"/>
+<g fill="#3a3632"><rect x="110" y="250" width="6" height="80"/><rect x="484" y="250" width="6" height="80"/></g>
+</svg></div>
+<div>
+<div class="chips" role="group" aria-label="Choose a countertop material">
+<button class="chip" data-k="quartz" aria-pressed="true"><i class="sw-quartz"></i><span>Quartz<small>Consistent pattern, low upkeep</small></span></button>
+<button class="chip" data-k="granite" aria-pressed="false"><i class="sw-granite"></i><span>Granite<small>Natural stone, every slab unique</small></span></button>
+<button class="chip" data-k="marble" aria-pressed="false"><i class="sw-marble"></i><span>Marble<small>Classic veining</small></span></button>
+<button class="chip" data-k="quartzite" aria-pressed="false"><i class="sw-quartzite"></i><span>Quartzite<small>Natural stone with soft movement</small></span></button>
+<button class="chip" data-k="porcelain" aria-pressed="false"><i class="sw-porcelain"></i><span>Porcelain<small>Thin, modern slabs</small></span></button>
+</div>
+<p class="note" aria-live="polite" id="pickNote">Quartz selected. Add it to your quote request below.</p>
+<div class="btns" style="margin-top:16px"><a class="btn dark" href="#quote">Quote this stone</a></div>
+</div></div>
+</div></section>
+
+<section class="dark" id="services"><div class="wrap">
+<span class="eyebrow">What we make</span>
+<h2>Every surface, cut in-house.</h2>
+<p class="lead">From one vanity to a full kitchen, for homes and commercial spaces.</p>
+<div class="svc">
+<div>Kitchen countertops<small>Granite, quartz, marble &amp; more</small></div>
+<div>Vanity tops<small>Bathrooms of any size</small></div>
+<div>Islands<small>Statement pieces</small></div>
+<div>Bar tops<small>Home &amp; commercial</small></div>
+<div>Tabletops<small>Custom shapes</small></div>
+<div>Fireplaces<small>Surrounds &amp; hearths</small></div>
+<div>Windowsills<small>Clean, durable finish</small></div>
+<div>Edges &amp; sinks<small>Pick your profile</small></div>
+</div>
+<div class="steps">
+<div><b>01</b><h3>Design &amp; measure</h3><p>We work with you on the plan, then template your space digitally.</p></div>
+<div><b>02</b><h3>Fabricate</h3><p>Your slab is scanned for vein matching and cut on CNC machinery in our shop.</p></div>
+<div><b>03</b><h3>Install</h3><p>Our in-house team delivers and installs, and manages the whole process.</p></div>
+</div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<span class="eyebrow">4.5 stars on Google</span>
+<h2>What Lodi customers say.</h2>
+<div class="quotes">
+<blockquote>“Owner came out the same day I called to give an estimate.”<cite>Joshua B., Google review</cite></blockquote>
+<blockquote>“Great experience working with this company.”<cite>Donald W., Google review</cite></blockquote>
+<blockquote>“Super helpful team. Highly recommend!”<cite>Dhwani K., Google review</cite></blockquote>
+</div></div></section>
+
+<section class="req" id="quote" style="padding-top:0"><div class="wrap grid">
+<div><span class="eyebrow">Free quote</span><h2>Tell us about your project.</h2>
+<p class="lead">On the live site this form would go straight to the Palace Stone inbox.</p>
+<p class="contact"><b>Call</b> <a href="tel:+12019413617">(201) 941-3617</a><br><b>Email</b> <a href="mailto:palacestone@yahoo.com">palacestone@yahoo.com</a><br><b>Showroom</b> 180 US-46, Lodi, NJ 07644<br><b>Hours</b> Mon–Fri 8–5 · Sat 9–2 · Sun closed</p></div>
+<form id="qf" novalidate>
+<label>Full name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Stone<select id="mat"><option value="quartz">Quartz</option><option value="granite">Granite</option><option value="marble">Marble</option><option value="quartzite">Quartzite</option><option value="porcelain">Porcelain</option><option value="unsure">Not sure yet</option></select></label>
+<label>Project<select><option>Kitchen countertops</option><option>Vanity top</option><option>Island</option><option>Bar top</option><option>Fireplace</option><option>Other</option></select></label>
+<label>City<input placeholder="Lodi, Hackensack, Garfield…"></label>
+<label>Details<textarea placeholder="Rough size, timing, anything else"></textarea></label>
+<button class="btn solid" type="submit">Request my quote</button>
+<p class="demo-note" id="dn" role="status">Demo only: nothing was sent. On the live site this would go to Palace Stone.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Palace Stone LLC</b> · 180 US-46, Lodi, NJ 07644 · (201) 941-3617</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+12019413617">Call</a><a class="btn dark" href="#quote">Free quote</a></div>
+<script>
+var S={quartz:['#f4f1ec','f-quartz','#e2ddd5'],granite:['#2b2826','f-granite','#1f1d1b'],marble:['#f7f5f1','f-marble','#e6e2dc'],quartzite:['#c9b8a1','f-quartzite','#b5a38b'],porcelain:['#9c9890','f-porcelain','#86827a']};
+var names={quartz:'Quartz',granite:'Granite',marble:'Marble',quartzite:'Quartzite',porcelain:'Porcelain'};
+var tex=document.getElementById('topTex'),base=document.getElementById('topBase'),edge=document.getElementById('edge');
+function pick(k){var s=S[k];tex.style.opacity=0;setTimeout(function(){base.setAttribute('fill',s[0]);edge.setAttribute('fill',s[2]);tex.setAttribute('filter','url(#'+s[1]+')');tex.setAttribute('fill',k==='granite'?'#fff':'#fff');tex.style.opacity=1},window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:220);
+document.querySelectorAll('.chip').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k)});
+document.getElementById('mat').value=k;document.getElementById('pickNote').textContent=names[k]+' selected. Add it to your quote request below.';}
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.k)})});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dn').style.display='block';});
+</script>
+</body></html>
