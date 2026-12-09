@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>In-Line Plumbing &amp; Heating — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2338;--deep:#08172a;--copper:#c4733f;--copper2:#e79a63;--water:#5cc8f0;--paper:#f3f6f8;--line:#d5dde4;--muted:#55636f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--navy);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:.98;letter-spacing:-.025em}
+a{color:inherit}:focus-visible{outline:3px solid var(--copper2);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--deep);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Archivo;font-weight:900;font-size:21px;text-decoration:none;letter-spacing:-.02em}
+.brand b{color:var(--copper2)}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:4px;font-size:15px;white-space:nowrap}
+/* HERO: a copper line draws in, then water flows */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.pipe{position:absolute;inset:0;width:100%;height:100%}
+.pipe .cu{fill:none;stroke:var(--copper);stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2600;stroke-dashoffset:2600;animation:draw 2s cubic-bezier(.6,0,.2,1) .2s forwards;opacity:.55}
+.pipe .h2o{fill:none;stroke:var(--water);stroke-width:4;stroke-linecap:round;stroke-dasharray:18 26;opacity:0;animation:flow 1.2s linear infinite,show .4s 2.1s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes flow{to{stroke-dashoffset:-44}}
+@keyframes show{to{opacity:.8}}
+.hero .content{position:relative;padding:80px 22px 90px;max-width:1120px;margin:0 auto}
+.tag{display:inline-block;border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:999px;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(50px,10vw,124px);font-weight:900;max-width:9ch}
+.hero h1 span{color:var(--copper2)}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 28px;color:rgba(255,255,255,.85)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:4px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--copper);color:#fff}
+.btn.line{border:2px solid rgba(255,255,255,.8);color:#fff}
+.rating{margin-top:26px;font-weight:700}.rating span{color:#f5b301;letter-spacing:2px}
+@media (prefers-reduced-motion:reduce){.pipe .cu{animation:none;stroke-dashoffset:0}.pipe .h2o{animation:none;opacity:.6}html{scroll-behavior:auto}}
+section{padding:84px 0}
+h2{font-size:clamp(36px,5.6vw,62px);font-weight:900;max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+/* SYMPTOM PICKER */
+.syms{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+.sym{background:#fff;border:2px solid var(--line);border-radius:6px;padding:18px;font:inherit;font-weight:700;font-size:17px;text-align:left;cursor:pointer;color:var(--navy);display:flex;gap:12px;align-items:center}
+.sym i{font-style:normal;font-size:26px}
+.sym[aria-pressed=true]{border-color:var(--copper);box-shadow:inset 0 0 0 1px var(--copper);background:#fff7f1}
+.answer{margin-top:18px;background:var(--navy);color:#fff;border-radius:6px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.answer h3{font-size:30px}.answer p{color:rgba(255,255,255,.8);margin-top:8px;max-width:52ch}
+.answer .btns{flex-direction:column}
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;margin-top:34px}
+.svc div{padding:20px 0;border-top:2px solid var(--navy);display:flex;justify-content:space-between;gap:16px;font-family:Archivo;font-weight:800;font-size:22px}
+.svc div small{font-family:Inter;font-weight:500;font-size:14px;color:var(--muted);align-self:center}
+/* OWNER + REVIEWS */
+.owner{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.owner .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
+.quotes{display:grid;gap:26px}
+.quotes blockquote{font-family:Archivo;font-weight:800;font-size:clamp(22px,2.6vw,30px);line-height:1.15;padding-left:20px;border-left:6px solid var(--copper)}
+.quotes cite{display:block;font-family:Inter;font-weight:500;font-size:15px;font-style:normal;color:var(--muted);margin-top:8px}
+/* FORM */
+.req .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact{margin-top:22px;line-height:2}
+form{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #b9c4cd;border-radius:4px;background:var(--paper);color:var(--navy)}
+textarea{min-height:100px}
+footer{padding:30px 0 100px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (max-width:760px){
+ .syms{grid-template-columns:1fr 1fr}.answer,.owner .grid,.req .grid,.svc{grid-template-columns:1fr}
+ .answer .btns{flex-direction:row}
+ .hero .content{padding:56px 16px 64px}
+ section{padding:60px 0}.wrap{padding:0 16px}nav{padding:14px 16px}
+ .pipe{opacity:.45}
+ .call{display:none}.sym{padding:14px;font-size:16px}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px;background:rgba(243,246,248,.96);border-top:1px solid var(--line);z-index:9}
+ .callbar .btn{text-align:center}
+}
+</style></head><body>
+<div class="demo-bar">Concept preview made for In-Line Plumbing &amp; Heating, LLC by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">In-Line <b>Plumbing &amp; Heating</b></a><a class="call" href="tel:+19082321157">(908) 232-1157</a></nav></div>
+<header class="hero">
+<svg class="pipe" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<path class="cu" d="M-20 520 H380 Q420 520 420 480 V300 Q420 260 460 260 H760 Q800 260 800 220 V90 Q800 50 840 50 H1240"/>
+<path class="h2o" d="M-20 520 H380 Q420 520 420 480 V300 Q420 260 460 260 H760 Q800 260 800 220 V90 Q800 50 840 50 H1240"/>
+</svg>
+<div class="content"><span class="tag">Mountainside, NJ · Owner Stanley V. Arent Jr.</span>
+<h1>Heat, water &amp; air, <span>back in line.</span></h1>
+<p>Plumbing, heating, A/C, water heaters and generator installs for homes in Union County and nearby towns.</p>
+<div class="btns"><a class="btn solid" href="#request">Request service</a><a class="btn line" href="tel:+19082321157">Call (908) 232-1157</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 from customer reviews</div></div></header>
+
+<section><div class="wrap"><h2>What's going on at your place?</h2><p class="lead">Tap what you're dealing with. We'll point you to the fastest next step.</p>
+<div class="syms" role="group" aria-label="Choose your problem">
+<button class="sym" data-k="heat" aria-pressed="true"><i aria-hidden="true">🥶</i>No heat</button>
+<button class="sym" data-k="hot" aria-pressed="false"><i aria-hidden="true">🚿</i>No hot water</button>
+<button class="sym" data-k="leak" aria-pressed="false"><i aria-hidden="true">💧</i>Leak or drip</button>
+<button class="sym" data-k="ac" aria-pressed="false"><i aria-hidden="true">🌡️</i>A/C not cooling</button>
+<button class="sym" data-k="bath" aria-pressed="false"><i aria-hidden="true">🛁</i>Bathroom upgrade</button>
+<button class="sym" data-k="gen" aria-pressed="false"><i aria-hidden="true">⚡</i>Want a generator</button>
+</div>
+<div class="answer" aria-live="polite"><div><h3 id="aT"></h3><p id="aP"></p></div><div class="btns"><a class="btn solid" href="tel:+19082321157">Call Stan</a><a class="btn line" href="#request">Book a visit</a></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Everything we handle</h2>
+<div class="svc"><div>Plumbing <small>repairs &amp; installs</small></div><div>Heating <small>service &amp; repair</small></div><div>A/C service <small>keep it cool</small></div><div>Water heaters <small>repair &amp; replace</small></div><div>Water conditioning <small>better water</small></div><div>Generator installation <small>power backup</small></div><div>Bathroom upgrades <small>remodels</small></div></div>
+</div></section>
+
+<section class="owner"><div class="wrap grid"><div><h2>You get Stan.</h2><p class="lead">In-Line is owner run. The person you call is the person who shows up, lays out your options and does the work.</p></div>
+<div class="quotes">
+<blockquote>“Stan arrived on time, laid out the options”<cite>Samuel F., customer review</cite></blockquote>
+<blockquote>“Stan is the best, he’s responsive, honest, reliable”<cite>Eithne M., customer review</cite></blockquote>
+<blockquote>“Always excellent service and in a timely fashion.”<cite>Ann D., customer review</cite></blockquote>
+</div></div></section>
+
+<section class="req" id="request"><div class="wrap grid"><div><h2>Request service</h2><p class="lead">Tell us what's happening. On the live site this goes straight to Stan's phone and inbox.</p>
+<p class="contact">📞 <a href="tel:+19082321157">(908) 232-1157</a><br>📍 Mountainside, NJ<br>🗺️ Union County and nearby towns</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>What do you need?<select id="need"><option value="heat">No heat</option><option value="hot">No hot water</option><option value="leak">Leak or drip</option><option value="ac">A/C not cooling</option><option value="bath">Bathroom upgrade</option><option value="gen">Generator installation</option><option value="other">Something else</option></select></label>
+<label>Town<input placeholder="Mountainside, Westfield…"></label>
+<label>Details<textarea placeholder="What's happening, and when is a good time?"></textarea></label>
+<button class="btn solid" type="submit">Send my request</button></form></div></section>
+
+<footer><div class="wrap"><span><b>In-Line Plumbing &amp; Heating, LLC</b> · Mountainside, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19082321157">Call</a><a class="btn" style="background:var(--navy);color:#fff" href="#request">Request service</a></div>
+<script>
+var A={heat:['No heat? Call now.','Heating problems can’t wait in a Jersey winter. Call and describe what the system is doing, and we’ll get you on the schedule.'],
+hot:['No hot water','Tell us your water heater’s age and what you’re seeing. Repair or replacement, we’ll lay out the options.'],
+leak:['Leak or drip','Shut the nearest valve if you can, then call. Small drips are worth a visit before they become big ones.'],
+ac:['A/C not cooling','Book a service visit and we’ll find out why it’s running warm.'],
+bath:['Bathroom upgrade','From new fixtures to a full remodel. Send a few details and we’ll set up a time to look.'],
+gen:['Generator installation','Thinking about backup power? Request a visit to talk through placement and hookup.']};
+function pick(k){document.getElementById('aT').textContent=A[k][0];document.getElementById('aP').textContent=A[k][1];document.getElementById('need').value=k;
+document.querySelectorAll('.sym').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k)});}
+document.querySelectorAll('.sym').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.k)})});pick('heat');
+</script>
+</body></html>
