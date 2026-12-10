@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Skillman Doors | Garage Doors &amp; Openers in Bloomfield, NJ — Concept Preview</title>
+<meta name="description" content="Skillman Doors, a family garage door business in Bloomfield, NJ since 1945. Garage door and opener sales, installation and repair across Northern New Jersey. Call 973-748-1110.">
+<link rel="icon" href="/assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4ede0;--ox:#7a1f22;--forest:#1f3328;--ink:#221d19;--muted:#6b6258;--line:rgba(34,29,25,.14);--door:#8b5a34;--door2:#76492a;--trim:#efe6d6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:900;line-height:.98;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--ox);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1120px;margin:0 auto}
+.brand{font-family:Fraunces;font-weight:900;font-size:24px;text-decoration:none}
+.brand small{display:block;font-family:Karla;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ox)}
+.navlinks{display:flex;gap:22px;align-items:center;font-weight:500;font-size:15px}.navlinks a{text-decoration:none}
+.call{background:var(--ox);color:#fff!important;font-weight:700;padding:10px 18px;border-radius:999px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-top:40px;padding-bottom:70px}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--ox)}
+.hero h1{font-size:clamp(52px,8.5vw,108px);margin:12px 0 18px}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--ox)}
+.sub{font-size:19px;color:var(--muted);max-width:30em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--ox);color:#fff}.btn.line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.rating{margin-top:22px;font-weight:700}.rating span{color:#c8901c;letter-spacing:2px}
+/* garage door */
+.garage{background:var(--trim);border-radius:18px;padding:22px 22px 18px;box-shadow:0 30px 60px rgba(34,29,25,.18)}
+.house{position:relative;background:#d9cdb9;border-radius:6px;padding:26px 26px 0}
+.house::before{content:"";position:absolute;left:-10px;right:-10px;top:-30px;height:34px;background:var(--forest);clip-path:polygon(6% 0,94% 0,100% 100%,0 100%)}
+.opening{position:relative;aspect-ratio:16/10;background:linear-gradient(#2a2420,#3d342d);overflow:hidden;border:6px solid #f7f2ea;border-bottom:0}
+.inside{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#f4ede0;padding:16px}
+.inside b{font-family:Fraunces;font-size:clamp(22px,3.4vw,32px);display:block}
+.door{position:absolute;inset:0;display:grid;grid-template-rows:repeat(4,1fr);transition:transform 1.4s cubic-bezier(.6,.05,.3,1)}
+.door.up{transform:translateY(-92%)}
+.panel{border-bottom:2px solid rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:7px 9px;background:var(--door)}
+.panel i{display:block;border-radius:3px;background:var(--door2);box-shadow:inset 0 2px 0 rgba(255,255,255,.12),inset 0 -2px 0 rgba(0,0,0,.18)}
+.panel:first-child i{background:#bcd3dc;box-shadow:inset 0 0 0 3px var(--door2)}
+.door[data-s=carriage] .panel{background:repeating-linear-gradient(90deg,var(--door) 0 14px,var(--door2) 14px 16px)}
+.door[data-s=carriage] .panel i{background:transparent;box-shadow:none}
+.door[data-s=carriage] .panel:first-child i{background:#bcd3dc;box-shadow:inset 0 0 0 3px #3a2414}
+.door[data-s=carriage]{background:var(--door)}
+.door[data-s=carriage]::after{content:"";position:absolute;inset:18% 8%;border:4px solid rgba(0,0,0,.25);pointer-events:none;background:linear-gradient(to top right,transparent calc(50% - 3px),rgba(0,0,0,.22) 50%,transparent calc(50% + 3px))}
+.drive{height:16px;background:#a69d92;margin:0 -26px;border-radius:0 0 6px 6px}
+.styles{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.styles button{font:inherit;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;border:2px solid var(--line);background:#fff;cursor:pointer}
+.styles button[aria-pressed=true]{border-color:var(--ox);background:var(--ox);color:#fff}
+.toggle{margin-top:12px;width:100%}
+.caption{font-size:14px;color:var(--muted);margin-top:8px;min-height:1.6em}
+section{padding:76px 0}
+h2{font-size:clamp(40px,6vw,68px);margin-bottom:14px}
+.lead{color:var(--muted);max-width:40em;font-size:18px}
+.family{background:var(--forest);color:var(--cream)}
+.family .lead{color:#cfd9d1}.family .kicker{color:#e8b25c}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.person{border:1px solid rgba(244,237,224,.25);border-radius:14px;padding:22px}
+.person h3{font-size:28px;margin-bottom:6px}.person p{color:#cfd9d1;font-size:15px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:26px;margin-bottom:8px}.card p{color:var(--muted);font-size:15px}
+.brands{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.brands span{font-family:Fraunces;font-weight:600;font-size:20px;padding:10px 18px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.reviews{background:#fff}
+.big{font-family:Fraunces;font-weight:900;font-size:clamp(80px,14vw,160px);line-height:1;color:var(--ox)}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.towns span{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:99px;font-weight:500;font-size:15px}
+.quote{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:110px}
+.note{font-size:14px;color:var(--muted)}
+.ok{display:none;background:#e6efe8;border-radius:10px;padding:14px;font-weight:500}
+footer{background:var(--ink);color:#bdb3a6;padding:36px 0 110px;font-size:15px}footer strong{color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px;background:rgba(34,29,25,.96);z-index:20}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff}
+.sticky .c{background:var(--ox)}.sticky .e{border:2px solid rgba(255,255,255,.5)}
+@media(max-width:860px){.hero .wrap,.quote{grid-template-columns:1fr}.people,.svc{grid-template-columns:1fr}.navlinks a:not(.call){display:none}.sticky{display:flex}.hero .wrap{padding-top:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<div class="demo-bar" role="note">Concept preview made for Skillman Doors by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav aria-label="Main">
+ <a class="brand" href="#top"><small>Since 1945</small>Skillman Doors</a>
+ <div class="navlinks"><a href="#doors">Doors</a><a href="#family">Family</a><a href="#services">Services</a><a href="#estimate">Estimate</a><a class="call" href="tel:9737481110">973-748-1110</a></div>
+</nav>
+<header class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <div class="kicker">Bloomfield, NJ · Family business since 1945</div>
+   <h1>The garage door <em>your street</em> notices.</h1>
+   <p class="sub">Garage doors and openers, sold, installed and repaired across Northern New Jersey. We sell the best and service the rest.</p>
+   <div class="btns"><a class="btn solid" href="#estimate">Get an estimate</a><a class="btn line" href="tel:9737481110">Call 973-748-1110</a></div>
+   <div class="rating"><span aria-hidden="true">★★★★★</span> 5.0 stars on Google</div>
+  </div>
+  <div id="doors">
+   <div class="garage">
+    <div class="house">
+     <div class="opening">
+      <div class="inside"><div><b>Openers, too.</b>LiftMaster &amp; Genie</div></div>
+      <div class="door" id="door" data-s="raised"><div class="panel"><i></i><i></i><i></i><i></i></div><div class="panel"><i></i><i></i><i></i><i></i></div><div class="panel"><i></i><i></i><i></i><i></i></div><div class="panel"><i></i><i></i><i></i><i></i></div></div>
+     </div>
+     <div class="drive"></div>
+    </div>
+    <div class="styles" role="group" aria-label="Try a door style">
+     <button type="button" data-s="raised" data-c="#8b5a34" data-c2="#76492a" data-t="Residential wood: classic raised panels." aria-pressed="true">Wood</button>
+     <button type="button" data-s="carriage" data-c="#5c3a22" data-c2="#4a2e1a" data-t="Custom carriage house: the look of swing-out barn doors." aria-pressed="false">Carriage house</button>
+     <button type="button" data-s="raised" data-c="#f3f0ea" data-c2="#e2ddd3" data-t="Low-maintenance vinyl: no painting, no rot." aria-pressed="false">Vinyl</button>
+     <button type="button" data-s="raised" data-c="#4b5a52" data-c2="#3f4d46" data-t="Insulated steel: tougher and warmer in winter." aria-pressed="false">Insulated steel</button>
+     <button type="button" data-s="carriage" data-c="#a0683d" data-c2="#8a5631" data-t="Wood-look fiberglass: the warmth of wood, less upkeep." aria-pressed="false">Fiberglass</button>
+    </div>
+    <button type="button" class="btn solid toggle" id="toggle" aria-pressed="false">Open the door</button>
+    <p class="caption" id="cap" aria-live="polite">Residential wood: classic raised panels.</p>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="family" id="family">
+ <div class="wrap">
+  <div class="kicker">Three generations</div>
+  <h2>Run by the Kohlman family.</h2>
+  <p class="lead">Some of our customers' families have used us for three generations.</p>
+  <div class="people">
+   <div class="person"><h3>Bill Kohlman, Sr.</h3><p>Owner. More than 45 years installing and servicing garage doors.</p></div>
+   <div class="person"><h3>Kathy Kohlman</h3><p>Business partner. Runs the business side of Skillman Doors.</p></div>
+   <div class="person"><h3>Bill Kohlman, Jr.</h3><p>Business partner and Installation Manager. Schedules jobs and trains installers.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="kicker">What we do</div>
+  <h2>Doors, openers, repairs.</h2>
+  <div class="svc">
+   <div class="card"><h3>Garage door repair</h3><p>Repairs on garage doors and openers, all brands, by IDEA-certified technicians.</p></div>
+   <div class="card"><h3>New residential doors</h3><p>Wood, vinyl, insulated steel, fiberglass and custom carriage house doors, with an in-home presentation.</p></div>
+   <div class="card"><h3>Commercial doors</h3><p>Commercial overhead doors and commercial openers, installed and serviced.</p></div>
+  </div>
+  <div class="brands" aria-label="Brands we carry"><span>Amarr</span><span>LiftMaster Professional</span><span>Genie</span><span>Artisan Custom Doorworks</span></div>
+ </div>
+</section>
+
+<section class="reviews">
+ <div class="wrap" style="display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center">
+  <div class="big">5.0</div>
+  <div><div class="kicker">Google rating</div><h2 style="margin-top:8px">Five stars on Google.</h2><p class="lead">Your best Google reviews show up right here on the real site, so new customers see them before they call.</p></div>
+ </div>
+</section>
+
+<section style="padding-top:0;background:#fff">
+ <div class="wrap">
+  <div class="kicker">Service area</div>
+  <h2>Essex, Union, Morris &amp; Somerset.</h2>
+  <div class="towns"><span>Bloomfield</span><span>Montclair</span><span>Newark</span><span>Morristown</span><span>Paterson</span><span>Hasbrouck Heights</span><span>Hackettstown</span><span>+ dozens more North Jersey towns</span></div>
+ </div>
+</section>
+
+<section id="estimate">
+ <div class="wrap quote">
+  <div>
+   <div class="kicker">Estimates</div>
+   <h2>Book an in-home presentation.</h2>
+   <p class="lead">Tell us what you need. We'll call to set up a visit or a repair estimate.</p>
+   <p style="margin-top:20px;font-weight:700;font-size:20px">Essex: <a href="tel:9737481110">973-748-1110</a><br>Morris: <a href="tel:9088792223">908-879-2223</a></p>
+   <p><a href="mailto:sales@skillmandoors.com">sales@skillmandoors.com</a></p>
+   <p class="note" style="margin-top:6px">54 Berkley Place, Bloomfield, NJ 07003</p>
+  </div>
+  <form id="qf">
+   <input type="text" placeholder="Your name" aria-label="Your name" required>
+   <input type="tel" placeholder="Phone number" aria-label="Phone number" required>
+   <input type="text" placeholder="Town" aria-label="Town">
+   <select aria-label="What do you need?" id="need"><option>Garage door repair</option><option>Opener repair or new opener</option><option>New garage door</option><option>Commercial door</option></select>
+   <textarea placeholder="Anything else? (door size, style you like, what's broken)" aria-label="Details" id="det"></textarea>
+   <button class="btn solid" type="submit">Request my estimate</button>
+   <p class="note">Demo form: nothing is sent.</p>
+   <div class="ok" id="ok" role="status">Thanks! On the real site, this goes straight to Skillman Doors.</div>
+  </form>
+ </div>
+</section>
+
+<footer><div class="wrap"><strong>Skillman Doors, LLC</strong> · 54 Berkley Place, Bloomfield, NJ 07003 · <a href="tel:9737481110">973-748-1110</a><br>Concept preview by Curbside Sites. Not the official website.</div></footer>
+<div class="sticky"><a class="c" href="tel:9737481110">Call</a><a class="e" href="#estimate">Estimate</a></div>
+<script>
+(function(){
+ var door=document.getElementById("door"),cap=document.getElementById("cap"),tg=document.getElementById("toggle"),det=document.getElementById("det");
+ var btns=[].slice.call(document.querySelectorAll(".styles button"));
+ btns.forEach(function(b){b.addEventListener("click",function(){
+  btns.forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");
+  door.setAttribute("data-s",b.dataset.s);door.style.setProperty("--door",b.dataset.c);door.style.setProperty("--door2",b.dataset.c2);
+  door.classList.remove("up");tg.textContent="Open the door";tg.setAttribute("aria-pressed","false");
+  cap.textContent=b.dataset.t;det.value="I like the "+b.textContent.toLowerCase()+" style.";document.getElementById("need").value="New garage door";
+ })});
+ tg.addEventListener("click",function(){var up=door.classList.toggle("up");tg.textContent=up?"Close the door":"Open the door";tg.setAttribute("aria-pressed",up?"true":"false");});
+ document.getElementById("qf").addEventListener("submit",function(e){e.preventDefault();document.getElementById("ok").style.display="block";});
+})();
+</script>
+</body></html>
