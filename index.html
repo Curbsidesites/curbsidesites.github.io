@@ -1,3 +1,202 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Curbside Sites</title>
-<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#f7f3ea;color:#1d211c;text-align:center}h1{color:#1f4d2b}</style></head>
-<body><div><h1>Curbside Sites</h1><p>Websites for local businesses.</p><p><a href="mailto:curbsidesitesio@gmail.com">curbsidesitesio@gmail.com</a></p></div></body></html>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Curbside Sites · Websites for local businesses · East Orange, NJ</title>
+<meta name="description" content="Curbside Sites builds websites for local businesses, from East Orange, NJ. Free setup for founding clients, then $49/month.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1e1f22">
+<meta property="og:title" content="Curbside Sites"><meta property="og:description" content="Websites for local businesses, from East Orange, NJ."><meta property="og:image" content="https://curbsidesites.github.io/assets/curbside-mark-1024.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1e1f22;--ink2:#2a2b2f;--curb:#f2c230;--paper:#f7f5ef;--line:#e2ddcf;--muted:#5b5a55}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.035em;line-height:.95}
+a{color:inherit}:focus-visible{outline:3px solid var(--curb);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:var(--paper)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:'Space Grotesk';font-weight:700;font-size:22px;letter-spacing:-.03em}
+.brand img{width:40px;height:40px}
+.mail{background:var(--curb);color:var(--ink);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:12px;white-space:nowrap}
+/* HERO: the curb draws, the site pulls up */
+.hero{background:var(--ink);color:var(--paper);position:relative;overflow:hidden;padding:56px 0 0}
+.hero .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:end}
+.tag{display:inline-block;border:1px solid rgba(247,245,239,.25);padding:6px 14px;border-radius:999px;font-size:14px;color:rgba(247,245,239,.85)}
+.hero h1{font-size:clamp(52px,9vw,118px);font-weight:700;margin:20px 0 20px}
+.hero h1 span{color:var(--curb)}
+.hero p{font-size:20px;color:rgba(247,245,239,.8);max-width:520px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 56px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:12px;font-size:16px}
+.btn.solid{background:var(--curb);color:var(--ink)}
+.btn.line{border:2px solid rgba(247,245,239,.7);color:var(--paper)}
+.scene{position:relative;width:100%;max-width:520px;justify-self:end}
+.scene svg{display:block;width:100%;height:auto}
+.win{transform:translateY(40px);opacity:0;animation:pull .9s cubic-bezier(.2,.8,.2,1) 1.1s forwards}
+.curbline{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.3s ease-out .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pull{to{transform:none;opacity:1}}
+.road{height:46px;background:var(--ink2);position:relative}
+.road:after{content:"";position:absolute;left:0;right:0;top:21px;height:4px;background:repeating-linear-gradient(90deg,var(--curb) 0 46px,transparent 46px 92px);opacity:.8}
+/* curb divider */
+.curb{display:block;width:100%;height:40px}
+section{padding:84px 0}
+.eyebrow{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#8a6a00}
+h2{font-size:clamp(38px,6vw,68px);font-weight:700;margin-top:10px;max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:600px;margin-top:14px}
+/* offer */
+.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;left:28px;right:28px;bottom:0;height:8px;background:var(--curb);border-radius:8px 8px 0 0}
+.card .big{font-family:'Space Grotesk';font-weight:700;font-size:56px;letter-spacing:-.04em;line-height:1}
+.card h3{font-size:24px;margin:10px 0 6px}
+.card p{color:var(--muted);font-size:16px}
+/* steps on curb stairs */
+.steps{background:var(--ink);color:var(--paper)}
+.steps .eyebrow{color:var(--curb)}
+.stairs{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;margin-top:48px}
+.stair{padding:0 24px 28px 0;border-bottom:10px solid var(--curb);position:relative}
+.stair:nth-child(1){padding-bottom:28px}
+.stair:nth-child(2){padding-bottom:88px}
+.stair:nth-child(3){padding-bottom:148px}
+.stair:not(:first-child):before{content:"";position:absolute;left:0;bottom:-10px;width:10px;background:var(--curb)}
+.stair:nth-child(2):before{height:70px}.stair:nth-child(3):before{height:70px}
+.stair .n{font-family:'Space Grotesk';font-weight:700;font-size:64px;color:var(--curb);line-height:1}
+.stair h3{font-size:28px;margin:10px 0 8px}
+.stair p{color:rgba(247,245,239,.78);font-size:16px;max-width:300px}
+/* about */
+.about{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.about img{width:180px;height:180px}
+.about p{font-size:20px;max-width:640px;margin-top:16px}
+.about p+p{color:var(--muted);font-size:18px}
+/* contact */
+.contact{background:var(--curb);color:var(--ink);border-radius:28px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.contact h2{margin:0;max-width:14ch}
+.contact .btn{background:var(--ink);color:var(--paper)}
+.contact p{font-weight:600;margin-top:12px}
+footer{background:var(--ink);color:rgba(247,245,239,.75);padding:0 0 110px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:36px}
+footer .brand{color:var(--paper);font-size:19px}footer .brand img{width:32px;height:32px}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(30,31,34,.96);z-index:20}
+.sticky a{display:block;text-align:center;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;background:var(--curb);color:var(--ink)}
+@media (max-width:860px){
+ .hero .grid,.about{grid-template-columns:1fr}
+ .scene{justify-self:center;max-width:420px}
+ .btns{margin-bottom:20px}
+ .offer{grid-template-columns:1fr}
+ .stairs{grid-template-columns:1fr;gap:0}
+ .stair,.stair:nth-child(n){padding:22px 0 22px 26px;border-bottom:0;border-left:10px solid var(--curb)}
+ .stair:before{display:none}
+ .about img{width:120px;height:120px}
+ .contact{padding:32px}
+ nav .mail{display:none}
+ .sticky{display:block}
+ section{padding:64px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.curbline{animation:none;stroke-dashoffset:0}.win{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Main">
+ <a class="brand" href="/"><img src="/assets/curbside-mark-yellow.svg" alt="">Curbside Sites</a>
+ <a class="mail" href="mailto:curbsidesitesio@gmail.com">Email me</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1" style="padding-bottom:0">
+ <div class="wrap grid">
+  <div>
+   <span class="tag">East Orange, NJ · Websites for local businesses</span>
+   <h1 id="h1">Put your shop <span>on the curb.</span></h1>
+   <p>Your customers walk past online before they walk in. I build local businesses a site that sits right out front: your reviews, your work, one tap to call.</p>
+   <div class="btns">
+    <a class="btn solid" href="mailto:curbsidesitesio@gmail.com?subject=Website%20for%20my%20business">Get a free sample</a>
+    <a class="btn line" href="#pricing">See pricing</a>
+   </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+   <svg viewBox="0 0 520 340">
+    <g class="win">
+     <rect x="120" y="40" width="300" height="214" rx="22" fill="#f7f5ef"/>
+     <rect x="120" y="40" width="300" height="50" rx="22" fill="#f2c230"/>
+     <rect x="120" y="68" width="300" height="22" fill="#f2c230"/>
+     <circle cx="150" cy="65" r="8" fill="#1e1f22"/><circle cx="176" cy="65" r="8" fill="#1e1f22"/><circle cx="202" cy="65" r="8" fill="#1e1f22"/>
+     <rect x="150" y="118" width="170" height="22" rx="11" fill="#1e1f22"/>
+     <rect x="150" y="154" width="120" height="14" rx="7" fill="#c9c5b8"/>
+     <rect x="150" y="180" width="140" height="14" rx="7" fill="#c9c5b8"/>
+     <rect x="150" y="212" width="96" height="26" rx="13" fill="#f2c230"/>
+     <rect x="330" y="150" width="62" height="88" rx="12" fill="#1e1f22"/>
+    </g>
+    <path class="curbline" d="M0 330 H190 V278 H520" fill="none" stroke="#f2c230" stroke-width="22" stroke-linejoin="round"/>
+   </svg>
+  </div>
+ </div>
+ <div class="road"></div>
+</section>
+
+<section id="pricing" aria-labelledby="price-h">
+ <div class="wrap">
+  <p class="eyebrow">Founding-client pricing</p>
+  <h2 id="price-h">Simple, and you approve first.</h2>
+  <p class="lead">I'm taking on my first clients now, so setup is on me.</p>
+  <div class="offer">
+   <div class="card"><div class="big">$0</div><h3>Setup</h3><p>Free for founding clients. I build the whole site.</p></div>
+   <div class="card"><div class="big">$49<span style="font-size:22px;letter-spacing:0">/mo</span></div><h3>Hosting &amp; care</h3><p>Hosting, edits whenever you need them, and help with your Google profile.</p></div>
+   <div class="card"><div class="big">$0</div><h3>Until you approve</h3><p>You pay nothing until you've seen and approved the finished site. Cancel anytime.</p></div>
+  </div>
+ </div>
+</section>
+
+<svg class="curb" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36H520V6H1200" fill="none" stroke="#1e1f22" stroke-width="8"/></svg>
+
+<section class="steps" aria-labelledby="steps-h">
+ <div class="wrap">
+  <p class="eyebrow">How it works</p>
+  <h2 id="steps-h">Three steps up.</h2>
+  <div class="stairs">
+   <div class="stair"><div class="n">1</div><h3>Free sample</h3><p>I build a preview of your new site from your reviews and services.</p></div>
+   <div class="stair"><div class="n">2</div><h3>Your photos</h3><p>Send 5–10 photos of your work and confirm your details. The build takes about a week.</p></div>
+   <div class="stair"><div class="n">3</div><h3>Live</h3><p>You approve it, it goes live, and I keep it updated.</p></div>
+  </div>
+ </div>
+</section>
+
+<section aria-labelledby="about-h">
+ <div class="wrap about">
+  <img src="/assets/curbside-mark.svg" alt="Curbside Sites logo: a web page sitting on a curb">
+  <div>
+   <p class="eyebrow">Who's building it</p>
+   <h2 id="about-h">Local, like you.</h2>
+   <p>I'm Shamar. I cut hair in East Orange, and I build websites for local businesses on the side.</p>
+   <p>No agency, no call center. You email me, I answer.</p>
+  </div>
+ </div>
+</section>
+
+<section aria-labelledby="c-h" style="padding-top:0">
+ <div class="wrap">
+  <div class="contact">
+   <div>
+    <h2 id="c-h">Want a free sample?</h2>
+    <p>560 Main Street, East Orange, NJ 07018</p>
+   </div>
+   <a class="btn" href="mailto:curbsidesitesio@gmail.com?subject=Website%20for%20my%20business">curbsidesitesio@gmail.com</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <svg class="curb" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0 40V36H760V6H1200" fill="none" stroke="#f2c230" stroke-width="8"/><path d="M0 40H760V10H1200V40Z" fill="#1e1f22"/></svg>
+ <div class="wrap">
+  <a class="brand" href="/"><img src="/assets/curbside-mark-yellow.svg" alt="">Curbside Sites</a>
+  <div>560 Main Street, East Orange, NJ 07018 · <a href="mailto:curbsidesitesio@gmail.com">curbsidesitesio@gmail.com</a></div>
+ </div>
+</footer>
+
+<div class="sticky"><a href="mailto:curbsidesitesio@gmail.com?subject=Website%20for%20my%20business">Email me for a free sample</a></div>
+</body></html>
