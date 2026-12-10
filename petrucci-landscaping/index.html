@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Petrucci Landscaping | Lawn Maintenance in Nutley, NJ — Concept Preview</title>
+<meta name="description" content="Petrucci Landscaping: full-service lawn maintenance in Nutley, NJ for more than 25 years. Weekly mowing, spring and fall clean-ups, shrub trimming, fertilizing, mulch, aerating and overseeding. Call 973-542-0115.">
+<link rel="icon" href="/assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1f4d2b;--green2:#2f6b3c;--cream:#f7f3e3;--gold:#e3a72f;--ink:#1c241d;--muted:#5d665e;--line:rgba(28,36,29,.13);--sky:#cfe6ef;--lawn:#5ea64a;--lawn2:#4b8f3b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1;letter-spacing:-.015em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1120px;margin:0 auto}
+.brand{font-family:"Young Serif";font-size:25px;text-decoration:none;color:var(--green)}
+.navlinks{display:flex;gap:22px;align-items:center;font-weight:500;font-size:15px}.navlinks a{text-decoration:none}
+.call{background:var(--green);color:#fff!important;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center;padding-top:30px;padding-bottom:76px}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--green2)}
+.hero h1{font-size:clamp(54px,8.8vw,112px);margin:12px 0 18px;color:var(--green)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.sub{font-size:19px;color:var(--muted);max-width:30em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--green);color:#fff}.btn.line{border:2px solid var(--green);color:var(--green);background:transparent}
+.rating{margin-top:22px;font-weight:700}.rating span{color:var(--gold);letter-spacing:2px}
+/* yard */
+.yard{background:#fff;border-radius:22px;padding:18px;box-shadow:0 26px 60px rgba(31,77,43,.16)}
+.scene{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/11;background:var(--sky);transition:background .6s}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.lawn{fill:var(--lawn);transition:fill .6s}
+.stripe{fill:var(--lawn2);transition:fill .6s,opacity .6s}
+.shrub{fill:#2f6b3c;transition:fill .6s}
+.tree{fill:#3c8a3f;transition:fill .6s}
+.mulch{fill:#6b4428;opacity:0;transition:opacity .6s}
+.leaf{fill:#d9822b;opacity:0;transition:opacity .6s}
+.flower{fill:#f1c43a;opacity:0;transition:opacity .6s}
+.scene[data-s=spring]{background:#d8ecf3}
+.scene[data-s=spring] .flower,.scene[data-s=spring] .mulch{opacity:1}
+.scene[data-s=summer]{background:#bfe0f0}
+.scene[data-s=summer] .lawn{fill:#4f9a3e}.scene[data-s=summer] .stripe{fill:#3f8531}
+.scene[data-s=fall]{background:#e9dcc6}
+.scene[data-s=fall] .tree{fill:#d27a2c}.scene[data-s=fall] .leaf{opacity:1}.scene[data-s=fall] .lawn{fill:#7aa04b}.scene[data-s=fall] .stripe{opacity:.4}
+.seasons{display:flex;gap:8px;margin-top:14px}
+.seasons button{flex:1;font:inherit;font-weight:700;font-size:15px;padding:11px 8px;border-radius:999px;border:2px solid var(--line);background:#fff;cursor:pointer}
+.seasons button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.todo{margin-top:12px;min-height:96px}
+.todo b{font-family:"Young Serif";font-weight:400;font-size:22px;color:var(--green)}
+.todo ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.todo li{background:var(--cream);border:1px solid var(--line);padding:6px 12px;border-radius:99px;font-size:14px;font-weight:500}
+section{padding:78px 0}
+h2{font-size:clamp(40px,6vw,68px);margin-bottom:14px;color:var(--green)}
+.lead{color:var(--muted);max-width:40em;font-size:18px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:22px;margin-bottom:6px;color:var(--green)}.card p{color:var(--muted);font-size:15px}
+.green{background:var(--green);color:var(--cream)}.green h2{color:var(--cream)}.green .kicker{color:var(--gold)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.rev{border:1px solid rgba(247,243,227,.25);border-radius:14px;padding:24px}
+.rev p{font-family:"Young Serif";font-size:23px;line-height:1.25}
+.rev small{display:block;margin-top:14px;color:#c7d6c9;font-size:14px}
+.rev .st{color:var(--gold);letter-spacing:2px;margin-bottom:10px}
+.quote{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:110px}
+.note{font-size:14px;color:var(--muted)}
+.ok{display:none;background:#e3efe2;border-radius:10px;padding:14px;font-weight:500}
+footer{background:#163a20;color:#c0cfc2;padding:36px 0 110px;font-size:15px}footer strong{color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px;background:rgba(22,58,32,.97);z-index:20}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff}
+.sticky .c{background:var(--gold);color:#1c241d}.sticky .e{border:2px solid rgba(255,255,255,.5)}
+@media(max-width:880px){.hero .wrap,.quote{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.navlinks a:not(.call){display:none}.sticky{display:flex}.hero .wrap{padding-top:12px}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<div class="demo-bar" role="note">Concept preview made for Petrucci Landscaping by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav aria-label="Main">
+ <a class="brand" href="#top">Petrucci Landscaping</a>
+ <div class="navlinks"><a href="#yard">Your yard</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#quote">Free quote</a><a class="call" href="tel:9735420115">973-542-0115</a></div>
+</nav>
+<header class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <div class="kicker">Nutley, NJ · 25+ years in business</div>
+   <h1>A lawn worth <em>slowing down</em> for.</h1>
+   <p class="sub">Full-service lawn maintenance from a smaller company that takes pride in its work, and stays in touch with you until the job is done.</p>
+   <div class="btns"><a class="btn solid" href="#quote">Get a free quote</a><a class="btn line" href="tel:9735420115">Call 973-542-0115</a></div>
+   <div class="rating"><span aria-hidden="true">★★★★★</span> 4.8 stars · 38 Google reviews</div>
+  </div>
+  <div class="yard" id="yard">
+   <div class="scene" id="scene" data-s="spring">
+    <svg viewBox="0 0 320 220" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+     <rect x="150" y="62" width="120" height="78" fill="#efe6d2"/><polygon points="140,66 210,22 280,66" fill="#8a3b2a"/><rect x="196" y="98" width="24" height="42" fill="#6b4428"/><rect x="162" y="82" width="22" height="18" fill="#9cc6d8"/><rect x="236" y="82" width="22" height="18" fill="#9cc6d8"/>
+     <rect x="74" y="70" width="10" height="70" fill="#6b4428"/><circle class="tree" cx="79" cy="62" r="36"/>
+     <rect class="lawn" x="0" y="136" width="320" height="84"/>
+     <g class="stripe"><rect x="0" y="148" width="320" height="9"/><rect x="0" y="168" width="320" height="9"/><rect x="0" y="188" width="320" height="9"/><rect x="0" y="208" width="320" height="9"/></g>
+     <ellipse class="mulch" cx="210" cy="142" rx="74" ry="8"/>
+     <circle class="shrub" cx="152" cy="134" r="13"/><circle class="shrub" cx="178" cy="136" r="11"/><circle class="shrub" cx="244" cy="136" r="11"/><circle class="shrub" cx="270" cy="134" r="13"/>
+     <g class="flower"><circle cx="164" cy="140" r="3"/><circle cx="232" cy="141" r="3"/><circle cx="258" cy="140" r="3"/><circle cx="190" cy="141" r="3"/></g>
+     <g class="leaf"><ellipse cx="40" cy="170" rx="5" ry="3"/><ellipse cx="96" cy="186" rx="5" ry="3"/><ellipse cx="128" cy="160" rx="5" ry="3"/><ellipse cx="60" cy="204" rx="5" ry="3"/><ellipse cx="300" cy="196" rx="5" ry="3"/><ellipse cx="22" cy="150" rx="5" ry="3"/></g>
+    </svg>
+   </div>
+   <div class="seasons" role="group" aria-label="Choose a season">
+    <button type="button" data-s="spring" aria-pressed="true">Spring</button>
+    <button type="button" data-s="summer" aria-pressed="false">Summer</button>
+    <button type="button" data-s="fall" aria-pressed="false">Fall</button>
+   </div>
+   <div class="todo" id="todo" aria-live="polite"></div>
+  </div>
+ </div>
+</header>
+
+<section id="services" style="background:#fff">
+ <div class="wrap">
+  <div class="kicker">Services</div>
+  <h2>Everything your lawn needs.</h2>
+  <div class="svc">
+   <div class="card"><h3>Weekly lawn maintenance</h3><p>Mowed and kept neat, week after week.</p></div>
+   <div class="card"><h3>Spring &amp; fall clean-ups</h3><p>Ready for the season, and cleared out after it.</p></div>
+   <div class="card"><h3>Shrub trimming</h3><p>Hedges and shrubs kept in shape.</p></div>
+   <div class="card"><h3>Fertilizing &amp; weed control</h3><p>Greener grass, fewer weeds.</p></div>
+   <div class="card"><h3>Mulch</h3><p>Fresh beds that hold moisture.</p></div>
+   <div class="card"><h3>Thatching</h3><p>Clearing the dead layer so grass can breathe.</p></div>
+   <div class="card"><h3>Aerating &amp; overseeding</h3><p>Thicker turf where it's thin.</p></div>
+   <div class="card"><h3>And much more</h3><p>Ask about anything else your property needs.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="green" id="reviews">
+ <div class="wrap">
+  <div class="kicker">4.8 stars on Google</div>
+  <h2>What customers say.</h2>
+  <div class="revs">
+   <div class="rev"><div class="st" aria-hidden="true">★★★★★</div><p>"He's easy to get a hold of, reliable, and affordable."</p><small>Tony A., Google review</small></div>
+   <div class="rev"><div class="st" aria-hidden="true">★★★★★</div><p>"I highly recommend Petrucci Landscaping services."</p><small>Linda F., Google review</small></div>
+   <div class="rev"><div class="st" aria-hidden="true">★★★★★</div><p>"he's gotta be the best in the biz"</p><small>Bobby J., Google review</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="quote">
+ <div class="wrap quote">
+  <div>
+   <div class="kicker">Free quote</div>
+   <h2>Let's take a look at your yard.</h2>
+   <p class="lead">Send a few details (photos help) and we'll get back to you with a free quote.</p>
+   <p style="margin-top:20px;font-weight:700;font-size:22px"><a href="tel:9735420115">973-542-0115</a></p>
+   <p><a href="mailto:petruccilandscaping@gmail.com">petruccilandscaping@gmail.com</a></p>
+   <p class="note" style="margin-top:6px">Nutley, NJ · Open 7 AM–5 PM</p>
+  </div>
+  <form id="qf">
+   <input type="text" placeholder="Your name" aria-label="Your name" required>
+   <input type="tel" placeholder="Phone number" aria-label="Phone number" required>
+   <input type="text" placeholder="Street and town" aria-label="Street and town">
+   <select aria-label="What do you need?" id="need"><option>Weekly lawn maintenance</option><option>Spring clean-up</option><option>Fall clean-up</option><option>Shrub trimming</option><option>Fertilizing &amp; weed control</option><option>Mulch</option><option>Aerating &amp; overseeding</option></select>
+   <textarea placeholder="Tell us about your yard" aria-label="Details"></textarea>
+   <button class="btn solid" type="submit">Get my free quote</button>
+   <p class="note">Demo form: nothing is sent.</p>
+   <div class="ok" id="ok" role="status">Thanks! On the real site, this goes straight to Petrucci Landscaping.</div>
+  </form>
+ </div>
+</section>
+
+<footer><div class="wrap"><strong>Petrucci Landscaping</strong> · Nutley, NJ · <a href="tel:9735420115">973-542-0115</a><br>Concept preview by Curbside Sites. Not the official website.</div></footer>
+<div class="sticky"><a class="c" href="tel:9735420115">Call</a><a class="e" href="#quote">Free quote</a></div>
+<script>
+(function(){
+ var data={spring:["Spring: wake the yard up",["Spring clean-up","Mulch","Fertilizing & weed control","Thatching"],"Spring clean-up"],
+  summer:["Summer: keep it sharp",["Weekly lawn maintenance","Shrub trimming","Weed control"],"Weekly lawn maintenance"],
+  fall:["Fall: set up next year's lawn",["Fall clean-up","Aerating & overseeding","Shrub trimming"],"Fall clean-up"]};
+ var sc=document.getElementById("scene"),td=document.getElementById("todo"),btns=[].slice.call(document.querySelectorAll(".seasons button"));
+ function set(s){sc.setAttribute("data-s",s);btns.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.s===s?"true":"false")});
+  var d=data[s];td.innerHTML="<b>"+d[0]+"</b><ul>"+d[1].map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul>";document.getElementById("need").value=d[2];}
+ btns.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.s)})});set("spring");
+ document.getElementById("qf").addEventListener("submit",function(e){e.preventDefault();document.getElementById("ok").style.display="block";});
+})();
+</script>
+</body></html>
