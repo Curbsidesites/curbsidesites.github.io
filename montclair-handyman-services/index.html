@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Montclair Handyman Services — Concept Preview</title>
+<meta name="description" content="Concept preview for Montclair Handyman Services, Montclair, NJ: carpentry, plumbing, electrical, painting and maintenance. Not the official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f0e4;--paper:#fffaf1;--pine:#1f3b2d;--pine2:#2c5240;--tomato:#e2553b;--mustard:#e9b44c;--ink:#1d1d1b;--muted:#5d5a52;--line:#e3d9c6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Outfit',system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:17px;line-height:1.6;padding-bottom:0}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--tomato);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Fraunces';font-weight:800;font-size:21px;text-decoration:none;color:var(--pine);display:flex;align-items:center;gap:10px;line-height:1.05}
+.brand svg{flex:none}
+.brand small{display:block;font-family:'Outfit';font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.navlinks{display:flex;gap:22px;align-items:center;font-weight:600;font-size:15px}
+.navlinks a{text-decoration:none}
+.call{background:var(--pine);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;white-space:nowrap}
+.hero{padding:40px 0 70px}
+.hero .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
+.kick{display:inline-flex;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--pine)}
+.hero h1{font-size:clamp(48px,8.6vw,108px);font-weight:800;color:var(--pine);margin:20px 0 18px}
+.hero h1 em{font-style:italic;color:var(--tomato)}
+.hero p{font-size:20px;color:var(--muted);max-width:520px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--tomato);color:#fff}
+.btn.line{border:2px solid var(--pine);color:var(--pine);background:transparent}
+.stars{margin-top:26px;font-weight:600;color:var(--pine)}.stars b{color:var(--mustard);letter-spacing:2px;font-size:19px}
+/* house picker */
+.picker{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 24px 50px rgba(31,59,45,.12)}
+.picker h2{font-size:26px;color:var(--pine)}
+.picker .sub{color:var(--muted);font-size:15px;margin:4px 0 14px}
+.house{width:100%;height:auto;display:block}
+.room{cursor:pointer;transition:fill .25s ease}
+.room rect,.room path{transition:fill .25s ease,stroke .25s ease}
+.room:hover .fillme,.room:focus .fillme{fill:#f7d7cf}
+.room[aria-pressed=true] .fillme{fill:var(--tomato)}
+.room[aria-pressed=true] text{fill:#fff}
+.room:focus{outline:none}.room:focus-visible .fillme{stroke:var(--tomato);stroke-width:4}
+.room text{font:600 15px 'Outfit',sans-serif;fill:var(--pine);pointer-events:none}
+.result{margin-top:14px;min-height:118px;background:var(--cream);border-radius:18px;padding:16px}
+.result h3{font-family:'Outfit';font-size:17px;font-weight:700;color:var(--pine)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+.result a{font-weight:700;color:var(--tomato)}
+.anim .room .fillme{animation:pop .5s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+section{padding:84px 0}
+.eyebrow{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--tomato)}
+h2.big{font-size:clamp(36px,5.6vw,64px);color:var(--pine);margin-top:10px;max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:600px;margin-top:14px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px}
+.card .ico{width:46px;height:46px;border-radius:14px;background:var(--pine);color:var(--mustard);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.card h3{font-size:26px;color:var(--pine);margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.card.accent{background:var(--pine);color:#fff;border-color:var(--pine)}
+.card.accent h3{color:#fff}.card.accent p{color:rgba(255,255,255,.8)}
+.reviews{background:var(--pine);color:#fff}
+.reviews h2.big{color:#fff}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+blockquote{background:var(--pine2);border-radius:22px;padding:28px;font-family:'Fraunces';font-size:24px;line-height:1.25}
+blockquote cite{display:block;margin-top:16px;font-family:'Outfit';font-style:normal;font-size:15px;color:var(--mustard);font-weight:600}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.towns span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;color:var(--pine)}
+.quote{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+form{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px;display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--tomato);outline-offset:1px}
+.note{font-size:14px;color:var(--muted)}
+.msg{display:none;background:#e6f0e9;color:var(--pine);border-radius:12px;padding:12px;font-weight:600}
+.facts{list-style:none;display:grid;gap:12px;margin-top:24px;font-size:18px}
+.facts b{color:var(--pine)}
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:40px 0 110px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,250,241,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);z-index:20}
+.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:14px;border-radius:999px}
+.sticky .c{background:var(--pine);color:#fff}.sticky .e{background:var(--tomato);color:#fff}
+@media (max-width:860px){
+ .hero .grid,.quote{grid-template-columns:1fr}
+ .svc,.rgrid{grid-template-columns:1fr}
+ .navlinks a:not(.call){display:none}
+ .sticky{display:flex}
+ section{padding:64px 0}
+ .hero{padding:24px 0 56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo-bar" role="note">Concept preview made for Montclair Handyman Services by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+
+<header>
+<nav aria-label="Main">
+  <a class="brand" href="#top" aria-label="Montclair Handyman Services home">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#1f3b2d"/><path d="M8 20 19 10l11 10v9H8z" fill="#e9b44c"/><rect x="16" y="22" width="6" height="7" fill="#1f3b2d"/></svg>
+    <span>Montclair Handyman<small>Services · Montclair, NJ</small></span>
+  </a>
+  <div class="navlinks">
+    <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#estimate">Estimate</a>
+    <a class="call" href="tel:+19737461002">(973) 746-1002</a>
+  </div>
+</nav>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap grid">
+  <div>
+   <span class="kick">★ Best of Essex 2015 · Montclair, NJ</span>
+   <h1 id="h1">Fixed <em>right</em>, the first time.</h1>
+   <p>Carpentry, plumbing, electrical, painting and home maintenance for Montclair and nearby towns. One call covers the whole to-do list.</p>
+   <div class="btns">
+    <a class="btn solid" href="#estimate">Get a free estimate</a>
+    <a class="btn line" href="tel:+19737461002">Call (973) 746-1002</a>
+   </div>
+   <p class="stars"><b>★★★★★</b> 4.9 on Google · 28 reviews</p>
+  </div>
+
+  <div class="picker" aria-labelledby="pick-h">
+   <h2 id="pick-h">What needs fixing?</h2>
+   <p class="sub">Tap a room to see what we handle there.</p>
+   <svg class="house anim" viewBox="0 0 400 300" role="group" aria-label="House rooms">
+    <path d="M30 120 200 20l170 100" fill="none" stroke="#1f3b2d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="300" y="38" width="26" height="50" fill="#1f3b2d"/>
+    <g class="room" data-room="attic" tabindex="0" role="button" aria-pressed="false" aria-label="Attic and roof area">
+     <path class="fillme" d="M95 116 200 54l105 62z" fill="#efe5d2" stroke="#1f3b2d" stroke-width="3"/><text x="200" y="104" text-anchor="middle">Attic</text></g>
+    <g class="room" data-room="bath" tabindex="0" role="button" aria-pressed="false" aria-label="Bathroom">
+     <rect class="fillme" x="50" y="122" width="148" height="80" fill="#efe5d2" stroke="#1f3b2d" stroke-width="3"/><text x="124" y="168" text-anchor="middle">Bathroom</text></g>
+    <g class="room" data-room="bed" tabindex="0" role="button" aria-pressed="false" aria-label="Bedroom">
+     <rect class="fillme" x="202" y="122" width="148" height="80" fill="#efe5d2" stroke="#1f3b2d" stroke-width="3"/><text x="276" y="168" text-anchor="middle">Bedroom</text></g>
+    <g class="room" data-room="kitchen" tabindex="0" role="button" aria-pressed="false" aria-label="Kitchen">
+     <rect class="fillme" x="50" y="206" width="148" height="80" fill="#efe5d2" stroke="#1f3b2d" stroke-width="3"/><text x="124" y="252" text-anchor="middle">Kitchen</text></g>
+    <g class="room" data-room="living" tabindex="0" role="button" aria-pressed="false" aria-label="Living room">
+     <rect class="fillme" x="202" y="206" width="148" height="80" fill="#efe5d2" stroke="#1f3b2d" stroke-width="3"/><text x="276" y="252" text-anchor="middle">Living room</text></g>
+   </svg>
+   <div class="result" id="result" aria-live="polite">
+    <h3>Pick a room above</h3>
+    <p class="note">Or skip ahead and <a href="#estimate">describe the job</a>.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+ <div class="wrap">
+  <p class="eyebrow">Services</p>
+  <h2 class="big" id="svc-h">One crew for the whole list.</h2>
+  <p class="lead">From a dripping faucet to a full room refresh, plus home renovation and remodeling.</p>
+  <div class="svc">
+   <div class="card"><div class="ico" aria-hidden="true">⚒</div><h3>Carpentry</h3><p>Trim, doors, shelving, repairs and custom installs.</p></div>
+   <div class="card"><div class="ico" aria-hidden="true">💧</div><h3>Plumbing</h3><p>Faucets, toilets, leaks and fixture swaps.</p></div>
+   <div class="card"><div class="ico" aria-hidden="true">⚡</div><h3>Electrical</h3><p>Outlets, switches, lights and fixtures.</p></div>
+   <div class="card"><div class="ico" aria-hidden="true">🖌</div><h3>Painting</h3><p>Interior rooms, touch-ups and patch-and-paint.</p></div>
+   <div class="card"><div class="ico" aria-hidden="true">🔧</div><h3>Maintenance</h3><p>The punch list that keeps a house running.</p></div>
+   <div class="card accent"><div class="ico" aria-hidden="true">🏠</div><h3>Renovation</h3><p>Home renovation and remodeling projects.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rev-h">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--mustard)">4.9 stars · 28 Google reviews</p>
+  <h2 class="big" id="rev-h">What neighbors say.</h2>
+  <div class="rgrid">
+   <blockquote>“Nice people, great work.”<cite>Nancy B. · Google review</cite></blockquote>
+   <blockquote>“The team was skilled, attentive to detail, and kept everything on schedule.”<cite>Google review</cite></blockquote>
+   <blockquote>“They showed up on time, did a great job.”<cite>H.G. · Google review</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section aria-labelledby="town-h">
+ <div class="wrap">
+  <p class="eyebrow">Service area</p>
+  <h2 class="big" id="town-h">Montclair and nearby.</h2>
+  <div class="towns">
+   <span>Montclair</span><span>Glen Ridge</span><span>Verona</span><span>Cedar Grove</span><span>Caldwell</span><span>Bloomfield</span><span>West Orange</span><span>Westfield</span><span>Cranford</span><span>Garwood</span><span>Kenilworth</span><span>Clark</span>
+  </div>
+ </div>
+</section>
+
+<section id="estimate" aria-labelledby="est-h" style="padding-top:0">
+ <div class="wrap quote">
+  <div>
+   <p class="eyebrow">Free estimate</p>
+   <h2 class="big" id="est-h">Tell us what's on the list.</h2>
+   <ul class="facts">
+    <li><b>Call:</b> <a href="tel:+19737461002">(973) 746-1002</a></li>
+    <li><b>Hours:</b> Mon–Fri, 9 AM–5 PM</li>
+    <li><b>Based in:</b> Montclair, NJ</li>
+   </ul>
+  </div>
+  <form id="qf" novalidate>
+   <label>Name<input name="name" autocomplete="name" required></label>
+   <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+   <label>Room / area<select name="room" id="roomSel"><option>Not sure yet</option><option>Attic</option><option>Bathroom</option><option>Bedroom</option><option>Kitchen</option><option>Living room</option><option>Outside</option></select></label>
+   <label>What needs doing?<textarea name="job" rows="4"></textarea></label>
+   <button class="btn solid" type="submit">Request my estimate</button>
+   <p class="msg" id="msg" role="status">Demo only: this form isn't connected, so nothing was sent.</p>
+   <p class="note">Demo form for preview purposes.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><b style="color:#fff">Montclair Handyman Services LLC</b><br>Montclair, NJ · <a href="tel:+19737461002">(973) 746-1002</a></div>
+  <div>Concept preview by Curbside Sites. Not the official website.</div>
+ </div>
+</footer>
+
+<div class="sticky" aria-label="Quick actions">
+ <a class="c" href="tel:+19737461002">Call</a>
+ <a class="e" href="#estimate">Free estimate</a>
+</div>
+
+<script>
+const data={
+ attic:{t:'Attic',s:['Carpentry','Electrical','Maintenance']},
+ bath:{t:'Bathroom',s:['Plumbing','Electrical','Painting','Remodeling']},
+ bed:{t:'Bedroom',s:['Carpentry','Electrical','Painting']},
+ kitchen:{t:'Kitchen',s:['Plumbing','Carpentry','Electrical','Remodeling']},
+ living:{t:'Living room',s:['Carpentry','Painting','Electrical','Maintenance']}
+};
+const rooms=document.querySelectorAll('.room'),res=document.getElementById('result'),sel=document.getElementById('roomSel');
+function pick(el){
+ rooms.forEach(r=>r.setAttribute('aria-pressed','false'));
+ el.setAttribute('aria-pressed','true');
+ const d=data[el.dataset.room];
+ res.innerHTML='<h3>'+d.t+': we can help with</h3><div class="chips">'+d.s.map(x=>'<span class="chip">'+x+'</span>').join('')+'</div><a href="#estimate">Get a '+d.t.toLowerCase()+' estimate →</a>';
+ [...sel.options].forEach(o=>{if(o.text===d.t)sel.value=o.text});
+}
+rooms.forEach(r=>{r.addEventListener('click',()=>pick(r));r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(r)}})});
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').style.display='block'});
+</script>
+</body></html>
