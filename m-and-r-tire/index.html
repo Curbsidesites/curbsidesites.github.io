@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>M &amp; R Tire and Auto Center — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--asphalt:#151515;--road:#262626;--yellow:#ffc928;--white:#fafafa;--muted:#6b6b6b;--paper:#f3f1ec}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--asphalt);background:var(--paper);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:.95;letter-spacing:.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--asphalt);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Bebas Neue';font-size:28px;text-decoration:none;letter-spacing:.03em}.brand em{color:var(--yellow);font-style:normal}
+.call{background:var(--yellow);color:#000;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:6px;font-size:15px}
+/* HERO with rolling tread */
+.hero{background:var(--asphalt);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding-top:56px;padding-bottom:110px;position:relative;z-index:1}
+.since{display:inline-block;border:2px solid var(--yellow);color:var(--yellow);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;padding:6px 12px;border-radius:4px}
+.hero h1{font-size:clamp(64px,13vw,168px);margin-top:18px;max-width:9ch}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:19px;max-width:540px;margin:18px 0 26px;color:#d8d8d8}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--yellow);color:#000}.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:24px;font-weight:800}.rating span{color:var(--yellow);letter-spacing:2px}
+.tread{position:absolute;left:0;right:0;bottom:0;height:64px;background:repeating-linear-gradient(115deg,#2f2f2f 0 22px,#1d1d1d 22px 44px);background-size:200% 100%;animation:roll 1.8s cubic-bezier(.2,.7,.2,1) both}
+.tread::after{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:repeating-linear-gradient(90deg,var(--yellow) 0 40px,transparent 40px 80px)}
+@keyframes roll{from{background-position:100% 0;transform:translateX(-30%)}to{background-position:0 0;transform:none}}
+@media (prefers-reduced-motion:reduce){.tread{animation:none}}
+section{padding:84px 0}
+h2{font-size:clamp(44px,7vw,80px);max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:12px}
+/* NOISE PICKER */
+.noise{background:var(--yellow)}
+.noise .lead{color:#3a3000}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.opt{background:#000;color:#fff;border:3px solid transparent;border-radius:10px;padding:18px;font:inherit;font-weight:800;font-size:17px;cursor:pointer;text-align:left}
+.opt small{display:block;font-weight:400;color:#bbb;font-size:14px;margin-top:4px}
+.opt[aria-pressed=true]{border-color:#fff;outline:3px solid #000}
+.answer{margin-top:22px;background:#fff;border-radius:10px;padding:24px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;border:3px solid #000}
+.answer h3{font-size:34px}.answer p{color:var(--muted);max-width:620px}
+.fine{font-size:14px;color:#3a3000;margin-top:12px}
+/* SERVICES */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:3px solid var(--asphalt)}
+.svc div{padding:22px 18px 22px 0;border-bottom:1px solid #d5d2ca}
+.svc h3{font-size:30px}.svc p{color:var(--muted);font-size:15px}
+/* REVIEWS */
+.rev{background:var(--asphalt);color:#fff}
+.quotes{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.quotes blockquote{font-family:'Bebas Neue';font-size:clamp(34px,4.4vw,52px);line-height:1;border-left:8px solid var(--yellow);padding-left:20px}
+.quotes cite{display:block;font-family:Barlow;font-size:15px;font-style:normal;color:#aaa;margin-top:10px}
+/* FORM */
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:10px;padding:28px;display:grid;gap:12px;border:3px solid var(--asphalt)}
+label{font-size:14px;font-weight:800}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfcbc2;border-radius:6px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:600;line-height:1.9}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid #d5d2ca}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.opts{grid-template-columns:1fr 1fr}.svc{grid-template-columns:1fr 1fr}.quotes,.quote .grid{grid-template-columns:1fr}section{padding:62px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:72px}nav .call{display:none}}
+@media(max-width:520px){.opts{grid-template-columns:1fr}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for M &amp; R Tire and Auto Center by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">M &amp; R <em>Tire</em> &amp; Auto</a><a class="call" href="tel:+19736770778">(973) 677-0778</a></nav></div>
+<header class="hero"><div class="wrap">
+<span class="since">Orange, NJ · Since 1959</span>
+<h1>Tires. Brakes. <span>Done right.</span></h1>
+<p>Honest, dependable tire sales and auto repair on Washington Street. Alignments, brakes, oil changes, diagnostics and more for drivers across Essex County.</p>
+<div class="btns"><a class="btn solid" href="#book">Book a visit</a><a class="btn line" href="tel:+19736770778">Call (973) 677-0778</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 stars on Yelp</div>
+</div><div class="tread" aria-hidden="true"></div></header>
+
+<section class="noise"><div class="wrap"><h2>What's your car telling you?</h2><p class="lead">Pick the sound or symptom. We'll tell you what it usually means and you can book it in one tap.</p>
+<div class="opts" role="group" aria-label="Choose a symptom">
+<button class="opt" aria-pressed="false" data-t="Brake check" data-d="Squealing or grinding when you stop usually points to worn pads or rotors. Best to get it looked at soon.">Squeal when braking<small>High-pitched, at stops</small></button>
+<button class="opt" aria-pressed="false" data-t="Alignment" data-d="If the car drifts or the wheel sits off-center, an alignment check is the usual first step. It also helps your tires last.">Pulls to one side<small>Wheel feels off-center</small></button>
+<button class="opt" aria-pressed="false" data-t="Steering &amp; suspension" data-d="Clunks over bumps often come from worn suspension or steering parts. We'll inspect and explain what we find.">Clunk over bumps<small>Knocking on rough roads</small></button>
+<button class="opt" aria-pressed="false" data-t="Wheel service" data-d="Shaking at highway speed is often a balance or tire issue. A quick wheel and tire check usually finds it.">Shakes on the highway<small>Vibration at speed</small></button>
+<button class="opt" aria-pressed="false" data-t="Engine diagnostics" data-d="A check engine light can mean many things. Diagnostics pinpoint the cause before anything gets replaced.">Check engine light<small>Light came on</small></button>
+<button class="opt" aria-pressed="false" data-t="Starting &amp; battery" data-d="Slow cranks or clicking usually mean the battery, starter or charging system needs a test.">Slow to start<small>Clicks or cranks slowly</small></button>
+</div>
+<div class="answer" aria-live="polite"><div><h3 id="aT">Pick a symptom</h3><p id="aD">We'll point you to the right service.</p></div><a class="btn solid" style="background:#000;color:#fff" href="#book" id="aB">Book a visit</a></div>
+<p class="fine">General guidance only. The shop confirms the real cause after an inspection.</p>
+</div></section>
+
+<section><div class="wrap"><h2>Everything under one roof</h2><p class="lead">Name-brand tires plus the repairs that keep your car safe on the road.</p>
+<div class="svc"><div><h3>Tires</h3><p>Car, truck, SUV, trailer, and lawn and garden tires.</p></div><div><h3>Alignment</h3><p>Wheel alignment and wheel services, plus TPMS.</p></div><div><h3>Brakes</h3><p>Brake inspection and repair.</p></div><div><h3>Oil changes</h3><p>Lube, oil and filter service.</p></div><div><h3>Diagnostics</h3><p>Engine and electrical system diagnostics.</p></div><div><h3>Suspension</h3><p>Steering and suspension repair.</p></div><div><h3>Climate</h3><p>Climate control and cooling system service.</p></div><div><h3>Batteries</h3><p>Starting, charging and battery service.</p></div></div>
+</div></section>
+
+<section class="rev"><div class="wrap"><h2>Drivers say it best</h2><p class="lead" style="color:#aaa">Short excerpts from public Yelp reviews. The live site would show your latest reviews automatically.</p>
+<div class="quotes"><blockquote>“Fast and competent service from technicians to customer service staff.”<cite>Keith D., Yelp</cite></blockquote><blockquote>“They are efficient as well friendly, kind and attentive.”<cite>Sara S., Yelp</cite></blockquote></div></div></section>
+
+<section class="quote" id="book"><div class="wrap grid"><div><h2>Book a visit</h2><p class="lead">Tell us about your car. We'll call to confirm a time.</p>
+<p class="contact">📞 <a href="tel:+19736770778">(973) 677-0778</a><br>✉️ <a href="mailto:info@mandrtire.net">info@mandrtire.net</a><br>📍 415 Washington Street, Orange, NJ 07050<br>🕗 Mon–Fri 7:30 AM – 5 PM · Sat 7:30 AM – 12:30 PM</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Year, make and model<input placeholder="e.g. 2017 Honda Accord"></label>
+<label>Service<select id="svcSel"><option>Tires</option><option>Brake check</option><option>Alignment</option><option>Steering &amp; suspension</option><option>Wheel service</option><option>Engine diagnostics</option><option>Starting &amp; battery</option><option>Oil change</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="What's going on, and when works for you?"></textarea></label>
+<button class="btn solid" type="submit">Request my appointment</button></form></div></section>
+
+<footer><div class="wrap"><span><b>M &amp; R Tire and Auto Center</b> · 415 Washington Street, Orange, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19736770778">Call</a><a class="btn" style="background:#000;color:#fff" href="#book">Book a visit</a></div>
+<script>
+document.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+var t=b.getAttribute('data-t');document.getElementById('aT').textContent=t;document.getElementById('aD').textContent=b.getAttribute('data-d');
+document.getElementById('aB').textContent='Book '+t.toLowerCase();
+var s=document.getElementById('svcSel');for(var i=0;i<s.options.length;i++){if(s.options[i].text===t)s.selectedIndex=i}
+})});
+</script>
+</body></html>

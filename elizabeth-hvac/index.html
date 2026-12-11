@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elizabeth HVAC LLC — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1b2a;--cold:#3fa7d6;--ice:#dff2fb;--warm:#ff7a3d;--paper:#f6f8fa;--muted:#5a6876}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.04;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Unbounded;font-weight:800;font-size:18px;text-decoration:none}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px}
+/* HERO: the room warms up */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#1b4f72,#3fa7d6)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#7a2e12,#ff7a3d);opacity:0;animation:warm 2.4s ease .4s forwards}
+@keyframes warm{to{opacity:1}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero h1{font-size:clamp(40px,7.4vw,92px);font-weight:800;max-width:11ch}
+.hero p{font-size:19px;max-width:520px;margin:18px 0 26px;opacity:.92}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:#fff;color:var(--ink)}
+.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:26px;font-weight:800}.rating span{color:#ffd166;letter-spacing:2px}
+.dial{justify-self:center;width:min(300px,70vw);aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);display:grid;place-items:center;text-align:center;box-shadow:inset 0 0 60px rgba(255,255,255,.12)}
+.dial b{display:block;font-family:Unbounded;font-size:clamp(64px,12vw,104px);font-weight:800;line-height:1}
+.dial small{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px;opacity:.85}
+@media (prefers-reduced-motion:reduce){.hero::before{animation:none;opacity:1}}
+section{padding:88px 0}
+h2{font-size:clamp(30px,4.6vw,52px);font-weight:800;max-width:17ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* PROBLEM PICKER */
+.pick{background:var(--ink);color:#fff}.pick .lead{color:rgba(255,255,255,.72)}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.opt{background:rgba(255,255,255,.07);color:#fff;border:2px solid transparent;border-radius:16px;padding:18px 14px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-align:left}
+.opt span{display:block;font-size:28px;margin-bottom:6px}
+.opt[aria-pressed=true]{border-color:var(--warm);background:rgba(255,122,61,.14)}
+.answer{margin-top:22px;background:#fff;color:var(--ink);border-radius:18px;padding:24px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.answer h3{font-size:22px;margin-bottom:6px}.answer p{color:var(--muted)}
+/* SERVICES */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc div{background:#fff;border-radius:18px;padding:26px;border-top:6px solid var(--cold)}
+.svc div:nth-child(2){border-color:var(--warm)}.svc div:nth-child(3){border-color:var(--ink)}
+.svc h3{font-size:20px;margin-bottom:8px}.svc p{color:var(--muted);font-size:16px}
+.towns{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px}.towns span{background:var(--ice);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quotes blockquote{font-family:Unbounded;font-size:clamp(20px,2.3vw,26px);font-weight:600;line-height:1.25;border-left:6px solid var(--warm);padding-left:18px}
+.quotes cite{display:block;font-family:Manrope;font-size:15px;font-weight:600;font-style:normal;color:var(--muted);margin-top:10px}
+/* FORM */
+.quote{background:linear-gradient(135deg,#1b4f72,#3fa7d6);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:#fff;opacity:.88}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:800}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d3dae0;border-radius:10px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+form .btn{background:var(--warm);color:#fff}
+.contact{margin-top:22px;font-weight:700}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.hero .wrap,.quote .grid{grid-template-columns:1fr}.dial{width:200px}.opts{grid-template-columns:1fr 1fr}.svc,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:72px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Elizabeth HVAC LLC by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Elizabeth HVAC</a><a class="call" href="tel:+19083802196">(908) 380-2196</a></nav>
+<header class="hero"><div class="wrap"><div>
+<h1>Comfortable again, fast.</h1>
+<p>Heating, boilers and air conditioning for homes in Elizabeth and across Union County. Repairs, installs and maintenance from a local team that shows up on time.</p>
+<div class="btns"><a class="btn solid" href="#quote">Request service</a><a class="btn line" href="tel:+19083802196">Call (908) 380-2196</a></div>
+<div class="rating"><span>★★★★★</span> 4.9-star rated by local customers</div></div>
+<div class="dial" aria-hidden="true"><div><small>Inside now</small><b id="temp">58°</b><small id="mode">Heating up</small></div></div>
+</div></header>
+
+<section class="pick"><div class="wrap"><h2>What's going on at home?</h2><p class="lead">Tap what you're dealing with. We'll point you to the right service and you can request a visit in one step.</p>
+<div class="opts" role="group" aria-label="Choose your problem">
+<button class="opt" aria-pressed="false" data-t="Heating repair" data-d="No heat or not enough heat? We troubleshoot furnaces and heat pumps and get the house warm again."><span>🥶</span>No heat</button>
+<button class="opt" aria-pressed="false" data-t="Boiler service" data-d="Boiler acting up or no hot water? We repair and service boilers so you're not left in the cold."><span>🔥</span>Boiler trouble</button>
+<button class="opt" aria-pressed="false" data-t="AC repair" data-d="AC running but not cooling? We find the problem and get the cool air back."><span>🥵</span>AC not cooling</button>
+<button class="opt" aria-pressed="false" data-t="Maintenance visit" data-d="A tune-up before the season keeps your system running smoothly and helps catch problems early."><span>🛠️</span>Tune-up</button>
+</div>
+<div class="answer" id="answer" aria-live="polite"><div><h3 id="aT">Pick one above</h3><p id="aD">We'll match you with the right service.</p></div><a class="btn" style="background:var(--warm);color:#fff" href="#quote" id="aB">Request a visit</a></div>
+</div></section>
+
+<section><div class="wrap"><h2>Heating, cooling and everything in between</h2><p class="lead">One local team for the whole system, from the first call to the final check.</p>
+<div class="svc"><div><h3>Heating</h3><p>Furnace and heat pump repair, replacement and installation, plus emergency no-heat calls.</p></div><div><h3>Boilers</h3><p>Boiler repair and service to keep the heat and hot water running.</p></div><div><h3>Air conditioning</h3><p>AC repair, installation and seasonal maintenance to keep things cool.</p></div></div>
+<div class="towns" aria-label="Towns served"><span>Elizabeth</span><span>Linden</span><span>Union</span><span>Newark</span><span>Hillside</span><span>Rahway</span><span>Roselle</span><span>Carteret</span><span>Kenilworth</span><span>Clark</span></div>
+</div></section>
+
+<section style="background:#fff"><div class="wrap"><h2>What customers say</h2><p class="lead">Short excerpts from public customer reviews. The live site would pull in your latest reviews automatically.</p>
+<div class="quotes"><blockquote>“They were great. Amazing service.”<cite>Jonathan J.</cite></blockquote><blockquote>“So professional and prompt when i need help with my boiler!”<cite>Nicholas G.</cite></blockquote><blockquote>“A family owned business that take pride in giving their customers quality service.”<cite>Customer review</cite></blockquote></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Request service</h2><p class="lead">Tell us what's happening. We'll call you back to set up a time.</p>
+<p class="contact">📞 <a href="tel:+19083802196">(908) 380-2196</a><br>✉️ <a href="mailto:elizabethhvac@gmail.com">elizabethhvac@gmail.com</a><br>📍 Elizabeth, NJ</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select id="svcSel"><option>Heating repair</option><option>Boiler service</option><option>AC repair</option><option>Maintenance visit</option><option>New system / installation</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="What's happening, and when is a good time?"></textarea></label>
+<button class="btn" type="submit">Send request</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Elizabeth HVAC LLC</b> · Elizabeth, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" style="background:var(--ink);color:#fff" href="tel:+19083802196">Call</a><a class="btn" style="background:var(--warm);color:#fff" href="#quote">Request service</a></div>
+<script>
+(function(){var t=document.getElementById('temp'),m=document.getElementById('mode');
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){t.textContent='70°';m.textContent='Just right';return}
+var v=58;setTimeout(function step(){v++;t.textContent=v+'°';if(v<70)setTimeout(step,170);else m.textContent='Just right'},450)})();
+document.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+document.getElementById('aT').textContent=b.dataset.t;document.getElementById('aD').textContent=b.dataset.d;
+document.getElementById('aB').textContent='Request '+b.dataset.t.toLowerCase();
+var s=document.getElementById('svcSel');for(var i=0;i<s.options.length;i++){if(s.options[i].text===b.dataset.t)s.selectedIndex=i}
+})});
+</script>
+</body></html>
