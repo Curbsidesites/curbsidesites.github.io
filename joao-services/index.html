@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Joao Services LLC | Lawn Care &amp; Landscaping in Union County, NJ (Concept Preview)</title>
+<meta name="description" content="Joao Services LLC: family-owned lawn care in Union County, NJ. Weekly mowing, mulch, shrub trimming, cleanups and aeration in Union, Roselle Park, Garwood, Cranford, Westfield, Kenilworth, Roselle and Rahway.">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@700;900&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#12301f;--moss:#1f4d2f;--lime:#b8e04a;--cream:#f6f3e8;--clay:#c8612f;--ink:#14231a;--muted:#55665b;--line:rgba(20,35,26,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Chivo",system-ui,sans-serif;font-weight:900;line-height:.95;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+header{background:var(--forest);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1140px;margin:0 auto;gap:12px}
+.brand{font-family:"Chivo";font-weight:900;font-size:22px;text-decoration:none;letter-spacing:-.01em}.brand span{color:var(--lime)}
+.navlinks{display:flex;gap:22px;align-items:center;font-weight:800;font-size:15px}.navlinks a{text-decoration:none}
+.call{background:var(--lime);color:var(--forest)!important;padding:10px 18px;border-radius:8px;white-space:nowrap}
+.hero{background:var(--forest);color:#fff;padding:30px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.hero .wrap>*{min-width:0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+.hero h1{font-size:clamp(52px,8.5vw,108px);margin:14px 0 18px}.hero h1 em{font-style:normal;color:var(--lime)}
+.sub{font-size:19px;color:#d4e3d6;max-width:31em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:10px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--lime);color:var(--forest)}.btn.line{border:2px solid rgba(255,255,255,.4);color:#fff;background:transparent}
+.stars{margin-top:22px;font-weight:800;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.stars b{color:var(--lime);font-size:22px;letter-spacing:2px}
+/* signature: mowed lawn */
+.lawn{position:relative;aspect-ratio:1/1;max-height:480px;width:100%;border-radius:22px 22px 0 0;overflow:hidden;background:#3f7a3a;align-self:end}
+.lawn svg{position:absolute;inset:0;width:100%;height:100%}
+.stripe{transform-origin:left center;transform:scaleX(0);animation:mow 1.1s ease-out forwards}
+.s1{animation-delay:.3s}.s2{animation-delay:1.3s}.s3{animation-delay:2.3s}.s4{animation-delay:3.3s}.s5{animation-delay:4.3s}
+.s2,.s4{transform-origin:right center}
+@keyframes mow{to{transform:scaleX(1)}}
+.mower{animation:drive 5.5s linear .3s forwards;transform:translate(-80px,20px)}
+@keyframes drive{
+ 0%{transform:translate(-80px,20px)}18%{transform:translate(420px,20px)}
+ 19%{transform:translate(420px,100px)}37%{transform:translate(-80px,100px)}
+ 38%{transform:translate(-80px,180px)}56%{transform:translate(420px,180px)}
+ 57%{transform:translate(420px,260px)}75%{transform:translate(-80px,260px)}
+ 76%{transform:translate(-80px,340px)}100%{transform:translate(420px,340px)}}
+.lawn .tag{position:absolute;left:14px;bottom:14px;background:rgba(18,48,31,.85);color:#fff;font-weight:800;font-size:13px;padding:7px 12px;border-radius:8px}
+section{padding:84px 0}
+h2.big{font-size:clamp(40px,6vw,70px);margin-bottom:14px}
+.lead{color:var(--muted);max-width:36em;font-size:18px}
+/* season picker */
+.season{background:#fff}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 22px}
+.tabs button{font:800 16px "Nunito Sans",sans-serif;padding:12px 20px;border-radius:999px;border:2px solid var(--forest);background:#fff;color:var(--forest);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--forest);color:var(--lime)}
+.panel{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;background:var(--cream);border-radius:22px;padding:28px}
+.panel .icon{font-family:"Chivo";font-size:110px;line-height:1;text-align:center}
+.panel h3{font-size:34px;margin-bottom:8px}.panel ul{margin:10px 0 0 20px;color:var(--muted)}
+.panel .btn{margin-top:16px;background:var(--forest);color:#fff}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:24px;margin-bottom:6px;color:var(--moss)}.card p{color:var(--muted);font-size:15px}
+.towns{background:var(--lime);color:var(--forest)}
+.towns .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+.towns ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.towns li{background:var(--forest);color:#fff;font-weight:800;padding:10px 16px;border-radius:999px}
+.rating-band{text-align:center}
+.rating-band .num{font-family:"Chivo";font-size:clamp(100px,18vw,200px);line-height:.85;color:var(--moss)}
+.rating-band p{font-size:20px;font-weight:800;margin-top:10px}
+.quote{background:var(--forest);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:26px;display:grid;gap:12px}
+label{font-weight:800;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid #c5d3c8;border-radius:10px;background:#fff}
+#ok{display:none;background:#eef7d8;color:var(--forest);padding:12px;border-radius:10px;font-weight:800}
+.contact p{margin:8px 0;color:#d4e3d6}.contact a{color:#fff;font-weight:800}
+footer{padding:30px 0 100px;text-align:center;color:var(--muted);font-size:14px}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px;background:rgba(18,48,31,.97);z-index:20}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:10px;font-weight:800;text-decoration:none;color:#fff}
+.sticky .c{background:var(--lime);color:var(--forest)}.sticky .e{border:2px solid rgba(255,255,255,.4)}
+@media(max-width:900px){.hero .wrap,.quote .wrap,.towns .wrap,.panel{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:1fr}.navlinks a:not(.call){display:none}.sticky{display:flex}section{padding:60px 0}.lawn{margin-top:10px}.panel .icon{font-size:80px;text-align:left}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.stripe{transform:scaleX(1)}.mower{transform:translate(420px,340px)}}
+</style></head>
+<body>
+<div class="demo-bar">Concept preview made for Joao Services LLC by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<header><nav><a class="brand" href="#top">Joao <span>Services</span></a>
+<div class="navlinks"><a href="#season">Services</a><a href="#towns">Towns</a><a href="#estimate">Free Estimate</a><a class="call" href="tel:+19088755590">(908) 875-5590</a></div></nav></header>
+<main id="top">
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+<div style="padding-bottom:50px">
+<div class="kicker">Family-owned since 2018 · Union County, NJ</div>
+<h1>Your lawn, <em>handled.</em> Every week.</h1>
+<p class="sub">Weekly mowing, mulch, shrub trimming and seasonal cleanups in Union, Roselle Park, Garwood, Cranford, Westfield, Kenilworth, Roselle and Rahway.</p>
+<div class="btns"><a class="btn solid" href="#estimate">Get a free estimate</a><a class="btn line" href="tel:+19088755590">Call or text</a></div>
+<div class="stars"><b aria-hidden="true">★★★★★</b><span>4.9 stars from 49 Google reviews</span></div>
+</div>
+<div class="lawn" role="img" aria-label="Animation of a mower striping a lawn">
+<svg viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true">
+<rect width="400" height="400" fill="#4a8a3f"/>
+<g fill="#5fae4b">
+<rect class="stripe s1" x="0" y="0" width="400" height="80"/>
+<rect class="stripe s2" x="0" y="80" width="400" height="80" fill="#4f9a41"/>
+<rect class="stripe s3" x="0" y="160" width="400" height="80"/>
+<rect class="stripe s4" x="0" y="240" width="400" height="80" fill="#4f9a41"/>
+<rect class="stripe s5" x="0" y="320" width="400" height="80"/>
+</g>
+<g class="mower"><rect x="0" y="0" width="54" height="38" rx="8" fill="#c8612f"/><rect x="8" y="-14" width="6" height="18" fill="#12301f"/><circle cx="10" cy="40" r="7" fill="#12301f"/><circle cx="44" cy="40" r="7" fill="#12301f"/></g>
+</svg>
+<div class="tag">Fresh stripes, on your scheduled day</div>
+</div>
+</div></section>
+
+<section class="season" id="season"><div class="wrap">
+<div class="kicker" style="color:var(--clay)">What does your yard need right now?</div>
+<h2 class="big">Pick a season.</h2>
+<p class="lead">Tap a season to see what we take care of. Every visit ends with the clippings and debris cleared off your driveway and walkways.</p>
+<div class="tabs" role="tablist" aria-label="Seasons">
+<button role="tab" aria-selected="true" aria-controls="panel" id="t-spring" data-s="spring">Spring</button>
+<button role="tab" aria-selected="false" aria-controls="panel" id="t-summer" data-s="summer" tabindex="-1">Summer</button>
+<button role="tab" aria-selected="false" aria-controls="panel" id="t-fall" data-s="fall" tabindex="-1">Fall</button>
+</div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite">
+<div class="icon" id="p-icon" aria-hidden="true">🌱</div>
+<div><h3 id="p-title">Wake the yard up</h3><p id="p-text" class="lead"></p><ul id="p-list"></ul>
+<a class="btn" href="#estimate">Ask about this</a></div>
+</div>
+<div class="svc">
+<div class="card"><h3>Weekly Lawn Care</h3><p>Mowing, trimming the hard-to-reach edges and clearing clippings, every week on your scheduled day.</p></div>
+<div class="card"><h3>Mulch Installation</h3><p>Premium mulch, evenly applied for a clean look that holds moisture and cuts down weeds.</p></div>
+<div class="card"><h3>Shrub &amp; Hedge Trimming</h3><p>Precision trimming for overgrown bushes and hedges, with all clippings removed.</p></div>
+<div class="card"><h3>Spring &amp; Fall Cleanup</h3><p>Leaves and debris cleared from lawns, beds, driveways and walkways. Curbside or hauled away.</p></div>
+<div class="card"><h3>Overgrowth Cleanup</h3><p>Tall weeds, brush and overgrowth removed by hand and machine. No chemicals.</p></div>
+<div class="card"><h3>Lawn Aeration</h3><p>Lets air, water and nutrients reach the roots for thicker, healthier grass.</p></div>
+</div>
+</div></section>
+
+<section class="rating-band" id="reviews"><div class="wrap">
+<div class="num">4.9</div>
+<p>★★★★★ from 49 Google reviews</p>
+<p class="lead" style="margin:12px auto 0">Your newest Google reviews would show here automatically on the live site, so visitors see them right away.</p>
+</div></section>
+
+<section class="towns" id="towns"><div class="wrap">
+<h2 class="big">Proudly cutting grass in Union County.</h2>
+<ul><li>Union</li><li>Roselle Park</li><li>Garwood</li><li>Cranford</li><li>Westfield</li><li>Kenilworth</li><li>Roselle</li><li>Rahway</li></ul>
+</div></section>
+
+<section class="quote" id="estimate"><div class="wrap">
+<div class="contact">
+<h2 class="big">Free estimate. Quick reply.</h2>
+<p>Tell us about your yard and we'll get back to you.</p>
+<p>Call or text: <a href="tel:+19088755590">(908) 875-5590</a></p>
+<p>Email: <a href="mailto:joaoservicesllc@gmail.com">joaoservicesllc@gmail.com</a></p>
+<p>Based in Springfield, NJ · Serving Union County</p>
+</div>
+<form id="f" novalidate>
+<label>Name<input name="n" autocomplete="name"></label>
+<label>Phone<input name="p" type="tel" autocomplete="tel"></label>
+<label>Town<select name="t"><option>Union</option><option>Roselle Park</option><option>Garwood</option><option>Cranford</option><option>Westfield</option><option>Kenilworth</option><option>Roselle</option><option>Rahway</option><option>Other</option></select></label>
+<label>What do you need?<select name="s"><option>Weekly lawn care</option><option>Mulch installation</option><option>Shrub &amp; hedge trimming</option><option>Spring or fall cleanup</option><option>Overgrowth cleanup</option><option>Lawn aeration</option></select></label>
+<label>Anything else?<textarea name="m" rows="3"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button>
+<div id="ok" role="status">Demo only: this form isn't live, so nothing was sent.</div>
+</form>
+</div></section>
+</main>
+<footer>Concept preview by Curbside Sites for Joao Services LLC. Not the official website.</footer>
+<div class="sticky"><a class="c" href="tel:+19088755590">Call / Text</a><a class="e" href="#estimate">Free Estimate</a></div>
+<script>
+const data={
+spring:{i:"🌱",t:"Wake the yard up",x:"Clear out winter's mess and get beds looking sharp before the season starts.",l:["Spring cleanup of leaves and debris","Fresh mulch in new or existing beds","Shrub and hedge trimming","Lawn aeration"]},
+summer:{i:"☀️",t:"Stay sharp all summer",x:"Weekly visits on your scheduled day, so the lawn never gets away from you.",l:["Weekly mowing and edge trimming","Clippings cleared from driveways and walkways","Overgrowth and weed cleanup","Hedge touch-ups"]},
+fall:{i:"🍂",t:"Leaves gone, beds tucked in",x:"We clear leaves from lawns, beds, driveways and walkways, to the curb or hauled away.",l:["Fall leaf cleanup","Final mowing of the season","Bed cleanup","Aeration for a stronger lawn next spring"]}};
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function show(s){const d=data[s];document.getElementById('p-icon').textContent=d.i;document.getElementById('p-title').textContent=d.t;document.getElementById('p-text').textContent=d.x;document.getElementById('p-list').innerHTML=d.l.map(x=>'<li>'+x+'</li>').join('');
+tabs.forEach(b=>{const on=b.dataset.s===s;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});document.getElementById('panel').setAttribute('aria-labelledby','t-'+s)}
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(b.dataset.s));b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();show(n.dataset.s)}})});
+show('spring');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+</script>
+</body></html>
