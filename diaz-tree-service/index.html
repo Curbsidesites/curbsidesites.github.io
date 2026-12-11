@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Diaz Tree Service — Concept Preview</title>
+<meta name="description" content="Concept preview for Diaz Tree Service, Piscataway, NJ: tree removal, tree trimming, emergency care and stump grinding.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#16301f;--leaf:#3f7a3a;--moss:#a9c47f;--bark:#6b4a2f;--saw:#ff7a1a;--paper:#f4f1e8;--muted:#5d655c}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--forest);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.02;letter-spacing:-.015em}
+a{color:inherit}:focus-visible{outline:3px solid var(--saw);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#0c1a11;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Fraunces;font-weight:900;font-size:21px;text-decoration:none}
+.call{background:var(--forest);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;font-size:15px}
+/* HERO */
+.hero{position:relative;background:var(--forest);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:end;padding-top:70px}
+.hero h1{font-size:clamp(48px,8.6vw,108px);font-weight:900;max-width:10ch}
+.hero h1 em{font-style:italic;color:var(--moss)}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 28px;opacity:.85}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--saw);color:#1a0f05}
+.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.rating{margin:30px 0 60px;font-weight:700}.rating span{color:#f5b301;letter-spacing:2px}
+.tree{width:100%;max-width:440px;justify-self:center;display:block}
+.tree .b{fill:none;stroke:#8a6440;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:grow 1.4s ease-out forwards}
+.tree .b2{animation-delay:.5s}.tree .b3{animation-delay:.8s}
+.tree .c{transform-origin:center;transform-box:fill-box;transform:scale(0);animation:pop .6s cubic-bezier(.3,1.5,.5,1) forwards}
+.tree .dead{stroke:#5a4a3a;stroke-dasharray:6 0}
+.tree .cut{animation:drop 1s ease-in 2.6s forwards;transform-box:fill-box;transform-origin:left center}
+.tree .mark{opacity:0;animation:fade .3s 2.2s forwards}
+@keyframes grow{to{stroke-dashoffset:0}}@keyframes pop{to{transform:scale(1)}}@keyframes fade{to{opacity:1}}
+@keyframes drop{40%{transform:rotate(25deg)}100%{transform:translateY(240px) rotate(70deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.tree .b,.tree .c,.tree .mark{animation:none;stroke-dashoffset:0;transform:none;opacity:1}.tree .cut{animation:none;display:none}}
+section{padding:88px 0}
+h2{font-size:clamp(34px,5vw,58px);font-weight:900;max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc div{background:#fff;border-radius:14px;padding:24px;border-top:6px solid var(--leaf)}
+.svc div:nth-child(3){border-color:var(--saw)}.svc div:nth-child(4){border-color:var(--bark)}
+.svc h3{font-size:24px;margin-bottom:8px}.svc p{color:var(--muted);font-size:16px}
+/* PICKER */
+.pick{background:#e5ebd8}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.opt{background:#fff;border:2px solid transparent;border-radius:14px;padding:18px;text-align:left;font:inherit;cursor:pointer;color:var(--forest)}
+.opt b{display:block;font-family:Fraunces;font-size:20px;margin:8px 0 4px}.opt small{color:var(--muted);font-size:14px}
+.opt .ico{font-size:28px}
+.opt[aria-pressed=true]{border-color:var(--forest);box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
+.answer{margin-top:22px;background:var(--forest);color:#fff;border-radius:14px;padding:24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.answer p{max-width:620px;font-size:18px}.answer strong{color:var(--moss)}
+/* REVIEWS */
+.score{display:flex;gap:30px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.big{font-family:Fraunces;font-weight:900;font-size:clamp(90px,14vw,160px);line-height:.9;color:var(--leaf)}
+.score p{font-size:20px;max-width:440px}.score .stars{color:#f5b301;font-size:28px;letter-spacing:3px}
+.slot{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.slot div{border:2px dashed #c7cdbb;border-radius:14px;padding:22px;color:var(--muted);font-size:15px}
+/* QUOTE */
+.quote{background:var(--forest);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:rgba(255,255,255,.78)}
+form{background:#fff;color:var(--forest);border-radius:16px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd3c7;border-radius:10px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:600;line-height:1.9}.contact a{text-decoration:none}
+.facts{margin-top:26px;font-size:15px;opacity:.8}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:900px){.svc,.opts{grid-template-columns:1fr 1fr}.slot{grid-template-columns:1fr}}
+@media(max-width:760px){.hero .wrap,.quote .grid{grid-template-columns:1fr}.hero .wrap{padding-top:40px}.tree{max-width:300px;margin-bottom:-10px}.rating{margin-bottom:10px}section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media(max-width:480px){.svc,.opts{grid-template-columns:1fr}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Diaz Tree Service by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Diaz Tree Service</a><a class="call" href="tel:+17324248111">(732) 424-8111</a></nav>
+<header class="hero"><div class="wrap">
+<div><h1>Big trees. <em>Careful</em> hands.</h1>
+<p>Tree removal, trimming, stump grinding and emergency care. A family-owned Piscataway business since 1988.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+17324248111">Call (732) 424-8111</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 stars from 173 Google reviews</div></div>
+<svg class="tree" viewBox="0 0 400 420" aria-hidden="true">
+<path class="b" d="M200 420 C200 340 196 280 200 200" stroke-width="30"/>
+<path class="b b2" d="M200 260 C170 230 140 215 110 190" stroke-width="12"/>
+<path class="b b2" d="M200 230 C235 205 265 190 300 175" stroke-width="12"/>
+<path class="b b3" d="M200 200 C195 160 205 130 200 90" stroke-width="10"/>
+<g class="cut"><path class="b b3 dead" d="M205 290 C250 290 290 300 340 285" stroke-width="10"/><circle class="mark" cx="215" cy="290" r="9" fill="none" stroke="#ff7a1a" stroke-width="4"/></g>
+<circle class="c" cx="110" cy="175" r="58" fill="#3f7a3a" style="animation-delay:1.1s"/>
+<circle class="c" cx="300" cy="160" r="62" fill="#4f8d45" style="animation-delay:1.25s"/>
+<circle class="c" cx="200" cy="90" r="74" fill="#5a9a4c" style="animation-delay:1.4s"/>
+<circle class="c" cx="160" cy="130" r="50" fill="#a9c47f" opacity=".55" style="animation-delay:1.55s"/>
+</svg>
+</div></header>
+
+<section><div class="wrap"><h2>What we take care of</h2><p class="lead">One phone call covers it, from a single overgrown limb to a full removal and the stump that's left behind.</p>
+<div class="svc"><div><h3>Tree removal</h3><p>Dead, leaning or unwanted trees taken down safely and hauled away.</p></div><div><h3>Tree trimming</h3><p>Pruning to clear roofs and wires, remove dead wood and keep trees healthy.</p></div><div><h3>Emergency care</h3><p>Storm damage and fallen limbs handled fast when it can't wait.</p></div><div><h3>Stump grinding</h3><p>Stumps ground down so the yard is usable again.</p></div></div></div></section>
+
+<section class="pick"><div class="wrap"><h2>What's going on with your tree?</h2><p class="lead">Tap what you're seeing. We'll point you to the right service and start your estimate request.</p>
+<div class="opts" role="group" aria-label="Tree problems">
+<button class="opt" data-s="Tree removal" data-t="A leaning tree near the house is worth a look soon. <strong>Tree removal</strong> may be the safest fix, and we'll tell you honestly if it can stay." aria-pressed="false"><span class="ico">↗️</span><b>It's leaning</b><small>toward the house, fence or driveway</small></button>
+<button class="opt" data-s="Tree trimming" data-t="Dead or overhanging branches usually call for <strong>tree trimming</strong>: take off what's risky, keep the tree." aria-pressed="false"><span class="ico">🍂</span><b>Dead branches</b><small>or limbs over the roof or wires</small></button>
+<button class="opt" data-s="Emergency care" data-t="Storm damage can't wait. Call now for <strong>emergency care</strong>, and keep everyone clear of hanging limbs." aria-pressed="false"><span class="ico">⛈️</span><b>Storm damage</b><small>split trunk or a limb down</small></button>
+<button class="opt" data-s="Stump grinding" data-t="Leftover stumps are a quick job with <strong>stump grinding</strong>, and the spot is ready for grass or planting." aria-pressed="false"><span class="ico">🪵</span><b>Old stump</b><small>in the way of the lawn or a project</small></button>
+</div>
+<div class="answer" id="answer" aria-live="polite"><p>Pick one above to see what we'd recommend.</p><a class="btn solid" href="#quote">Request an estimate</a></div>
+</div></section>
+
+<section><div class="wrap"><h2>Neighbors keep calling back</h2>
+<div class="score"><div class="big">4.8</div><div><div class="stars">★★★★★</div><p>From 173 Google reviews. On the live site, your newest reviews would show up here automatically.</p></div></div>
+<div class="slot"><div>Your latest Google review appears here</div><div>Your latest Google review appears here</div><div>Your latest Google review appears here</div></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free estimate</h2><p class="lead">Tell us about the tree and we'll call you back to set up a time to look at it.</p>
+<p class="contact">📞 <a href="tel:+17324248111">(732) 424-8111</a><br>✉️ <a href="mailto:diaztreeserv@hotmail.com">diaztreeserv@hotmail.com</a><br>📍 Piscataway, NJ</p>
+<p class="facts">Family owned since 1988 · Fully insured · Certified by the NJ Board of Tree Experts</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select id="svcsel"><option>Tree removal</option><option>Tree trimming</option><option>Emergency care</option><option>Stump grinding</option><option>Not sure</option></select></label>
+<label>Details<textarea placeholder="How big is the tree, where is it, anything near it…"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Diaz Tree Service</b> · Piscataway, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+17324248111">Call</a><a class="btn" style="background:var(--forest);color:#fff" href="#quote">Free estimate</a></div>
+<script>
+const ans=document.querySelector('#answer p'),sel=document.getElementById('svcsel');
+document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ ans.innerHTML=b.dataset.t; sel.value=b.dataset.s;
+}));
+</script>
+</body></html>
