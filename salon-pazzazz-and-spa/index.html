@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Salon Pazzazz and Spa, Nutley NJ (Concept Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f3b34;--deep:#0a2a25;--coral:#ff6b4a;--cream:#fbf6ee;--sand:#efe4d2;--muted:#5d6b66;--line:rgba(15,59,52,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Fraunces,serif;font-weight:800;font-size:22px;text-decoration:none}.brand em{color:var(--coral);font-style:normal}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px}
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:56px 0 84px}
+.hero h1{font-size:clamp(48px,10vw,124px);font-weight:800;max-width:10ch}
+.hero h1 .z{color:var(--coral);display:inline-block}
+.hero p{font-size:19px;max-width:540px;margin:20px 0 28px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--coral);color:#2a0d05}.btn.dark{background:var(--ink);color:#fff}
+.btn.line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.rating{margin-top:30px;font-weight:700}.rating span{color:#e39b00;letter-spacing:2px}
+.swirl{position:absolute;right:-120px;top:20px;width:520px;max-width:70vw;opacity:.9;pointer-events:none}
+.swirl path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s ease .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .wrap{position:relative;z-index:1}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.4vw,60px);font-weight:800;max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* MENU (signature) */
+.menu{background:var(--ink);color:#fff}
+.menu h2{color:#fff}.menu .lead{color:rgba(255,255,255,.72)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:34px}
+.tab{font:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.28);background:transparent;color:#fff;cursor:pointer}
+.tab[aria-selected=true]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.menu-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;margin-top:28px;align-items:start}
+.items{list-style:none}
+.item{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:15px 0;border-top:1px solid rgba(255,255,255,.14)}
+.item b{font-weight:500;font-size:17px}.item small{display:block;color:rgba(255,255,255,.6);font-size:14px}
+.item .pr{font-family:Fraunces,serif;font-weight:600;font-size:20px;white-space:nowrap}
+.add{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:transform .2s,background .2s}
+.add[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#2a0d05;transform:rotate(45deg)}
+.visit{background:var(--cream);color:var(--ink);border-radius:20px;padding:24px;position:sticky;top:20px}
+.visit h3{font-size:26px}
+.visit ul{list-style:none;margin:14px 0;min-height:40px}
+.visit li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.visit .empty{color:var(--muted);font-size:15px}
+.visit .tot{display:flex;justify-content:space-between;font-weight:700;margin:10px 0 16px}
+.visit .btn{width:100%}
+.visit .fine{font-size:13px;color:var(--muted);margin-top:10px}
+.booked{margin-top:12px;font-size:14px;font-weight:700;color:#b33a1e;min-height:1em}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quotes blockquote{background:#fff;border-radius:18px;padding:26px;font-family:Fraunces,serif;font-size:23px;font-weight:600;line-height:1.2;border-top:6px solid var(--coral)}
+.quotes cite{display:block;font-family:Outfit;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:14px}
+/* ABOUT strip */
+.about{background:var(--sand)}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.facts{display:grid;gap:14px}
+.facts div{background:var(--cream);border-radius:14px;padding:18px 20px}
+.facts b{font-family:Fraunces,serif;font-size:22px;display:block}
+/* FORM */
+.book .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:20px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -34px rgba(15,59,52,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d8d2c6;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:500;line-height:1.9}.contact a{text-decoration:none;font-weight:700}
+.formmsg{font-weight:700;color:#b33a1e;min-height:1em}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (prefers-reduced-motion:reduce){.swirl path{animation:none;stroke-dashoffset:0}.add{transition:none}html{scroll-behavior:auto}}
+@media(max-width:860px){.menu-grid,.about .grid,.book .grid,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+.visit{position:static}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1}body{padding-bottom:76px}nav .call{display:none}
+.swirl{right:-180px;top:-10px;opacity:.35}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Salon Pazzazz and Spa by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Salon Pa<em>zz</em>a<em>zz</em></a><a class="call" href="tel:+19736678965">(973) 667-8965</a></nav>
+
+<header class="hero">
+<svg class="swirl" viewBox="0 0 500 500" aria-hidden="true"><path d="M60 420C40 260 150 80 300 90s170 170 60 230-200-40-130-120 190-20 200 80" fill="none" stroke="#ff6b4a" stroke-width="26" stroke-linecap="round"/></svg>
+<div class="wrap"><h1>Life's too short for <span class="z">boring</span> hair.</h1>
+<p>Cuts, color, keratin, event hair and makeup, waxing, lashes, facials and spray tans, all under one roof on Franklin Ave in Nutley.</p>
+<div class="btns"><a class="btn solid" href="#menu">See the menu</a><a class="btn line" href="tel:+19736678965">Call (973) 667-8965</a></div>
+<div class="rating"><span>★★★★★</span> 4.6 stars from 56 Google reviews</div></div></header>
+
+<section class="menu" id="menu"><div class="wrap"><h2>Build your visit</h2><p class="lead">Browse the full menu with starting prices. Tap + to add services, then send the request. Final pricing depends on hair length and what you need.</p>
+<div class="tabs" role="tablist" aria-label="Service categories"></div>
+<div class="menu-grid"><ul class="items" id="items" role="tabpanel" aria-live="polite"></ul>
+<aside class="visit" aria-label="Your visit"><h3>Your visit</h3><ul id="picked"><li class="empty">Nothing added yet.</li></ul>
+<div class="tot"><span>Starting from</span><span id="total">$0</span></div>
+<button class="btn dark" id="bookBtn" type="button">Request this appointment</button>
+<p class="booked" id="booked" role="status"></p>
+<p class="fine">Prices are taken from the salon's published menu. "+" means starting at.</p></aside></div></div></section>
+
+<section><div class="wrap"><h2>What clients say</h2><p class="lead">Short excerpts from public Google reviews. The live site could show your newest reviews automatically.</p>
+<div class="quotes"><blockquote>"She is so friendly and sweet and educational at the same time."<cite>Anna L., Google review</cite></blockquote><blockquote>"…my skin glowing, but my acne started to clear just days after!"<cite>Vincenza I., Google review</cite></blockquote><blockquote>"She took her time and was very thorough!"<cite>Abby R., Google review</cite></blockquote></div></div></section>
+
+<section class="about"><div class="wrap grid"><div><h2>An upscale casual salon since 1989</h2><p class="lead">Started by two friends with a shared dream, built on hard work and family support, and still welcoming new and old clients at the Franklin Ave location.</p></div>
+<div class="facts"><div><b>Hair</b>Cuts, blowouts, color, highlights, perms, keratin</div><div><b>Events</b>Up-dos, bridal hair, bridal and bridesmaid makeup</div><div><b>Spa</b>Facials, Hydra-Facial, waxing, lashes, brows, spray tans</div></div></div></section>
+
+<section class="book" id="book"><div class="wrap grid"><div><h2>Request an appointment</h2><p class="lead">Tell us what you'd like and when works for you. We'll call to confirm.</p>
+<p class="contact"><a href="tel:+19736678965">(973) 667-8965</a><br><a href="mailto:salonpazzazz@gmail.com">salonpazzazz@gmail.com</a><br>599 Franklin Ave, Nutley, NJ 07110</p></div>
+<form id="form"><label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select id="svcSel"><option>Haircut</option><option>Hair color</option><option>Keratin or treatment</option><option>Event hair or makeup</option><option>Waxing, lashes or brows</option><option>Facial</option><option>Spray tan</option></select></label>
+<label>Preferred day and time<input placeholder="e.g. Saturday morning"></label><label>Notes<textarea placeholder="Hair length, color goals, event date…"></textarea></label>
+<button class="btn solid" type="submit">Send request</button><p class="formmsg" id="formmsg" role="status"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>Salon Pazzazz and Spa</b> · 599 Franklin Ave, Nutley, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn dark" href="tel:+19736678965">Call</a><a class="btn solid" href="#menu">Book a visit</a></div>
+<script>
+const M={
+"Haircuts":[["Women's haircut",80,"+"],["Men's haircut",40,"+"],["Children's haircut","12 and under",40,"+"],["Blowout","Long or textured hair costs more",50,"+"],["Hair extensions","Upon consultation",null]],
+"Color":[["Single process color",70,"+"],["Double process color",120,"+"],["Glaze",50,"+"],["Full highlights",225,"+"],["Partial highlights",175,"+"],["Lowlights",100,"+"],["Root melt",50,""],["Corrective color","Upon consultation",null]],
+"Treatments":[["Perm","$85 to $125",85,"+"],["Natural keratin treatment",300,""],["Keratin blowout",200,""],["Intensive hair mask",20,""]],
+"Events & makeup":[["Up-do",120,"+"],["Down-do",80,"+"],["Bridal hair & makeup consult and trial",250,""],["Bridal hair",350,""],["Makeup application","Add $10 for lashes",85,""],["Bridal makeup application",175,""],["Bridesmaid makeup application",125,""]],
+"Waxing":[["Eyebrow wax",15,"+"],["Lip",10,""],["Chin",12,""],["Sideburns",15,"+"],["Face wax","Consult required",50,"+"],["Underarm",30,"+"],["Half arm",30,"+"],["Full arm",42,"+"],["Bikini line",25,"+"],["Brazilian",55,"+"],["Upper or lower leg",35,"+"],["Full leg",70,"+"],["Shoulders",25,"+"],["Lower back",30,"+"],["Full back",50,"+"]],
+"Lashes & brows":[["Eyelash extensions","Call for pricing",null],["Lash lift",40,""],["Brow tint",30,""]],
+"Facials":[["Basic facial","45 min to 1 hour",65,""],["Hydra-Facial","45 min to 1 hour",100,""],["Micro-dermabrasion","45 min to 1 hour",100,""]],
+"Spray tan":[["\"First Glow\" for new clients",40,""],["Signature full body",50,""],["Rapid full body",60,""],["Glow, 2 tans","Use within 30 days",95,""],["Sun-kissed, 4 tans","Use within 60 days",180,""],["Bronze, 6 tans","Use within 90 days",250,""]]
+};
+const picked=new Map();const tabs=document.querySelector('.tabs'),items=document.getElementById('items');
+function norm(r){let [n,a,b,c]=r;if(typeof a!=='string'||a===undefined)return{n,note:'',p:a,s:b};return{n,note:a,p:b,s:c}}
+function render(cat){items.innerHTML='';M[cat].forEach(r=>{const o=norm(r);const li=document.createElement('li');li.className='item';const key=cat+'|'+o.n;
+ const price=o.p==null?'Ask':('$'+o.p+(o.s||''));
+ li.innerHTML='<span><b></b><small></small></span><span class="pr"></span>';li.querySelector('b').textContent=o.n;li.querySelector('small').textContent=o.note;li.querySelector('.pr').textContent=price;
+ const btn=document.createElement('button');btn.className='add';btn.type='button';btn.textContent='+';btn.setAttribute('aria-label','Add '+o.n);btn.setAttribute('aria-pressed',picked.has(key));
+ btn.onclick=()=>{picked.has(key)?picked.delete(key):picked.set(key,o);btn.setAttribute('aria-pressed',picked.has(key));upd()};li.appendChild(btn);items.appendChild(li)})}
+function upd(){const ul=document.getElementById('picked');ul.innerHTML='';let t=0;
+ if(!picked.size)ul.innerHTML='<li class="empty">Nothing added yet.</li>';
+ picked.forEach(o=>{const li=document.createElement('li');li.innerHTML='<span></span><span></span>';li.firstChild.textContent=o.n;li.lastChild.textContent=o.p==null?'Ask':'$'+o.p+(o.s||'');ul.appendChild(li);t+=o.p||0});
+ document.getElementById('total').textContent='$'+t+(picked.size?'+':'');document.getElementById('booked').textContent=''}
+Object.keys(M).forEach((c,i)=>{const b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.textContent=c;b.setAttribute('aria-selected',i===0);
+ b.onclick=()=>{tabs.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));render(c)};tabs.appendChild(b)});
+render('Haircuts');
+document.getElementById('bookBtn').onclick=()=>{document.getElementById('booked').textContent=picked.size?"Demo only: this form isn't live. On the real site this would send your picks to the salon.":"Add a service first, then request."};
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formmsg').textContent="Demo only: this form isn't live."});
+</script>
+</body></html>

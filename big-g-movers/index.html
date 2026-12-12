@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Big G Movers | Metuchen, NJ Moving Company | Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--char:#1d1d1f;--g:#ffc629;--g2:#f0b000;--paper:#fbf8f1;--sand:#efe7d6;--muted:#5f5b53;--line:rgba(29,29,31,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--char);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;font-weight:900;line-height:.92;letter-spacing:.005em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--char);outline-offset:3px;border-radius:4px;box-shadow:0 0 0 6px var(--g)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--char);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1140px;margin:0 auto;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:42px;height:42px;border-radius:10px;background:var(--g);display:grid;place-items:center;font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;font-size:28px;line-height:1}
+.brand span{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;font-size:24px;text-transform:uppercase;line-height:1}
+.brand small{display:block;font-family:'DM Sans';font-weight:500;font-size:12px;text-transform:none;color:var(--muted);letter-spacing:.02em}
+.call{background:var(--char);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.hero{padding:30px 0 70px}
+.hero .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(68px,13vw,170px)}
+.hero h1 mark{background:var(--g);color:var(--char);padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{font-size:20px;max-width:520px;margin:24px 0 28px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--g);color:var(--char)}
+.btn.dark{background:var(--char);color:#fff}
+.btn.line{border:2px solid var(--char);color:var(--char)}
+.facts{border-top:2px solid var(--char)}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:700}
+.facts span{color:var(--muted);font-weight:500}
+.facts .st{color:#d69a00;letter-spacing:2px}
+/* LOADER */
+.load{background:var(--char);color:#fff;padding:90px 0}
+h2{font-size:clamp(46px,8vw,92px);max-width:13ch}
+.load h2 em{font-style:normal;color:var(--g)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:16px}
+.load .lead{color:rgba(255,255,255,.72)}
+.ld{display:grid;grid-template-columns:1fr 1.3fr;gap:44px;align-items:center;margin-top:44px}
+.ctrl{background:#2a2a2d;border-radius:18px;padding:24px}
+.ctrl h3{font-size:26px;margin-bottom:12px;color:var(--g)}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:56px;height:56px;border-radius:50%;border:0;background:var(--g);color:var(--char);font-size:30px;font-weight:700;cursor:pointer;line-height:1;font-family:inherit}
+.stepper button:disabled{opacity:.35;cursor:not-allowed}
+.count{flex:1;text-align:center}
+.count b{display:block;font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;font-size:76px;line-height:.9}
+.count small{font-size:14px;opacity:.75}
+.extras{display:grid;gap:10px;margin-top:22px}
+.chk{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.06);border-radius:12px;padding:12px 14px;cursor:pointer;font-weight:500}
+.chk input{width:22px;height:22px;accent-color:var(--g);margin:0}
+.yard{position:relative}
+.yard svg{width:100%;height:auto;display:block}
+.bx{transform:translateY(-320px);opacity:0;transition:transform .5s cubic-bezier(.35,1.6,.6,1),opacity .2s}
+.bx.in{transform:none;opacity:1}
+.extra{opacity:0;transition:opacity .4s}.extra.on{opacity:1}
+.sum{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.sum p{font-weight:700;font-size:18px}
+/* SERVICES */
+.svc-sec{padding:90px 0}
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.svc .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--g);font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;font-size:20px;margin-bottom:14px}
+.svc h3{font-size:30px;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:16px}
+/* REVIEWS/TRUST */
+.trust{background:var(--sand);padding:90px 0}
+.trust .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.big{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;font-size:clamp(120px,20vw,220px);line-height:.8}
+.big small{font-size:.32em;color:var(--muted)}
+.trust .st{color:#d69a00;letter-spacing:4px;font-size:24px;margin-top:10px}
+.creds{display:grid;gap:10px;margin-top:24px}
+.creds div{background:#fff;border-radius:12px;padding:14px 16px;font-weight:700;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.creds span{color:var(--muted);font-weight:500}
+/* QUOTE */
+.quote{padding:90px 0}
+.quote .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+.hours{margin-top:26px;border-top:2px solid var(--char)}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-weight:500}
+.contact{margin-top:22px;font-weight:700;line-height:1.9}.contact a{text-decoration:none}
+form{background:var(--g);border-radius:22px;padding:28px;display:grid;gap:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:2px solid var(--char);border-radius:12px;font:inherit;font-size:16px;background:#fff;color:var(--char)}
+textarea{min-height:84px}
+.msg{font-weight:700;min-height:1.4em}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+.hero .grid,.ld,.trust .grid,.quote .grid{grid-template-columns:1fr}
+.svc{grid-template-columns:1fr}
+.load,.svc-sec,.trust,.quote{padding:64px 0}
+nav .call{display:none}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}
+.callbar a{flex:1;text-align:center}
+body{padding-bottom:74px}
+}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Big G Movers by <a href="https://curbsidesites.github.io/">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><span class="mark" aria-hidden="true">G</span><span>Big G Movers<small>Metuchen, New Jersey</small></span></a><a class="call" href="tel:+18559372444">(855) 937-2444</a></nav>
+
+<header class="hero"><div class="wrap grid">
+<div><h1>Moving? <mark>Go Big&nbsp;G.</mark></h1>
+<p>A family-owned, licensed and insured New Jersey moving company. Local homes, offices, seniors, pianos and long-distance moves up the East Coast, with no hidden fees.</p>
+<div class="btns"><a class="btn solid" href="#load">Size up my move</a><a class="btn line" href="tel:+18559372444">Call (855) 937-2444</a></div></div>
+<div class="facts">
+<div>Yelp rating <span><span class="st">★★★★★</span> 4.6 · 48 reviews</span></div>
+<div>Based in <span>Metuchen, NJ</span></div>
+<div>Sundays <span>10 AM – 2 PM</span></div>
+<div>Pricing <span>No hidden fees</span></div>
+</div>
+</div></header>
+
+<section class="load" id="load"><div class="wrap">
+<h2>How big is <em>your move?</em></h2>
+<p class="lead">Count the rooms you're moving out of and add any extras. Watch the truck fill up, then send it over as a quote request.</p>
+<div class="ld">
+<div class="ctrl">
+<h3>Rooms</h3>
+<div class="stepper"><button type="button" id="minus" aria-label="Fewer rooms">−</button><div class="count" aria-live="polite"><b id="rooms">3</b><small id="roomsLbl">rooms, about a 1 bedroom home</small></div><button type="button" id="plus" aria-label="More rooms">+</button></div>
+<div class="extras">
+<label class="chk"><input type="checkbox" id="xPack"> Pack it for me (packing &amp; unpacking)</label>
+<label class="chk"><input type="checkbox" id="xPiano"> Piano or specialty item</label>
+<label class="chk"><input type="checkbox" id="xStore"> Overnight storage</label>
+</div>
+</div>
+<div>
+<div class="yard">
+<svg viewBox="0 0 560 300" role="img" aria-label="Moving truck that fills with boxes as you add rooms">
+<rect x="0" y="262" width="560" height="38" fill="#2a2a2d"/>
+<rect x="20" y="40" width="360" height="200" rx="10" fill="#f6f1e4"/>
+<rect x="34" y="54" width="332" height="172" fill="#ffffff" stroke="#e2dac6" stroke-width="2"/>
+<text x="200" y="146" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="900" font-size="64" fill="#f1eadb">BIG G</text>
+<path d="M380 100h86l58 70v70H380z" fill="#ffc629"/>
+<path d="M396 116h60l42 52h-102z" fill="#9fc1d9"/>
+<rect x="20" y="236" width="504" height="18" fill="#3a3a3e"/>
+<circle cx="100" cy="258" r="26" fill="#1d1d1f"/><circle cx="100" cy="258" r="10" fill="#bdb6a6"/>
+<circle cx="450" cy="258" r="26" fill="#1d1d1f"/><circle cx="450" cy="258" r="10" fill="#bdb6a6"/>
+<g id="boxes"></g>
+<g class="extra" id="gPiano"><rect x="290" y="150" width="70" height="76" rx="4" fill="#1d1d1f"/><rect x="296" y="196" width="58" height="10" fill="#f6f1e4"/><rect x="300" y="226" width="6" height="0" fill="#1d1d1f"/></g>
+<g class="extra" id="gPack"><rect x="398" y="190" width="56" height="30" rx="4" fill="#d1a467"/><rect x="398" y="200" width="56" height="5" fill="#1d1d1f" opacity=".35"/><text x="426" y="215" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" fill="#1d1d1f">TAPE</text></g>
+<g class="extra" id="gStore"><rect x="470" y="30" width="80" height="34" rx="17" fill="#ffc629"/><text x="510" y="52" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" fill="#1d1d1f">+ 1 night</text></g>
+</svg>
+</div>
+<div class="sum"><p id="sumTxt">3 rooms loaded.</p><a class="btn solid" href="#quote" id="toQuote">Send this to Big G</a></div>
+</div>
+</div></div></section>
+
+<section class="svc-sec"><div class="wrap">
+<h2>Six ways we help</h2>
+<p class="lead">From a one-bedroom across town to a full office, here's what the Big G crew handles.</p>
+<div class="svc">
+<div><span class="n">1</span><h3>Local residential</h3><p>Home moves by a crew trained to protect your belongings from the first box to the last.</p></div>
+<div><span class="n">2</span><h3>East Coast long distance</h3><p>Longer moves handled with our own staff and equipment.</p></div>
+<div><span class="n">3</span><h3>Office &amp; commercial</h3><p>Packing, disassembly, moving and reassembly for offices, retail stores and other businesses.</p></div>
+<div><span class="n">4</span><h3>Packing &amp; unpacking</h3><p>Custom packing and unpacking, for moves of any size.</p></div>
+<div><span class="n">5</span><h3>Overnight storage</h3><p>Short-term storage for one or two nights between homes, at a reduced rate.</p></div>
+<div><span class="n">6</span><h3>Senior moving</h3><p>Moving help for seniors, starting with a free intake consultation.</p></div>
+</div></div></section>
+
+<section class="trust"><div class="wrap grid">
+<div><div class="big">4.6<small> / 5</small></div><div class="st">★★★★★</div><p class="lead">Average from 48 reviews on Yelp. On the live site, this spot would show your newest customer reviews right on the page.</p></div>
+<div><h2>Licensed. Insured. Local.</h2>
+<div class="creds">
+<div>USDOT <span>#2358159</span></div>
+<div>NJ License <span>#39PM00107800</span></div>
+<div>Partner <span>Move for Hunger</span></div>
+<div>Office <span>26 Oliver St, Suite 001, Metuchen</span></div>
+</div></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+<div><h2>Get your free quote</h2><p class="lead">Tell us the size, the date and where you're headed. We'll take it from there.</p>
+<p class="contact"><a href="tel:+18559372444">(855) 937-2444</a><br><a href="mailto:info@biggmoversinc.com">info@biggmoversinc.com</a><br>26 Oliver Street, Suite 001, Metuchen, NJ 08840</p>
+<div class="hours"><div><span>Mon – Fri</span><span>8 AM – 8 PM</span></div><div><span>Saturday</span><span>8 AM – 4 PM</span></div><div><span>Sunday</span><span>10 AM – 2 PM</span></div></div>
+</div>
+<form id="qf" novalidate>
+<div class="row"><label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label></div>
+<label>Your move<input id="moveSum" value="3 rooms"></label>
+<div class="row"><label>Moving from<input placeholder="Town"></label><label>Moving to<input placeholder="Town"></label></div>
+<label>Move date<input type="date"></label>
+<label>Notes<textarea placeholder="Stairs, elevator, special items…"></textarea></label>
+<button class="btn dark" type="submit">Request my quote</button>
+<p class="msg" id="msg" aria-live="polite"></p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Big G Movers, Inc.</b> · Metuchen, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+18559372444">Call</a><a class="btn dark" href="#quote">Free quote</a></div>
+<script>
+(function(){
+var ns='http://www.w3.org/2000/svg',g=document.getElementById('boxes');
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var MAX=8,PER=3,cols=['#d1a467','#bf8f52','#e0b97f'];
+// 24 slots: 6 columns x 4 rows inside cargo (x 40..360, y 54..226)
+var slots=[];for(var r=0;r<4;r++)for(var c=0;c<6;c++)slots.push({x:42+c*42,y:186-r*42});
+slots.forEach(function(p,i){var b=document.createElementNS(ns,'g');b.setAttribute('class','bx');
+ b.innerHTML='<rect x="'+p.x+'" y="'+p.y+'" width="39" height="39" rx="3" fill="'+cols[i%3]+'"/><rect x="'+p.x+'" y="'+(p.y+15)+'" width="39" height="6" fill="rgba(0,0,0,.14)"/>';
+ g.appendChild(b);});
+var boxes=g.querySelectorAll('.bx'),timers=[],rooms=3;
+var lbl=['','room, a studio or a few items','rooms, a small apartment','rooms, about a 1 bedroom home','rooms, about a 2 bedroom home','rooms, about a 2 to 3 bedroom home','rooms, about a 3 bedroom home','rooms, a larger home','rooms or more, a big house'];
+function ex(id,g2){return document.getElementById(id).checked;}
+function render(){
+ timers.forEach(clearTimeout);timers=[];
+ var n=rooms*PER;
+ boxes.forEach(function(b,i){
+  var want=i<n,has=b.classList.contains('in');
+  if(want&&!has){ if(reduce)b.classList.add('in'); else timers.push(setTimeout(function(){b.classList.add('in');},(i-(Math.min(i,n)))*0+ (i%6)*45 + Math.floor(i/6)*90)); }
+  if(!want)b.classList.remove('in');});
+ document.getElementById('rooms').textContent=rooms;
+ document.getElementById('roomsLbl').textContent=lbl[rooms];
+ document.getElementById('minus').disabled=rooms<=1;document.getElementById('plus').disabled=rooms>=MAX;
+ var p=ex('xPiano'),k=ex('xPack'),s=ex('xStore');
+ document.getElementById('gPiano').classList.toggle('on',p);
+ document.getElementById('gPack').classList.toggle('on',k);
+ document.getElementById('gStore').classList.toggle('on',s);
+ var parts=[rooms+(rooms===1?' room':' rooms')+(rooms>=MAX?'+':'')];
+ if(k)parts.push('packing');if(p)parts.push('piano/specialty item');if(s)parts.push('overnight storage');
+ var t=parts.join(', ');
+ document.getElementById('sumTxt').textContent=t.charAt(0).toUpperCase()+t.slice(1)+'.';
+ document.getElementById('moveSum').value=t;
+}
+document.getElementById('minus').addEventListener('click',function(){if(rooms>1){rooms--;render();}});
+document.getElementById('plus').addEventListener('click',function(){if(rooms<MAX){rooms++;render();}});
+['xPack','xPiano','xStore'].forEach(function(id){document.getElementById(id).addEventListener('change',render);});
+render();
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent="Demo only: this form isn't live.";});
+})();
+</script>
+</body></html>
