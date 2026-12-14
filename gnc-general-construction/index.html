@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GNC General Construction — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#2d3440;--brick:#a8462b;--mortar:#d9d2c5;--bone:#f6f3ee;--ink:#1f242c;--muted:#5d6470}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:var(--bone);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:.92;letter-spacing:.01em}
+a{color:inherit}:focus-visible{outline:3px solid #f0b429;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Bebas Neue';font-size:30px;text-decoration:none;letter-spacing:.03em}.brand span{color:var(--brick)}
+.call{background:var(--slate);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px}
+.hero{background:var(--slate);color:#fff;position:relative;overflow:hidden}
+.wall{position:absolute;right:0;bottom:0;width:48%;height:100%;display:flex;flex-direction:column-reverse;gap:6px;padding:6px;opacity:.9}
+.row{display:flex;gap:6px}.row:nth-child(even){margin-left:-38px}
+.b{flex:0 0 84px;height:36px;background:var(--brick);border-radius:2px;opacity:0;transform:translateY(-40px);animation:drop .35s ease-out forwards;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18)}
+.b:nth-child(3n){background:#94402a}.b:nth-child(4n){background:#b8553a}
+@keyframes drop{to{opacity:1;transform:none}}
+.hero .wrap{position:relative;padding-top:70px;padding-bottom:90px}
+.hero h1{font-size:clamp(64px,12vw,150px);max-width:8ch}
+.hero h1 span{color:#f0b429}
+.hero p{font-size:19px;max-width:470px;margin:18px 0 26px;color:rgba(255,255,255,.82);background:rgba(45,52,64,.75)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.gold{background:#f0b429;color:#1f242c}.btn.line{border:2px solid #fff;color:#fff}.btn.brick{background:var(--brick);color:#fff}
+.rating{margin-top:24px;font-weight:700}.rating span{color:#f0b429;letter-spacing:2px}
+section{padding:86px 0}
+h2{font-size:clamp(48px,7vw,84px);max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:12px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:3px solid var(--ink)}
+.svc div{padding:24px 18px 24px 0;border-right:1px solid var(--mortar)}.svc div:last-child{border:0}
+.svc h3{font-size:38px;color:var(--brick)}.svc p{font-size:15.5px;color:var(--muted);margin-top:6px}
+.check{background:#fff}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.item{display:flex;gap:14px;align-items:center;padding:16px;border:2px solid var(--mortar);border-radius:10px;cursor:pointer;font-weight:600;background:var(--bone)}
+.item input{width:24px;height:24px;accent-color:var(--brick);flex:none}
+.item:has(input:checked){border-color:var(--brick);background:#fbeee9}
+.result{margin-top:26px;background:var(--slate);color:#fff;border-radius:12px;padding:26px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.result h3{font-size:36px}.result p{color:rgba(255,255,255,.8);max-width:560px}
+.rev{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:30px}
+.rev strong{font:400 110px 'Bebas Neue';line-height:.8;color:var(--brick)}
+.quote{background:var(--mortar)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:12px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+label{font-size:14px;font-weight:700}
+input:not([type=checkbox]),select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4cfc6;border-radius:8px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:600}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (prefers-reduced-motion:reduce){.b{animation:none;opacity:1;transform:none}}
+@media(max-width:820px){.wall{width:100%;opacity:.25}.svc{grid-template-columns:1fr 1fr}.svc div{border-right:0;border-bottom:1px solid var(--mortar)}.list,.quote .grid{grid-template-columns:1fr}section{padding:62px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for GNC General Construction by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">GNC <span>Construction</span></a><a class="call" href="tel:+12014943956">(201) 494-3956</a></nav>
+<header class="hero"><div class="wall" id="wall" aria-hidden="true"></div><div class="wrap">
+<h1>Built solid. <span>Brick by brick.</span></h1>
+<p>Roofing, masonry, chimneys and siding for New Jersey homeowners. One call covers the whole outside of your house.</p>
+<div class="btns"><a class="btn gold" href="#quote">Free estimate</a><a class="btn line" href="tel:+12014943956">Call (201) 494-3956</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 on Yelp · 39 reviews</div></div></header>
+
+<section><div class="wrap"><h2>What we build and fix</h2>
+<div class="svc">
+<div><h3>Roofing</h3><p>Roof repairs and full replacements.</p></div>
+<div><h3>Masonry</h3><p>Brick and stone restoration, retaining walls, walkways, outdoor fireplaces and fire pits.</p></div>
+<div><h3>Chimney</h3><p>Chimney repairs and full rebuilds.</p></div>
+<div><h3>Siding</h3><p>New siding and repairs that tighten up the whole house.</p></div>
+</div></div></section>
+
+<section class="check"><div class="wrap"><h2>After the storm: a 30-second check</h2><p class="lead">Walk around the outside of your house and tick off anything you notice. We'll tell you what to have looked at.</p>
+<div class="list" id="list">
+<label class="item"><input type="checkbox" data-s="Roofing">Missing or lifted shingles</label>
+<label class="item"><input type="checkbox" data-s="Roofing">Water stains on a ceiling</label>
+<label class="item"><input type="checkbox" data-s="Chimney">Cracked or crumbling chimney bricks</label>
+<label class="item"><input type="checkbox" data-s="Chimney">Leaks around the chimney</label>
+<label class="item"><input type="checkbox" data-s="Masonry">Loose bricks or a leaning wall</label>
+<label class="item"><input type="checkbox" data-s="Masonry">Cracked steps or walkway</label>
+<label class="item"><input type="checkbox" data-s="Siding">Siding cracked, loose or blown off</label>
+<label class="item"><input type="checkbox" data-s="Siding">Gaps where siding meets trim</label>
+</div>
+<div class="result" aria-live="polite"><div><h3 id="rt">Nothing checked yet</h3><p id="rd">Tick anything you spotted and we'll show you which service it falls under.</p></div><a class="btn gold" href="#quote">Book an inspection</a></div>
+</div></section>
+
+<section><div class="wrap"><h2>39 reviews. 4.8 stars.</h2><div class="rev"><strong>4.8</strong><div><div style="color:#e0a800;font-size:26px;letter-spacing:3px">★★★★★</div><p class="lead" style="margin-top:4px">On the live site, your newest Yelp and Google reviews would show up right here automatically.</p></div></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Free estimate</h2><p class="lead">Tell us about the project and we'll call you back to set up a visit.</p>
+<p class="contact">📞 <a href="tel:+12014943956">(201) 494-3956</a><br>✉️ <a href="mailto:GNC.GENERAL.CON@gmail.com">GNC.GENERAL.CON@gmail.com</a><br>📍 Wanaque, NJ</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Project<select><option>Roofing</option><option>Masonry</option><option>Chimney</option><option>Siding</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="What needs work? Photos help too."></textarea></label>
+<button class="btn brick" type="submit">Request my estimate</button></form></div></section>
+
+<footer><div class="wrap"><span><b>GNC General Construction</b> · Wanaque, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn gold" href="tel:+12014943956">Call</a><a class="btn brick" href="#quote">Free estimate</a></div>
+<script>
+const wall=document.getElementById('wall');let k=0;
+for(let r=0;r<9;r++){const row=document.createElement('div');row.className='row';for(let c=0;c<8;c++){const b=document.createElement('i');b.className='b';b.style.animationDelay=(k++*0.018)+'s';row.appendChild(b);}wall.appendChild(row);}
+const boxes=document.querySelectorAll('#list input');
+boxes.forEach(b=>b.addEventListener('change',()=>{
+ const s=[...new Set([...boxes].filter(x=>x.checked).map(x=>x.dataset.s))];
+ document.getElementById('rt').textContent=s.length?'Have us check: '+s.join(', '):'Nothing checked yet';
+ document.getElementById('rd').textContent=s.length?'Book a visit and we\'ll look at '+(s.length>1?'each of these':'it')+' and give you a straight answer.':'Tick anything you spotted and we\'ll show you which service it falls under.';
+}));
+</script>
+</body></html>

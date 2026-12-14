@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dujets Tree Experts — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1d3a2a;--moss:#4f7a3a;--lime:#c6e36b;--bark:#5a3e2b;--fog:#f2f4ee;--ink:#17261d;--muted:#56645a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--fog);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#0e1d14;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--forest);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Fraunces;font-weight:800;font-size:22px;text-decoration:none}
+.call{background:var(--lime);color:var(--forest);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px}
+.hero{background:var(--forest);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end;padding-top:40px}
+.hero h1{font-size:clamp(48px,8.6vw,108px);font-weight:800;max-width:9ch}
+.hero h1 em{font-style:italic;color:var(--lime);font-weight:600}
+.hero p{font-size:19px;max-width:520px;margin:18px 0 26px;color:rgba(255,255,255,.8)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.lime{background:var(--lime);color:var(--forest)}.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}.btn.dark{background:var(--forest);color:#fff}
+.rating{margin:24px 0 70px;font-weight:700}.rating span{color:var(--lime);letter-spacing:2px}
+svg.tree{width:100%;max-width:380px;justify-self:center;display:block}
+.trunk{transform-origin:50% 100%;transform:scaleY(0);animation:grow 1s cubic-bezier(.3,.7,.2,1) .2s forwards}
+.leaf{transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .55s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes grow{to{transform:scaleY(1)}}@keyframes pop{to{transform:scale(1)}}
+section{padding:86px 0}
+h2{font-size:clamp(36px,5.4vw,62px);font-weight:800;max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:590px;margin-top:14px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.svc div{background:#fff;border-radius:18px;padding:24px;border-top:6px solid var(--moss)}
+.svc h3{font-size:23px;margin-bottom:6px}.svc p{color:var(--muted);font-size:15.5px}
+.doc{background:#e5ecd9}
+.opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.opt{border:2px solid var(--forest);background:transparent;border-radius:999px;padding:11px 18px;font:700 16px 'DM Sans';cursor:pointer;color:var(--forest)}
+.opt[aria-pressed=true]{background:var(--forest);color:#fff}
+.dx{margin-top:24px;background:#fff;border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.dx h3{font-size:28px}.dx p{color:var(--muted);margin-top:6px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+blockquote{font-family:Fraunces;font-size:clamp(26px,3.4vw,40px);font-weight:600;line-height:1.12;border-left:8px solid var(--lime);padding-left:22px}
+cite{display:block;font:500 15px 'DM Sans';font-style:normal;color:var(--muted);margin-top:10px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.towns span{background:#fff;padding:6px 14px;border-radius:99px;font-weight:600;font-size:15px}
+.quote{background:var(--forest);color:#fff}.quote .lead{color:rgba(255,255,255,.75)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d3dacd;border-radius:10px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:600}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (prefers-reduced-motion:reduce){.trunk,.leaf{animation:none;transform:none}}
+@media(max-width:820px){.hero .wrap,.quote .grid,.quotes{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}svg.tree{max-width:220px;margin-top:-30px}.rating{margin-bottom:20px}.dx{grid-template-columns:1fr}section{padding:62px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media(max-width:480px){.svc{grid-template-columns:1fr}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Dujets Tree Experts by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">Dujets Tree Experts</a><a class="call" href="tel:+19732560007">(973) 256-0007</a></nav></div>
+<header class="hero"><div class="wrap"><div>
+<h1>Healthy trees. <em>Safe homes.</em></h1>
+<p>Pruning, removals, stump grinding and plant health care across Passaic and Essex counties, from a family-owned crew in Woodland Park.</p>
+<div class="btns"><a class="btn lime" href="#quote">Free estimate</a><a class="btn line" href="tel:+19732560007">Call (973) 256-0007</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 on Google · 52 reviews</div></div>
+<svg class="tree" viewBox="0 0 300 330" aria-hidden="true">
+<rect class="trunk" x="138" y="170" width="24" height="160" rx="6" fill="#7b5638"/>
+<path class="trunk" d="M150 230 L105 185 M150 210 L198 172" stroke="#7b5638" stroke-width="11" stroke-linecap="round" fill="none"/>
+<g id="leaves"></g></svg>
+</div></header>
+
+<section><div class="wrap"><h2>Everything your trees need</h2><p class="lead">From one overgrown limb to a full removal, the job gets done carefully and cleaned up after.</p>
+<div class="svc">
+<div><h3>Pruning &amp; trimming</h3><p>Shape, thin and lift trees so they stay healthy and clear of the house.</p></div>
+<div><h3>Tree removal</h3><p>Safe takedowns, even close to homes and wires.</p></div>
+<div><h3>Stump grinding</h3><p>Stump removal and grinding so you get the yard back.</p></div>
+<div><h3>Tree &amp; shrub care</h3><p>Plant health care to keep trees and shrubs strong.</p></div>
+<div><h3>Pest &amp; disease treatment</h3><p>Spotted lanternfly, beech leaf disease and emerald ash borer.</p></div>
+<div><h3>24/7 emergencies</h3><p>Storm damage handled around the clock, plus municipal and government work.</p></div>
+</div></div></section>
+
+<section class="doc"><div class="wrap"><h2>What's going on with your tree?</h2><p class="lead">Tap what you're seeing. We'll tell you which service fits, then a pro can take a look in person.</p>
+<div class="opts" role="group" aria-label="Tree symptoms">
+<button class="opt" aria-pressed="false" data-t="Spotted lanternfly treatment" data-d="Those gray, spotted insects lining up on the bark are a known pest in New Jersey. We treat for spotted lanternfly.">🪲 Spotted bugs on the bark</button>
+<button class="opt" aria-pressed="false" data-t="Beech leaf disease care" data-d="Dark bands between the veins on beech leaves are a common sign. We'll inspect and treat for beech leaf disease.">🍂 Striped, curling beech leaves</button>
+<button class="opt" aria-pressed="false" data-t="Emerald ash borer treatment" data-d="Thinning crowns and D-shaped holes in ash bark are worth a look. We treat for emerald ash borer.">🌳 Ash tree thinning out</button>
+<button class="opt" aria-pressed="false" data-t="Emergency service" data-d="If a tree or big limb is down or leaning toward the house, call right away. Emergency service is available 24/7.">⛈️ Storm damage or leaning</button>
+<button class="opt" aria-pressed="false" data-t="Pruning &amp; trimming" data-d="Branches over the roof, wires or driveway can be trimmed back safely.">✂️ Overgrown branches</button>
+<button class="opt" aria-pressed="false" data-t="Stump grinding" data-d="We'll grind the stump down so you can plant or mow right over it.">🪵 Old stump in the yard</button>
+</div>
+<div class="dx" aria-live="polite"><div><h3 id="dt">Pick a symptom above</h3><p id="dd">Not sure what you're looking at? Send us a photo and we'll tell you.</p></div><a class="btn dark" href="#quote">Get it checked</a></div>
+</div></section>
+
+<section><div class="wrap"><h2>What neighbors say</h2><p class="lead">Short excerpts from public Google reviews. The live site would show your latest reviews automatically.</p>
+<div class="quotes"><blockquote>“Very professional operation they run.”<cite>Google review</cite></blockquote><blockquote>“Top notch group of guys, and left without a trace.”<cite>George, Google review</cite></blockquote></div>
+<div class="towns"><span>Wayne</span><span>Montville</span><span>Towaco</span><span>Fairfield</span><span>The Caldwells</span><span>Verona</span><span>Livingston</span><span>Millburn / Short Hills</span><span>Paramus</span><span>Ridgewood</span><span>Wyckoff</span><span>Franklin Lakes</span></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Free estimate</h2><p class="lead">Tell us what's going on and we'll get back to you to set up a visit.</p>
+<p class="contact">📞 <a href="tel:+19732560007">(973) 256-0007</a><br>✉️ <a href="mailto:info@dujetstree.com">info@dujetstree.com</a><br>📍 54 Notch Road, Woodland Park, NJ 07424<br>🕘 Mon–Fri, 9 AM – 4 PM · 24/7 emergency service</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label><label>Town<input></label>
+<label>Service<select><option>Pruning &amp; trimming</option><option>Tree removal</option><option>Stump grinding</option><option>Pest or disease treatment</option><option>Storm / emergency</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="How many trees, how big, anything near the house?"></textarea></label>
+<button class="btn lime" type="submit">Request my estimate</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Dujets Tree Experts Inc.</b> · Woodland Park, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn lime" href="tel:+19732560007">Call</a><a class="btn dark" href="#quote">Free estimate</a></div>
+<script>
+const g=document.getElementById('leaves'),pts=[[150,95,58],[95,140,48],[205,135,50],[120,70,40],[185,70,42],[150,150,52],[70,180,34],[232,175,36],[150,40,34]];
+const cols=['#4f7a3a','#6a9a46','#3e6a2f','#88b04b','#c6e36b'];
+pts.forEach((p,i)=>{const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.setAttribute('r',p[2]);c.setAttribute('fill',cols[i%cols.length]);c.setAttribute('class','leaf');c.style.animationDelay=(0.9+i*0.08)+'s';g.appendChild(c);});
+document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.getElementById('dt').innerHTML=b.dataset.t;document.getElementById('dd').textContent=b.dataset.d;
+}));
+</script>
+</body></html>
