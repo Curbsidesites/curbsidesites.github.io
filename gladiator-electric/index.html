@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gladiator Electric | Licensed Electrician in Dumont, NJ | Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121417;--steel:#1d2127;--volt:#ff7a1a;--glow:#ffd8a8;--paper:#f3f1ec;--muted:#5d636b;--line:rgba(18,20,23,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif;font-weight:700;line-height:1;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--volt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px;opacity:.92}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1140px;margin:0 auto;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.bolt{width:40px;height:40px;border-radius:8px;background:var(--volt);display:grid;place-items:center}
+.brand b{font-family:'Chakra Petch';font-size:21px;text-transform:uppercase;letter-spacing:.02em}
+.call{background:var(--volt);color:var(--ink);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px;white-space:nowrap}
+/* HERO: lights come on */
+.top{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 10%,rgba(255,122,26,.35),transparent 55%);opacity:0;animation:on .2s steps(1) 1.1s forwards}
+.hero{position:relative;padding:40px 0 80px}
+.hero h1{font-size:clamp(50px,10vw,128px);max-width:11ch}
+.hero h1 em{font-style:normal;color:#3a3f47;animation:lit 1.4s steps(1) .5s forwards}
+@keyframes lit{0%{color:#3a3f47}20%{color:var(--volt);text-shadow:0 0 30px rgba(255,122,26,.7)}30%{color:#3a3f47;text-shadow:none}45%{color:var(--volt);text-shadow:0 0 30px rgba(255,122,26,.7)}100%{color:var(--volt);text-shadow:0 0 24px rgba(255,122,26,.5)}}
+@keyframes on{to{opacity:1}}
+.hero p{font-size:20px;max-width:560px;margin:22px 0 28px;color:#c9ccd1}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--volt);color:var(--ink)}
+.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:28px;font-weight:700;color:#fff}.rating span{color:var(--volt);letter-spacing:2px}
+section{padding:88px 0}
+h2{font-size:clamp(34px,5.4vw,60px);max-width:17ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* PANEL */
+.panel-sec{background:var(--steel);color:#fff}.panel-sec .lead{color:#b5bac1}
+.pgrid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:44px;margin-top:40px;align-items:start}
+.box{background:#8b9198;border-radius:10px;padding:16px;box-shadow:inset 0 0 0 3px #6c727a,0 30px 60px -30px #000}
+.box .lbl{font-family:'Chakra Petch';font-size:12px;letter-spacing:.12em;color:#1d2127;text-align:center;margin-bottom:10px;font-weight:700}
+.rows{background:#2a2e34;border-radius:6px;padding:12px;display:grid;gap:8px}
+.brk{display:grid;grid-template-columns:1fr 58px;align-items:center;gap:10px;background:#363b42;border:0;border-radius:4px;padding:8px 10px;color:#e8e9eb;font:inherit;font-size:14px;text-align:left;cursor:pointer;width:100%}
+.brk .sw{height:30px;border-radius:4px;background:#15181c;position:relative}
+.brk .sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:3px;background:#5b6169;transition:transform .18s ease,background .18s}
+.brk[aria-pressed=true] .sw::after{transform:translateX(28px);background:var(--volt)}
+.brk[aria-pressed=true]{color:#fff}
+.out{display:grid;gap:18px}
+.house{width:100%;border-radius:14px;background:#0c0e11}
+.room{fill:#23272d;transition:fill .3s}.room.on{fill:#ffcf8a}
+.svcinfo{background:#262a31;border-left:6px solid var(--volt);border-radius:8px;padding:18px 20px;min-height:110px}
+.svcinfo h3{font-size:22px;margin-bottom:6px}.svcinfo p{color:#c9ccd1}
+/* LIST */
+.list{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
+.list div{border-top:2px solid var(--ink);padding:18px 0 26px}
+.list h3{font-size:21px;margin-bottom:6px}.list p{color:var(--muted);font-size:16px}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:'Chakra Petch';font-weight:600;font-size:clamp(22px,2.4vw,28px);line-height:1.2;border-top:6px solid var(--volt);padding-top:16px}
+.quotes cite{display:block;font-family:'Instrument Sans';font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:10px}
+.areas{margin-top:26px;font-weight:600}
+/* QUOTE */
+.quote{background:var(--volt)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:var(--ink);opacity:.8}
+form{background:#fff;border-radius:12px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4d4d4;border-radius:8px;font:inherit;font-size:16px}
+textarea{min-height:90px}
+form .btn.solid{background:var(--ink);color:#fff}
+.contact{margin-top:22px;font-weight:600}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.pgrid,.quote .grid{grid-template-columns:1fr}.list,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:72px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){.hero h1 em{animation:none;color:var(--volt)}.top::before{animation:none;opacity:1}.room,.brk .sw::after{transition:none}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Gladiator Electric by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top">
+<nav><a class="brand" href="#"><span class="bolt" aria-hidden="true"><svg width="20" height="24" viewBox="0 0 20 24"><path d="M12 0 0 14h8l-2 10 14-15h-8z" fill="#121417"/></svg></span><b>Gladiator Electric</b></a><a class="call" href="tel:+12013816942">201-381-6942</a></nav>
+<header class="hero"><div class="wrap">
+<h1>Your home, <em>wired right.</em></h1>
+<p>Licensed electricians based in Dumont, serving Bergen, Passaic and Hudson counties since 2013. Panels, EV chargers, generators, lighting and the repairs in between.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get an estimate</a><a class="btn line" href="tel:+12013816942">Call 201-381-6942</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 stars from 82 reviews on Yelp</div>
+</div></header></div>
+
+<section class="panel-sec"><div class="wrap"><h2>Flip a breaker. See what we do.</h2><p class="lead">Every circuit below is a service Mike's team handles. Flip one on to light up that part of the house.</p>
+<div class="pgrid">
+<div class="box"><div class="lbl">MAIN PANEL · 200A</div><div class="rows" role="group" aria-label="Breaker panel: choose a service">
+<button class="brk" aria-pressed="false" data-r="r1" data-t="EV &amp; Tesla chargers" data-d="Charger installs from the panel to the garage, including the dedicated circuit your car needs.">EV charger<span class="sw"></span></button>
+<button class="brk" aria-pressed="false" data-r="r2" data-t="Panel &amp; service changes" data-d="Panel replacements and service upgrades so your home can handle what you plug into it.">Panel upgrade<span class="sw"></span></button>
+<button class="brk" aria-pressed="false" data-r="r3" data-t="Lighting" data-d="LED lighting, recessed lights, dimmers and ceiling fans, plus permanent holiday lighting outside.">Lighting<span class="sw"></span></button>
+<button class="brk" aria-pressed="false" data-r="r4" data-t="Generators &amp; battery backup" data-d="Generac and backup generators, plus whole-home battery backups for when the grid goes down.">Generator<span class="sw"></span></button>
+<button class="brk" aria-pressed="false" data-r="r5" data-t="Home automation &amp; alarms" data-d="Home automation and burglar alarm installation, wired in cleanly.">Smart home<span class="sw"></span></button>
+<button class="brk" aria-pressed="false" data-r="r6" data-t="Repairs &amp; faulty wiring" data-d="Tripping breakers, dead outlets and faulty wiring, tracked down and fixed.">Repairs<span class="sw"></span></button>
+</div></div>
+<div class="out">
+<svg class="house" viewBox="0 0 600 380" role="img" aria-label="House illustration: rooms light up as breakers are switched on">
+<path d="M60 170 300 40 540 170" fill="none" stroke="#3a3f47" stroke-width="10" stroke-linejoin="round"/>
+<rect x="90" y="165" width="420" height="190" fill="#15181c"/>
+<rect id="r5" class="room" x="110" y="185" width="120" height="70"/>
+<rect id="r3" class="room" x="240" y="185" width="120" height="70"/>
+<rect id="r2" class="room" x="370" y="185" width="120" height="70"/>
+<rect id="r6" class="room" x="110" y="265" width="180" height="80"/>
+<rect id="r1" class="room" x="300" y="265" width="190" height="80"/>
+<rect id="r4" class="room" x="520" y="290" width="56" height="55" rx="4"/>
+<circle cx="300" cy="120" r="18" fill="#23272d" id="r0"/>
+<rect x="0" y="355" width="600" height="25" fill="#1d2127"/>
+<text x="395" y="310" fill="#5d636b" font-family="Instrument Sans,sans-serif" font-size="13" text-anchor="middle">GARAGE</text>
+</svg>
+<div class="svcinfo" aria-live="polite"><h3 id="st">All circuits off</h3><p id="sd">Pick a breaker on the panel to switch it on.</p></div>
+</div></div>
+<p class="lead" style="font-size:15px;margin-top:22px">Real electrical work stays with the pros. This panel is just for fun.</p>
+</div></section>
+
+<section><div class="wrap"><h2>Residential and commercial work</h2><p class="lead">From one dead outlet to a full service change, for homeowners, businesses and property managers.</p>
+<div class="list">
+<div><h3>Interior electrical</h3><p>LED lighting, panel changes, faulty wiring, dimmers and ceiling fans.</p></div>
+<div><h3>Exterior electrical</h3><p>Residential exterior work and permanent holiday lighting.</p></div>
+<div><h3>EV charging</h3><p>Tesla and other EV charger installation.</p></div>
+<div><h3>Generators</h3><p>Generac and backup generators, plus whole-home battery backups.</p></div>
+<div><h3>Commercial</h3><p>Electrical work for businesses and property managers.</p></div>
+<div><h3>Heating &amp; cooling</h3><p>Panasonic heat pump installs.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>What customers say</h2><p class="lead">Short excerpts from public customer reviews. The live site would pull in your latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Very responsive, transparent on process and price.”<cite>Phil C.</cite></blockquote>
+<blockquote>“His guys were very nice, very professional.”<cite>Sean H.</cite></blockquote>
+<blockquote>“They were on time for the job, worked efficiently and cleaned up…”<cite>Mary M.</cite></blockquote>
+</div>
+<p class="areas">Serving Bergen County, Passaic County, Hudson County and the Northern Valley.</p>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get an estimate</h2><p class="lead">Tell us what you need. We'll call you back to talk it through, or set up a free virtual estimate.</p>
+<p class="contact">📞 <a href="tel:+12013816942">201-381-6942</a><br>✉️ <a href="mailto:mike@gladiatorelectric.com">mike@gladiatorelectric.com</a><br>📍 111 W. Madison Ave, Dumont, NJ 07628</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Job type<select><option>Residential</option><option>Commercial</option></select></label>
+<label>Service<select><option>EV charger</option><option>Panel / service change</option><option>Lighting</option><option>Generator or battery backup</option><option>Home automation / alarm</option><option>Repair</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="What's going on, town, timing…"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Gladiator Electric LLC</b> · Dumont, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+12013816942">Call</a><a class="btn" style="background:var(--ink);color:#fff" href="#quote">Estimate</a></div>
+<script>
+const on=new Set();
+document.querySelectorAll('.brk').forEach(b=>b.addEventListener('click',()=>{
+ const p=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',p);
+ document.getElementById(b.dataset.r).classList.toggle('on',p);
+ p?on.add(b.dataset.r):on.delete(b.dataset.r);
+ document.getElementById('r0').setAttribute('fill',on.size?'#ff7a1a':'#23272d');
+ if(p){document.getElementById('st').innerHTML=b.dataset.t;document.getElementById('sd').textContent=b.dataset.d;}
+ else if(!on.size){document.getElementById('st').textContent='All circuits off';document.getElementById('sd').textContent='Pick a breaker on the panel to switch it on.';}
+}));
+</script>
+</body></html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cross Town Auto Body | Collision Repair in New Brunswick, NJ (Concept Preview)</title>
+<meta name="description" content="Collision repair, frame work, repainting and insurance claim help at 310 Handy St, New Brunswick, NJ. Call (732) 249-9199.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Public+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--asph:#18191c;--asph2:#24262b;--hz:#ff6a1a;--hz2:#ffb18a;--paper:#f3f0e9;--line:#d9d4c8;--muted:#5d5a54}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--asph);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;line-height:.98;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--hz);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px;opacity:.92}
+.topnav{background:var(--asph);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{font-family:'Archivo Black';font-size:19px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand b{color:var(--hz);font-weight:400}
+.call{background:var(--hz);color:#18191c;text-decoration:none;font-weight:800;padding:10px 18px;border-radius:4px;font-size:15px}
+.hero{background:var(--asph);color:#fff;position:relative;overflow:hidden;padding:56px 0 84px}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 26px,rgba(255,255,255,.025) 26px 52px)}
+.hero .wrap{position:relative}
+.tag{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--hz);border:2px solid var(--hz);padding:5px 10px;border-radius:3px}
+.hero h1{font-size:clamp(46px,9.5vw,118px);margin:20px 0 0;max-width:12ch}
+.hero h1 span{color:var(--hz)}
+.hero p{font-size:19px;max-width:560px;margin:22px 0 28px;color:rgba(255,255,255,.82)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:4px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--hz);color:#18191c}
+.btn.line{border:2px solid #fff;color:#fff}
+.btn.dark{background:var(--asph);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;font-weight:700;font-size:15px;color:rgba(255,255,255,.9)}
+.facts span:before{content:"";display:inline-block;width:9px;height:9px;background:var(--hz);margin-right:9px;vertical-align:1px}
+.stars{color:#ffc03a;letter-spacing:2px}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.6vw,64px);max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* DENT MAP */
+.map{background:#fff;border-top:6px solid var(--hz)}
+.map-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;margin-top:36px}
+.car{width:100%;height:auto;display:block}
+.car .p{fill:#c9ccd2;stroke:#18191c;stroke-width:3;cursor:pointer;transition:fill .2s}
+.car .p:hover{fill:#e2e4e8}
+.car .p.hit{fill:var(--hz)}
+.car .p:focus{outline:none}.car .p:focus-visible{stroke:var(--hz);stroke-width:6}
+.car .nohit{pointer-events:none}
+.panel-list{display:flex;flex-wrap:wrap;gap:8px}
+.pb{font:inherit;font-size:15px;font-weight:700;padding:9px 14px;border-radius:999px;border:2px solid var(--asph);background:#fff;cursor:pointer}
+.pb[aria-pressed=true]{background:var(--hz);border-color:var(--hz)}
+.summary{margin-top:20px;padding:16px 18px;background:var(--paper);border-left:6px solid var(--asph);font-weight:600;min-height:64px}
+.map .btn{margin-top:16px}
+.hint{font-size:14px;color:var(--muted);margin-top:10px}
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border:2px solid var(--asph);padding:26px;border-radius:6px;box-shadow:6px 6px 0 var(--asph)}
+.card h3{font-size:24px;margin-bottom:12px}
+.card ul{list-style:none}.card li{padding:7px 0;border-top:1px solid var(--line);font-weight:500}
+.card li:first-child{border-top:0}
+/* PROOF */
+.proof{background:var(--asph);color:#fff}
+.proof .lead{color:rgba(255,255,255,.72)}
+.big{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-top:30px}
+.big strong{font-family:'Archivo Black';font-size:clamp(80px,14vw,150px);line-height:1;color:var(--hz);font-weight:400}
+.big span{font-size:20px;font-weight:700;max-width:22ch}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px;counter-reset:s}
+.steps div{border-top:4px solid var(--hz);padding-top:14px;counter-increment:s}
+.steps div:before{content:"0" counter(s);font-family:'Archivo Black';color:var(--hz);font-size:22px;display:block}
+.steps b{display:block;font-size:18px;margin:4px 0}.steps p{color:rgba(255,255,255,.72);font-size:15px}
+/* FORM */
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{background:#fff;border:2px solid var(--asph);border-radius:6px;padding:28px;display:grid;gap:12px;box-shadow:8px 8px 0 var(--hz)}
+label{font-size:14px;font-weight:800}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #c9c4b8;border-radius:4px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:100px}
+.contact{margin-top:24px;font-weight:600;line-height:2}.contact a{text-decoration:none;border-bottom:2px solid var(--hz)}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.map-grid,.quote .grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.16);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Cross Town Auto Body by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="topnav"><nav><a class="brand" href="#">Cross Town <b>Auto Body</b></a><a class="call" href="tel:+17322499199">(732) 249-9199</a></nav></div>
+
+<header class="hero"><div class="wrap">
+<span class="tag">New Brunswick, NJ · Since 1995</span>
+<h1>Dented today. <span>Driving</span> again soon.</h1>
+<p>Collision repair, frame and structural work, and color-matched repainting on Handy Street. We help with the insurance claim, the tow and the rental car too.</p>
+<div class="btns"><a class="btn solid" href="#damage">Show us the damage</a><a class="btn line" href="tel:+17322499199">Call (732) 249-9199</a></div>
+<div class="facts"><span><b class="stars">★★★★★</b> 4.6 on Yelp (16 reviews)</span><span>All insurance providers</span><span>Synchrony financing</span></div>
+</div></header>
+
+<section class="map" id="damage"><div class="wrap">
+<h2>Where did it get hit?</h2>
+<p class="lead">Tap every panel that's damaged. We'll add it to your estimate request, so the shop knows what to look at before you pull in.</p>
+<div class="map-grid">
+<svg class="car" viewBox="0 0 640 260" role="group" aria-label="Side view of a car. Each panel can be marked as damaged.">
+<ellipse class="nohit" cx="325" cy="238" rx="290" ry="10" fill="rgba(0,0,0,.12)"/>
+<path class="p" data-n="Roof &amp; pillars" tabindex="0" role="checkbox" aria-checked="false" aria-label="Roof and pillars" d="M200 118 L252 62 Q260 54 276 54 L392 54 Q406 54 416 64 L462 118 Z"/>
+<path class="nohit" d="M222 112 L258 72 Q263 66 272 66 L325 66 L325 112 Z M337 112 L337 66 L388 66 Q398 66 404 72 L440 112 Z" fill="#8fa6b8" stroke="#18191c" stroke-width="3"/>
+<path class="p" data-n="Rear bumper" tabindex="0" role="checkbox" aria-checked="false" aria-label="Rear bumper" d="M40 132 L90 124 L90 202 L50 202 Q40 202 40 192 Z"/>
+<path class="p" data-n="Rear quarter panel" tabindex="0" role="checkbox" aria-checked="false" aria-label="Rear quarter panel" d="M90 124 L200 118 L210 202 L90 202 Z"/>
+<path class="p" data-n="Rear door" tabindex="0" role="checkbox" aria-checked="false" aria-label="Rear door" d="M200 118 L330 118 L330 202 L210 202 Z"/>
+<path class="p" data-n="Front door" tabindex="0" role="checkbox" aria-checked="false" aria-label="Front door" d="M330 118 L462 118 L462 202 L330 202 Z"/>
+<path class="p" data-n="Front fender &amp; hood" tabindex="0" role="checkbox" aria-checked="false" aria-label="Front fender and hood" d="M462 118 L560 128 L560 202 L462 202 Z"/>
+<path class="p" data-n="Front bumper" tabindex="0" role="checkbox" aria-checked="false" aria-label="Front bumper" d="M560 128 L598 136 Q610 140 610 152 L610 192 Q610 202 600 202 L560 202 Z"/>
+<g class="nohit"><circle cx="150" cy="204" r="42" fill="#fff"/><circle cx="505" cy="204" r="42" fill="#fff"/>
+<circle cx="150" cy="204" r="34" fill="#18191c"/><circle cx="505" cy="204" r="34" fill="#18191c"/>
+<circle cx="150" cy="204" r="14" fill="#9aa0a8"/><circle cx="505" cy="204" r="14" fill="#9aa0a8"/>
+<rect x="352" y="140" width="22" height="5" rx="2" fill="#18191c"/><rect x="222" y="140" width="22" height="5" rx="2" fill="#18191c"/>
+<rect x="590" y="146" width="16" height="12" rx="3" fill="#ffd27a"/><rect x="42" y="142" width="12" height="14" rx="3" fill="#d6453a"/></g>
+</svg>
+<div>
+<div class="panel-list" role="group" aria-label="Damaged panels"></div>
+<p class="summary" id="sum" aria-live="polite">No panels marked yet.</p>
+<a class="btn dark" href="#quote" id="toForm">Add to my estimate request</a>
+<p class="hint">Photos help too. On the live site you could attach them right here.</p>
+</div></div></div></section>
+
+<section><div class="wrap">
+<h2>Everything after the accident</h2>
+<p class="lead">Body work, the paperwork and getting you around while your car is in the shop.</p>
+<div class="svc">
+<div class="card"><h3>Body &amp; mechanical</h3><ul><li>Full auto body repairs</li><li>Collision repair</li><li>Frame &amp; structural work</li><li>Collision-related mechanical repairs</li><li>Repainting &amp; color matching</li><li>Written estimates</li></ul></div>
+<div class="card"><h3>Insurance &amp; claims</h3><ul><li>All insurance providers</li><li>First- and third-party claims</li><li>Police report assistance</li><li>Financing through Synchrony Bank</li></ul></div>
+<div class="card"><h3>Convenience</h3><ul><li>Towing coordination</li><li>Rental car assistance</li><li>Door-to-door vehicle service</li><li>Used car sales via Crosstown Auto Sales</li></ul></div>
+</div></div></section>
+
+<section class="proof"><div class="wrap">
+<h2>How drivers rate the shop</h2>
+<p class="lead">The live site would pull in your latest public reviews automatically, so visitors see what drivers actually say.</p>
+<div class="big"><strong>4.6</strong><span><b class="stars">★★★★★</b><br>average across 16 reviews on Yelp</span></div>
+<div class="steps">
+<div><b>Show us the damage</b><p>Call, stop by Handy St, or send the request below.</p></div>
+<div><b>Written estimate</b><p>You know what's being fixed before work starts.</p></div>
+<div><b>We handle the claim</b><p>We work with your insurer, first or third party.</p></div>
+<div><b>Back on the road</b><p>Repaired, repainted and color matched.</p></div>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div>
+<h2>Request an estimate</h2>
+<p class="lead">Tell us what happened. We'll call you back to set up a time to look at the car.</p>
+<p class="contact"><a href="tel:+17322499199">(732) 249-9199</a><br><a href="mailto:info@crosstownautonj.com">info@crosstownautonj.com</a><br>310 Handy St, New Brunswick, NJ 08901</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Vehicle (year, make, model)<input></label>
+<label>Insurance claim?<select><option>Yes, through my insurance</option><option>Yes, the other driver's insurance</option><option>No, paying myself</option><option>Not sure yet</option></select></label>
+<label>What happened?<textarea id="details" placeholder="Damaged panels, when it happened, does it drive…"></textarea></label>
+<button class="btn solid" type="submit">Send my estimate request</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Cross Town Auto Body</b> · 310 Handy St, New Brunswick, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+17322499199">Call</a><a class="btn dark" href="#quote">Free estimate</a></div>
+<script>
+const parts=[...document.querySelectorAll('.car .p')],list=document.querySelector('.panel-list'),sum=document.getElementById('sum');
+const btns=parts.map(p=>{const b=document.createElement('button');b.className='pb';b.type='button';b.textContent=p.dataset.n;b.setAttribute('aria-pressed','false');b.onclick=()=>toggle(p);list.appendChild(b);return b});
+function toggle(p){const on=!p.classList.contains('hit');p.classList.toggle('hit',on);p.setAttribute('aria-checked',on);btns[parts.indexOf(p)].setAttribute('aria-pressed',on);render()}
+function picked(){return parts.filter(p=>p.classList.contains('hit')).map(p=>p.dataset.n)}
+function render(){const s=picked();sum.textContent=s.length?'Marked: '+s.join(', ')+'.':'No panels marked yet.'}
+parts.forEach(p=>{p.addEventListener('click',()=>toggle(p));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(p)}})});
+document.getElementById('toForm').addEventListener('click',()=>{const s=picked();if(s.length)document.getElementById('details').value='Damaged panels: '+s.join(', ')+'. '});
+</script>
+</body></html>

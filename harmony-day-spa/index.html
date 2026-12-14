@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Harmony Day Spa · Facials &amp; Massage in Caldwell, NJ · Concept Preview</title>
+<meta name="description" content="Harmony Day Spa at 5 Smull Ave, Caldwell, NJ. Facials, therapeutic massage, body treatments and waxing for Caldwell, Roseland, Fairfield and Essex Fells.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#24332c;--sage:#5f7a68;--mist:#e7ede6;--cream:#f8f4ee;--clay:#c98b6b;--muted:#5d6a62}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:.98;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px;opacity:.92}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto;gap:12px}
+.brand{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:26px;text-decoration:none;line-height:1}
+.brand small{display:block;font-family:Jost;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO with breathing rings */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 80% 20%,#dfe8dd 0,#cfdccf 45%,#b9ccbc 100%);min-height:76vh;display:flex;align-items:center}
+.rings{position:absolute;right:-12vw;top:50%;width:70vw;max-width:760px;aspect-ratio:1;transform:translateY(-50%)}
+.rings i{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);animation:breathe 8s ease-in-out infinite}
+.rings i:nth-child(2){inset:12%;animation-delay:-2s;background:rgba(255,255,255,.12)}
+.rings i:nth-child(3){inset:24%;animation-delay:-4s;background:rgba(255,255,255,.18)}
+.rings i:nth-child(4){inset:36%;animation-delay:-6s;background:rgba(201,139,107,.22);border-color:rgba(201,139,107,.5)}
+@keyframes breathe{0%,100%{transform:scale(.92);opacity:.65}50%{transform:scale(1.04);opacity:1}}
+.hero .content{position:relative;padding:64px 22px 72px;max-width:1120px;margin:0 auto;width:100%}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--sage)}
+.hero h1{font-size:clamp(52px,10vw,124px);max-width:9ch;margin-top:12px}
+.hero h1 em{color:var(--clay);font-style:italic}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 28px;color:#33463c}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.line{border:2px solid var(--ink);color:var(--ink)}
+.rating{margin-top:28px;font-weight:600}.rating span{color:#b9822f;letter-spacing:2px}
+section{padding:88px 0}
+h2{font-size:clamp(40px,6vw,66px);max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc div{background:#fff;border-radius:22px;padding:26px 22px;border:1px solid #e4ddd2}
+.svc svg{width:44px;height:44px;margin-bottom:14px}
+.svc h3{font-size:28px;margin-bottom:6px}.svc p{color:var(--muted);font-size:15.5px}
+/* VISIT BUILDER */
+.build{background:var(--ink);color:#f3efe7}
+.build h2{color:#fff}.build .lead{color:rgba(243,239,231,.74)}
+.bgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;margin-top:40px;align-items:start}
+.step{margin-bottom:26px}.step b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#d7b49f;margin-bottom:10px;font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{font:inherit;font-size:15px;padding:10px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
+.opt[aria-pressed="true"]{background:#f3efe7;color:var(--ink);border-color:#f3efe7}
+.ticket{background:#f3efe7;color:var(--ink);border-radius:26px;padding:30px;position:relative;overflow:hidden}
+.ticket .orb{position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#c98b6b55,transparent 70%);animation:breathe 8s ease-in-out infinite}
+.ticket small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-weight:600}
+.ticket h3{font-size:38px;margin:6px 0 4px}
+.ticket .meta{color:var(--muted)}
+.ticket .price{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:700;line-height:1;margin:18px 0 6px;color:var(--clay)}
+.ticket .fine{font-size:13px;color:var(--muted);margin-bottom:18px}
+.ticket .btn{width:100%}
+/* VISIT INFO */
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.info div{border-top:2px solid var(--sage);padding-top:16px}
+.info h3{font-size:26px;margin-bottom:6px}.info p{color:var(--muted);font-size:16px}
+.team{background:var(--mist)}
+.people{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.people span{background:#fff;border-radius:999px;padding:10px 18px;font-size:15.5px}.people span b{font-weight:600}
+.big{font-family:'Cormorant Garamond',serif;font-size:clamp(64px,10vw,110px);font-weight:700;line-height:1;color:var(--sage)}
+/* FORM */
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact{margin-top:22px;line-height:1.9}
+form{background:#fff;border-radius:24px;padding:28px;display:grid;gap:14px;border:1px solid #e4ddd2}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid #cfc7ba;background:var(--cream);color:var(--ink);width:100%}
+textarea{min-height:90px}
+footer{background:var(--ink);color:#cfd8d1;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media (max-width:900px){.svc{grid-template-columns:1fr 1fr}.bgrid,.quote .grid{grid-template-columns:1fr}.info{grid-template-columns:1fr}}
+@media (max-width:640px){
+section{padding:64px 0}.svc{grid-template-columns:1fr}
+.rings{right:-45vw;width:110vw;top:30%}
+.hero{min-height:auto}.hero .content{padding:48px 22px 56px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1}body{padding-bottom:72px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){.rings i,.ticket .orb{animation:none}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Harmony Day Spa by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Harmony Day Spa<small>Caldwell, NJ · Since 2003</small></a><a class="call" href="tel:+19732263232">(973) 226-3232</a></nav>
+
+<header class="hero"><div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="content"><div class="eyebrow">Boutique day spa · 5 Smull Ave, Caldwell</div>
+<h1>Breathe out. <em>Unwind.</em></h1>
+<p>Facials, therapeutic massage, body treatments and gentle waxing for Caldwell, Roseland, Fairfield and Essex Fells, by appointment seven days a week.</p>
+<div class="btns"><a class="btn solid" href="#build">Plan your visit</a><a class="btn line" href="tel:+19732263232">Call (973) 226-3232</a></div>
+<div class="rating"><span>★★★★★</span> 4.9 stars from 55 reviews on Yelp</div></div></header>
+
+<section><div class="wrap"><h2>Four ways to feel like yourself again</h2><p class="lead">Every treatment happens on our first floor, which is fully accessible.</p>
+<div class="svc">
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e7ede6"/><path d="M14 20c2-6 14-6 16 0M17 27c3 3 7 3 10 0" stroke="#5f7a68" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><h3>Facials</h3><p>The Harmony Foundation Facial, quick peels, Glow and Go, and specialty facials with Claudia and Kelly.</p></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#f4e3d8"/><path d="M10 26c6-8 18-8 24 0" stroke="#c98b6b" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="15" cy="18" r="2.5" fill="#c98b6b"/><circle cx="22" cy="15" r="2.5" fill="#c98b6b"/><circle cx="29" cy="18" r="2.5" fill="#c98b6b"/></svg><h3>Massage</h3><p>Swedish, deep tissue, hot stone, prenatal, couples, four hands, Fusion and Stretch and Go.</p></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e7ede6"/><path d="M22 10c-6 8-6 16 0 24 6-8 6-16 0-24z" fill="#5f7a68"/></svg><h3>Body</h3><p>Two signature 60-minute body treatments: The Sky and The Ground.</p></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#f4e3d8"/><path d="M12 22h20M16 16h12M16 28h12" stroke="#c98b6b" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Waxing</h3><p>Brows, lip, chin, bikini, Brazilian, arms and underarms, plus brow tinting.</p></div>
+</div></div></section>
+
+<section class="build" id="build"><div class="wrap"><h2>Build your visit</h2><p class="lead">Pick a treatment and a length to see what it costs. Prices come from the spa's published menu and may change.</p>
+<div class="bgrid"><div>
+<div class="step"><b>1 · Choose a treatment</b><div class="opts" id="tOpts" role="group" aria-label="Treatment"></div></div>
+<div class="step"><b>2 · Choose a length</b><div class="opts" id="lOpts" role="group" aria-label="Length"></div></div>
+</div>
+<div class="ticket" aria-live="polite"><div class="orb" aria-hidden="true"></div><small>Your visit</small><h3 id="tName">Swedish Massage</h3><div class="meta" id="tMeta">60 minutes</div><div class="price" id="tPrice">$115</div><p class="fine">Prices are subject to change. 24 to 48 hour cancellation policy, depending on service length.</p><a class="btn solid" href="#quote" id="tBook" style="background:var(--clay)">Request this appointment</a></div>
+</div></div></section>
+
+<section><div class="wrap"><h2>Before you arrive</h2>
+<div class="info">
+<div><h3>Hours</h3><p>By appointment only.<br>Monday to Sunday, 10 AM to 6 PM.<br>Wednesday and Thursday until 8 PM.</p></div>
+<div><h3>Where we are</h3><p>5 Smull Avenue, Caldwell, NJ 07006. The spa is on the first floor and fully accessible.</p></div>
+<div><h3>Parking</h3><p>On-street parking on Smull Avenue, the Smull municipal lot nearby, and 3-hour parking next door in the funeral home lot when it's not in use.</p></div>
+</div></div></section>
+
+<section class="team"><div class="wrap"><div class="big">4.9 ★</div><h2>The people behind your hour off</h2><p class="lead">Rated 4.9 from 55 reviews on Yelp. The live site would show your latest reviews here automatically.</p>
+<div class="people"><span><b>Claudia</b> · Esthetician</span><span><b>Kelly</b> · Clinical Director</span><span><b>Amy</b> · Esthetician &amp; LMT</span><span><b>Dyandra</b> · Licensed Massage Therapist</span><span><b>David</b> · Licensed Massage Therapist</span></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Request an appointment</h2><p class="lead">Tell us what you'd like and when. We'll call or email to confirm a time.</p>
+<p class="contact">📞 <a href="tel:+19732263232">(973) 226-3232</a><br>✉️ <a href="mailto:hello@harmonydayspa.com">hello@harmonydayspa.com</a><br>📍 5 Smull Ave, Caldwell, NJ 07006</p></div>
+<form id="qf" onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Treatment<input id="fT" value="Swedish Massage, 60 minutes"></label>
+<label>Preferred day and time<input placeholder="e.g. Thursday evening"></label>
+<label>Anything we should know?<textarea placeholder="First visit, pregnancy, areas to focus on…"></textarea></label>
+<button class="btn solid" type="submit">Send my request</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Harmony Day Spa</b> · 5 Smull Ave, Caldwell, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19732263232">Call</a><a class="btn" style="background:var(--clay);color:#fff" href="#quote">Book a visit</a></div>
+<script>
+const M={"Swedish Massage":{30:60,60:115,90:175,120:225},"Deep Tissue Massage":{30:60,60:115,90:175,120:225},"Hot Stone Massage":{60:115,90:175,120:225},"Prenatal Massage":{60:115,90:175,120:225},"Fusion Massage":{90:175,120:225},"Couples Massage":{60:230},"Four Hands Massage":{60:220,90:330,120:450},"Stretch and Go":{30:65,60:110},"Harmony Foundation Facial":{90:155},"Harmony Foundation Facial Lite":{50:95},"Glow and Go":{45:100},"Quick Peel":{25:55},"The Sky (body)":{60:135},"The Ground (body)":{60:135}};
+let t="Swedish Massage",l=60;const tO=document.getElementById('tOpts'),lO=document.getElementById('lOpts');
+function mk(p,txt,on,fn){const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=txt;b.setAttribute('aria-pressed',on);b.onclick=()=>{fn();const f=p.querySelector('[aria-pressed="true"]');if(f)f.focus()};p.appendChild(b)}
+function render(){tO.innerHTML='';lO.innerHTML='';Object.keys(M).forEach(k=>mk(tO,k,k===t,()=>{t=k;if(!M[t][l])l=+Object.keys(M[t])[0];render()}));
+Object.keys(M[t]).forEach(m=>mk(lO,m+' min',+m===l,()=>{l=+m;render()}));
+document.getElementById('tName').textContent=t;document.getElementById('tMeta').textContent=l+' minutes';document.getElementById('tPrice').textContent='$'+M[t][l];document.getElementById('fT').value=t+', '+l+' minutes'}
+render();
+</script>
+</body></html>
