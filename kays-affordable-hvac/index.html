@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kay's Affordable HVAC&amp;R | Concept Preview</title>
+<meta name="description" content="Concept preview: Kay's Affordable HVAC&amp;R, family-owned heating and cooling in Union, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--night:#0d1b2e;--deep:#13294a;--ice:#7fd3ff;--ember:#ff6b3d;--sun:#ffb03a;--paper:#f3f6fa;--ink:#0d1b2e;--muted:#5a6778;--line:#dbe3ec}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Atkinson Hyperlegible',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Red Hat Display',system-ui,sans-serif;font-weight:900;line-height:1;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--night);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{font-family:'Red Hat Display';font-weight:900;font-size:21px;text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:'Atkinson Hyperlegible';font-weight:400;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ice)}
+.call{background:var(--ember);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#1d3f70 0%,var(--night) 60%);color:#fff;overflow:hidden}
+.hero .content{padding:34px 22px 72px;max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ice);margin-bottom:16px;font-weight:700}
+.hero h1{font-size:clamp(44px,8vw,96px)}
+.hero h1 .hot{color:var(--ember)}.hero h1 .cold{color:var(--ice)}
+.hero p{font-size:19px;color:rgba(255,255,255,.82);max-width:520px;margin:20px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--ember);color:#fff}.btn.line{border:2px solid rgba(255,255,255,.75);color:#fff}
+.rating{margin-top:24px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.rating .stars{color:var(--sun);letter-spacing:2px}
+.rating span.small{font-weight:400;color:rgba(255,255,255,.7);font-size:15px}
+/* SIGNATURE: thermostat + symptom picker */
+.panel{background:#fff;color:var(--ink);border-radius:22px;padding:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.panel-head{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;margin-bottom:16px}
+.dial{width:120px;height:120px;position:relative}
+.dial svg{width:100%;height:100%;display:block}
+#arc{transition:stroke-dashoffset .9s cubic-bezier(.6,0,.2,1),stroke .6s ease}
+#needle{transform-origin:60px 60px;transition:transform .9s cubic-bezier(.6,0,.2,1)}
+.dial .read{position:absolute;inset:0;display:grid;place-items:center;font-family:'Red Hat Display';font-weight:900;font-size:26px;padding-top:6px}
+.panel h2{font-size:26px;line-height:1.05}.panel .sub{color:var(--muted);font-size:15px;margin-top:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts button{font:inherit;font-weight:700;font-size:15px;text-align:left;padding:13px 14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);cursor:pointer;display:flex;gap:10px;align-items:center;color:var(--ink);line-height:1.25}
+.opts button:hover{border-color:#b9c7d8}
+.opts button[aria-pressed=true]{border-color:var(--deep);background:#e7effa}
+.opts i{font-style:normal;width:26px;height:26px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:14px;color:#fff}
+.i-hot{background:var(--ember)}.i-cold{background:#2a8fd6}.i-air{background:#4a5d78}
+.answer{margin-top:14px;padding:16px;border-radius:14px;background:var(--night);color:#fff;font-size:16px;min-height:120px}
+.answer strong{color:var(--sun)}
+.answer .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.answer .go .btn{padding:11px 16px;font-size:15px}
+/* SECTIONS */
+section{padding:84px 0}
+h2.big{font-size:clamp(34px,5.4vw,60px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+.svc{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line);position:relative;overflow:hidden}
+.svc div::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(var(--ember),var(--ice))}
+.svc h3{font-size:22px;margin-bottom:8px}.svc p{color:var(--muted);font-size:15px}
+.svc ul{list-style:none;color:var(--muted);font-size:15px}.svc li{padding:2px 0}
+.team{background:var(--deep);color:#fff}.team .lead{color:rgba(255,255,255,.8)}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.people div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:20px}
+.people h3{font-size:21px;line-height:1.15}.people p{color:var(--ice);font-size:14px;margin-top:6px;letter-spacing:.04em;text-transform:uppercase}
+.hours{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;font-size:16px}
+.hours b{display:block;color:var(--sun);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:'Red Hat Display';font-weight:700;font-size:clamp(22px,2.6vw,30px);line-height:1.18;border-top:6px solid var(--ember);padding-top:18px}
+.quotes cite{display:block;font-family:'Atkinson Hyperlegible';font-size:15px;font-style:normal;color:var(--muted);margin-top:12px;font-weight:400}
+.towns{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.towns span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:700;font-size:15px}
+.towns span.home{background:var(--night);color:#fff;border-color:var(--night)}
+.quote{background:var(--night);color:#fff}.quote .lead{color:rgba(255,255,255,.78)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.contact{margin-top:24px;display:grid;gap:8px;font-size:17px}.contact a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--ember)}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:26px;display:grid;gap:10px}
+label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #c9d3de;border-radius:10px;background:#fff;color:var(--ink)}
+.note{font-size:14px;color:var(--muted);min-height:20px}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px;background:rgba(13,27,46,.97);z-index:20}
+.sticky a{flex:1}
+@media (max-width:900px){.hero .content,.quote .grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}}
+@media (max-width:640px){.svc{grid-template-columns:1fr}.sticky{display:flex}body{padding-bottom:74px}nav .call{display:none}section{padding:62px 0}.panel{padding:18px}.panel-head{grid-template-columns:96px 1fr;gap:14px}.dial{width:96px;height:96px}.dial .read{font-size:21px}.opts{grid-template-columns:1fr}.hero .content{padding-bottom:56px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Kay's Affordable HVAC&amp;R by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">Kay's Affordable HVAC&amp;R<small>Union, NJ · Since 2010</small></a><a class="call" href="tel:+19084816009">(908) 481-6009</a></nav></div>
+
+<header class="hero"><div class="content">
+ <div>
+  <span class="eyebrow">Family-owned heating &amp; cooling</span>
+  <h1>Too <span class="hot">hot</span>.<br>Too <span class="cold">cold</span>.<br>Call Kay's.</h1>
+  <p>Heating, AC, mini-splits and heat pumps for homes and businesses across Union County, from a family team in Union, NJ.</p>
+  <div class="btns"><a class="btn solid" href="tel:+19084816009">Call (908) 481-6009</a><a class="btn line" href="#request">Request service</a></div>
+  <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span>4.7 on Google <span class="small">from 149 reviews</span></div>
+ </div>
+ <div class="panel">
+  <div class="panel-head">
+   <div class="dial" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e6ecf3" stroke-width="10" stroke-dasharray="235.6 314.2" transform="rotate(135 60 60)" stroke-linecap="round"/>
+    <circle id="arc" cx="60" cy="60" r="50" fill="none" stroke="#7fd3ff" stroke-width="10" stroke-dasharray="235.6 314.2" stroke-dashoffset="117.8" transform="rotate(135 60 60)" stroke-linecap="round"/>
+    <g id="needle"><circle cx="60" cy="13" r="6" fill="#0d1b2e"/></g></svg>
+    <div class="read" id="read">68°</div>
+   </div>
+   <div><h2>What's it doing?</h2><p class="sub">Tap what your system is up to. We'll point you to the right next step.</p></div>
+  </div>
+  <div class="opts" role="group" aria-label="Pick what your system is doing">
+   <button type="button" data-k="noheat" aria-pressed="false"><i class="i-cold">❄</i>No heat at all</button>
+   <button type="button" data-k="boiler" aria-pressed="false"><i class="i-hot">●</i>Boiler acting up</button>
+   <button type="button" data-k="noac" aria-pressed="false"><i class="i-hot">☀</i>AC blowing warm</button>
+   <button type="button" data-k="rooms" aria-pressed="false"><i class="i-air">≋</i>Some rooms never comfortable</button>
+   <button type="button" data-k="new" aria-pressed="false"><i class="i-air">+</i>Want a new system</button>
+   <button type="button" data-k="tune" aria-pressed="false"><i class="i-air">✓</i>Due for a tune-up</button>
+  </div>
+  <div class="answer" id="answer" aria-live="polite">Pick one above to see what to do next.</div>
+ </div>
+</div></header>
+
+<section id="services"><div class="wrap">
+<h2 class="big">Heating, cooling and the air in between.</h2>
+<p class="lead">Repairs, new installs and routine upkeep, for houses and for businesses.</p>
+<div class="svc">
+ <div><h3>Heating</h3><ul><li>Heating installation</li><li>Heating repair</li><li>Emergency heating repair</li><li>Furnace services</li></ul></div>
+ <div><h3>Air conditioning</h3><ul><li>AC repair</li><li>AC installation</li><li>AC maintenance</li><li>Emergency AC service</li></ul></div>
+ <div><h3>Ductless &amp; heat pumps</h3><ul><li>Mini-split installation &amp; repair</li><li>Heat pump installation &amp; repair</li></ul></div>
+ <div><h3>Ductwork</h3><p>Duct repair and new ductwork installation.</p></div>
+ <div><h3>Indoor air quality</h3><ul><li>Filtration and ventilation</li><li>Humidifiers &amp; dehumidifiers</li><li>Home air filters</li></ul></div>
+ <div><h3>Commercial HVAC</h3><p>Heating and cooling for businesses, including rooftop units.</p></div>
+</div></div></section>
+
+<section class="team"><div class="wrap">
+<h2 class="big">A family business, by name.</h2>
+<p class="lead">Kay's Affordable HVAC&amp;R was founded in 2010 and is run out of Union, NJ.</p>
+<div class="people">
+ <div><h3>Kashawn "Kay" Dixon</h3><p>Founder</p></div>
+ <div><h3>Shacora Dixon</h3><p>Operations</p></div>
+ <div><h3>Dan Medeiros</h3><p>Lead technician</p></div>
+ <div><h3>Louis Lopez</h3><p>HVAC installer</p></div>
+</div>
+<div class="hours"><div><b>Mon–Fri</b>7:00 am – 7:00 pm</div><div><b>Saturday</b>8:00 am – 5:00 pm</div><div><b>Sunday</b>8:00 am – 12:00 pm</div></div>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="big">What Google reviewers say.</h2>
+<p class="lead">4.7 stars from 149 Google reviews.</p>
+<div class="quotes">
+ <blockquote>“Kay's Affordable HVAC&amp;R was excellent from start to finish.”<cite>Joe K., Google review</cite></blockquote>
+ <blockquote>“Extremely professional and knowledgeable about the unit they were putting in my house.”<cite>Alexander S., Google review</cite></blockquote>
+ <blockquote>“Very good on timing and getting the necessary parts needed to fix my boiler.”<cite>Taisha J., Google review</cite></blockquote>
+</div>
+<h3 style="font-size:24px;margin-top:56px">Where we work</h3>
+<div class="towns"><span class="home">Union</span><span>Hillside</span><span>Kenilworth</span><span>Garwood</span><span>Summit</span><span>Linden</span><span>Mountainside</span><span>Rahway</span><span>Berkeley Heights</span><span>Livingston</span></div>
+</div></section>
+
+<section class="quote" id="request"><div class="wrap grid">
+<div><h2 class="big">Request service.</h2><p class="lead">Tell us what's going on and how to reach you. If there's no heat or it's an emergency, call.</p>
+<div class="contact"><a href="tel:+19084816009">(908) 481-6009</a><a href="mailto:kaysaffordablehvacr@gmail.com">kaysaffordablehvacr@gmail.com</a><span>Union, NJ</span></div></div>
+<form id="f" novalidate>
+<label for="n">Name</label><input id="n" autocomplete="name">
+<label for="p">Phone</label><input id="p" type="tel" autocomplete="tel">
+<label for="t">Town</label><input id="t" autocomplete="address-level2">
+<label for="s">What's it doing?</label><select id="s"><option>No heat at all</option><option>Boiler acting up</option><option>AC blowing warm</option><option>Some rooms never comfortable</option><option>Want a new system</option><option>Due for a tune-up</option><option>Commercial / rooftop unit</option></select>
+<label for="m">Details</label><textarea id="m" rows="3"></textarea>
+<button class="btn solid" type="submit">Send request</button>
+<p class="note" id="note" aria-live="polite"></p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Kay's Affordable HVAC&amp;R</b> · Union, NJ · (908) 481-6009</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="sticky"><a class="btn solid" href="tel:+19084816009">Call</a><a class="btn line" href="#request">Request service</a></div>
+<script>
+const A={
+ noheat:{t:52,c:'#2a8fd6',h:'<strong>No heat:</strong> check that the thermostat is set to heat and the system switch is on. Still cold? Call. Emergency heating repair is one of the things we do.',s:0},
+ boiler:{t:58,c:'#2a8fd6',h:'<strong>Boiler acting up:</strong> we repair boilers and heating systems. Call or send a request with what you\'re seeing or hearing.',s:1},
+ noac:{t:84,c:'#ff6b3d',h:'<strong>AC blowing warm:</strong> check the filter and the breaker first. If it\'s still warm, call for AC repair or emergency AC service.',s:2},
+ rooms:{t:76,c:'#ffb03a',h:'<strong>Uneven rooms:</strong> it can be ductwork, or a spot a mini-split would suit. Send a request and we\'ll talk through it.',s:3},
+ new:{t:70,c:'#7fd3ff',h:'<strong>New system:</strong> furnaces, AC, heat pumps and mini-splits. Request an install visit below.',s:4},
+ tune:{t:68,c:'#7fd3ff',h:'<strong>Tune-up:</strong> routine maintenance keeps your system running. Book it below.',s:5}};
+const out=document.getElementById('answer'),arc=document.getElementById('arc'),needle=document.getElementById('needle'),read=document.getElementById('read'),sel=document.getElementById('s');
+function setDial(t,c){const f=Math.min(1,Math.max(0,(t-50)/40));arc.style.strokeDashoffset=235.6*(1-f);arc.style.stroke=c;needle.style.transform='rotate('+(-135+270*f)+'deg)';read.textContent=t+'°';}
+setDial(68,'#7fd3ff');
+document.querySelectorAll('.opts button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.opts button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const a=A[b.dataset.k];setDial(a.t,a.c);
+ out.innerHTML=a.h+'<div class="go"><a class="btn solid" href="tel:+19084816009">Call (908) 481-6009</a><a class="btn line" href="#request" data-pick="'+a.s+'">Request service</a></div>';
+ out.querySelector('[data-pick]').addEventListener('click',e=>{sel.selectedIndex=+e.currentTarget.dataset.pick;});
+}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('note').textContent='Demo only — this form doesn\'t send.';});
+</script>
+</body></html>

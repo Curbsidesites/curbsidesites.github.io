@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RNL Painting &amp; Design, LLC — Concept Preview</title>
+<meta name="description" content="Concept preview: RNL Painting & Design, interior painting, wallpaper, accent walls and drywall repair in Jersey City, NJ.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1a24;--plum:#3b2a4a;--clay:#d0643c;--cream:#f6f1ea;--sand:#e9dfd1;--muted:#5f5868;--gold:#f1c75b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1;letter-spacing:-.025em;font-weight:800}
+a{color:inherit}:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Syne;font-weight:800;font-size:21px;text-decoration:none;letter-spacing:-.02em}.brand span{color:var(--clay)}
+.call{background:var(--plum);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px}
+/* HERO */
+.hero{padding:30px 0 80px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(48px,8.4vw,104px)}
+.hero h1 .stroke{display:inline-block;position:relative;color:var(--clay)}
+.hero h1 .stroke::after{content:"";position:absolute;left:-4px;right:-4px;bottom:.06em;height:.22em;background:var(--gold);z-index:-1;transform-origin:left;transform:scaleX(0);animation:swipe .9s cubic-bezier(.7,0,.2,1) .4s forwards}
+@keyframes swipe{to{transform:scaleX(1)}}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 26px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--clay);color:#fff}.btn.line{border:2px solid var(--ink);color:var(--ink)}
+.rating{margin-top:24px;font-weight:700}.rating span{color:#e3a400;letter-spacing:2px}
+.owner{margin-top:6px;font-size:15px;color:var(--muted)}
+/* accent wall designer */
+.designer{background:#fff;border-radius:14px;padding:20px;box-shadow:0 30px 60px -34px rgba(29,26,36,.45)}
+.designer h2{font-size:24px}.designer .sub{font-size:15px;color:var(--muted);margin:4px 0 14px}
+.room{width:100%;display:block;border-radius:10px;overflow:hidden;background:#ddd}
+.room .lay{transition:opacity .45s ease}
+.ctrl{margin-top:14px}
+.ctrl .lbl{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:6px}
+.pats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pats button{font:inherit;font-size:14px;font-weight:700;padding:10px 6px;border-radius:8px;border:2px solid #e2dbd1;background:var(--cream);cursor:pointer}
+.pats button[aria-pressed=true]{border-color:var(--plum);background:var(--plum);color:#fff}
+.cols{display:flex;gap:10px;flex-wrap:wrap}
+.cols button{width:38px;height:38px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #d6cdc1;cursor:pointer}
+.cols button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.designer .note{font-size:13px;color:var(--muted);margin-top:12px}
+@media (prefers-reduced-motion:reduce){.hero h1 .stroke::after{animation:none;transform:none}.room .lay{transition:none}}
+section{padding:84px 0}
+h2{font-size:clamp(34px,5.2vw,60px)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* services */
+.svc{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
+.svc div{padding:26px 22px 28px 0;border-bottom:1px solid rgba(0,0,0,.14)}
+.svc b{display:block;font-family:Syne;font-size:14px;color:var(--clay);margin-bottom:10px}
+.svc h3{font-size:23px;margin-bottom:8px}.svc p{color:var(--muted);font-size:16px;max-width:32ch}
+/* about */
+.about{background:var(--plum);color:#fff}
+.about .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.about .lead{color:rgba(255,255,255,.82)}
+.facts{display:grid;gap:12px;margin-top:8px}
+.facts div{background:rgba(255,255,255,.08);border-left:5px solid var(--gold);padding:16px 18px;border-radius:4px}
+.facts b{display:block;font-family:Syne;font-size:20px}
+.facts span{color:rgba(255,255,255,.78);font-size:15px}
+/* reviews */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Syne;font-weight:700;font-size:clamp(22px,2.6vw,30px);line-height:1.15;padding-top:18px;border-top:6px solid var(--clay)}
+.quotes cite{display:block;font-family:'Instrument Sans';font-size:15px;font-style:normal;font-weight:500;color:var(--muted);margin-top:12px}
+.big{display:flex;align-items:baseline;gap:14px;margin-top:22px;flex-wrap:wrap}
+.big strong{font-family:Syne;font-size:64px;line-height:1}.big span{color:var(--muted)}
+/* quote form */
+.quote{background:var(--sand)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.contact{margin-top:24px;font-weight:600;line-height:1.9}.contact a{text-decoration:none;border-bottom:2px solid var(--clay)}
+form{background:#fff;border-radius:14px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -36px rgba(0,0,0,.4)}
+label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;margin-top:5px;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d4ccc1;border-radius:8px;background:#fff}
+.demo-note{font-size:14px;color:var(--muted);background:var(--cream);padding:10px 12px;border-radius:8px}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sticky{display:none}
+@media (max-width:860px){.hero .grid,.about .grid,.quote .grid,.quotes{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}section{padding:64px 0}
+.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--cream);box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.sticky a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media (max-width:520px){.svc{grid-template-columns:1fr}.pats{grid-template-columns:repeat(2,1fr)}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for RNL Painting &amp; Design, LLC by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">RNL <span>Painting</span> &amp; Design</a><a class="call" href="tel:+12019375402">(201) 937-5402</a></nav>
+
+<header class="hero"><div class="wrap grid">
+<div>
+ <h1>Rooms with a <span class="stroke">point of view.</span></h1>
+ <p>Interior painting, wallpaper, custom accent walls and drywall repair in Jersey City, Hoboken and across Hudson and Bergen County. Owned by Robert N. Lockwood.</p>
+ <div class="btns"><a class="btn solid" href="#estimate">Request a free estimate</a><a class="btn line" href="tel:+12019375402">Call (201) 937-5402</a></div>
+ <div class="rating"><span>★★★★★</span> 4.9 on Google · 46 reviews</div>
+</div>
+<div class="designer">
+ <h2>Design an accent wall</h2>
+ <p class="sub">Pick a style and a color. Real accent walls at RNL start with a sketch for your room.</p>
+ <svg class="room" viewBox="0 0 600 380" role="img" aria-label="Illustrated living room with an accent wall that changes style and color">
+  <rect x="0" y="0" width="600" height="300" fill="#efe9e1"/>
+  <g id="wall">
+   <rect class="lay" data-p="solid" x="150" y="0" width="300" height="300" fill="#3b2a4a"/>
+   <g class="lay" data-p="two" opacity="0"><rect x="150" y="0" width="300" height="300" fill="#efe9e1"/><rect class="c" x="150" y="150" width="300" height="150" fill="#3b2a4a"/><rect x="150" y="146" width="300" height="6" fill="#fff"/></g>
+   <g class="lay" data-p="geo" opacity="0"><rect x="150" y="0" width="300" height="300" fill="#efe9e1"/><polygon class="c" points="150,0 330,0 150,190"/><polygon class="c" points="450,40 450,300 250,300"/><polygon class="c c2" points="330,0 450,0 450,40 250,300 150,300 150,190" opacity=".35"/></g>
+   <g class="lay" data-p="paper" opacity="0"><defs><pattern id="pp" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#efe9e1"/><path class="cs" d="M20 4 L28 20 L20 36 L12 20 Z" fill="none" stroke="#3b2a4a" stroke-width="3"/></pattern></defs><rect x="150" y="0" width="300" height="300" fill="url(#pp)"/></g>
+  </g>
+  <rect x="0" y="300" width="600" height="80" fill="#b98a5e"/><rect x="0" y="296" width="600" height="7" fill="#fff"/>
+  <rect x="190" y="215" width="220" height="62" rx="14" fill="#c9b9a6"/><rect x="180" y="238" width="26" height="52" rx="9" fill="#b6a591"/><rect x="394" y="238" width="26" height="52" rx="9" fill="#b6a591"/>
+  <rect x="210" y="198" width="60" height="38" rx="10" fill="#f1c75b"/><rect x="330" y="198" width="60" height="38" rx="10" fill="#d0643c"/>
+  <rect x="245" y="70" width="110" height="80" fill="#fff"/><rect x="252" y="77" width="96" height="66" fill="#c8d6d2"/>
+  <rect x="62" y="250" width="10" height="50" fill="#5b4636"/><ellipse cx="67" cy="236" rx="30" ry="28" fill="#6c8f62"/>
+  <rect x="505" y="130" width="6" height="170" fill="#2b2b2b"/><path d="M488 130 h40 l-8 -26 h-24 z" fill="#f1c75b"/>
+ </svg>
+ <div class="ctrl"><div class="lbl" id="pl">Style</div>
+  <div class="pats" role="group" aria-labelledby="pl">
+   <button type="button" data-p="solid" aria-pressed="true">Solid</button><button type="button" data-p="two" aria-pressed="false">Two-tone</button><button type="button" data-p="geo" aria-pressed="false">Geometric</button><button type="button" data-p="paper" aria-pressed="false">Wallpaper</button>
+  </div></div>
+ <div class="ctrl"><div class="lbl" id="cl">Color</div>
+  <div class="cols" role="group" aria-labelledby="cl">
+   <button type="button" data-c="#3b2a4a" aria-pressed="true" aria-label="Deep plum" style="background:#3b2a4a"></button>
+   <button type="button" data-c="#2f5d58" aria-pressed="false" aria-label="Forest teal" style="background:#2f5d58"></button>
+   <button type="button" data-c="#d0643c" aria-pressed="false" aria-label="Terracotta" style="background:#d0643c"></button>
+   <button type="button" data-c="#33465f" aria-pressed="false" aria-label="Navy" style="background:#33465f"></button>
+   <button type="button" data-c="#9aa88a" aria-pressed="false" aria-label="Sage" style="background:#9aa88a"></button>
+  </div></div>
+ <p class="note">A quick sketch, not a paint match. Colors look different on real walls.</p>
+</div>
+</div></header>
+
+<section style="padding-top:40px"><div class="wrap">
+<h2>Interior work, done carefully.</h2>
+<p class="lead">Every job starts with covering floors, furniture and fixtures, then fixing imperfections and priming before the finish coats in Benjamin Moore paint.</p>
+<div class="svc">
+ <div><b>01</b><h3>Interior painting</h3><p>Ceilings, walls, doors and millwork.</p></div>
+ <div><b>02</b><h3>Wallpaper</h3><p>Removal and installation, including feature walls.</p></div>
+ <div><b>03</b><h3>Custom accent walls</h3><p>Designs that start as a sketch and turn a room into a showcase.</p></div>
+ <div><b>04</b><h3>Drywall repair</h3><p>Water damage, holes and cracks, plus skim coating for a level, paint-ready finish.</p></div>
+ <div><b>05</b><h3>Exterior decks</h3><p>Power washing, scraping, sanding if needed, then fresh paint or stain.</p></div>
+ <div><b>06</b><h3>Kitchen backsplashes</h3><p>Glass mosaic, subway and natural stone tile.</p></div>
+</div></div></section>
+
+<section class="about"><div class="wrap grid">
+<div><h2>Meet Robert.</h2><p class="lead">Robert N. Lockwood has worked as a residential and commercial painter for over 15 years and started RNL Painting &amp; Design in 2008. He also offers color consultation, helping you choose a scheme that complements your furnishings.</p></div>
+<div class="facts">
+ <div><b>Established 2008</b><span>Jersey City based</span></div>
+ <div><b>NJ Home Improvement #13VH06037100</b><span>Listed on the RNL site</span></div>
+ <div><b>Mon–Sat, 7 AM – 7 PM</b><span>Closed Sundays</span></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>What clients say.</h2>
+<div class="big"><strong>4.9</strong><span>★★★★★ average from 46 Google reviews</span></div>
+<div class="quotes">
+ <blockquote>“Robert with RNL is a complete class act.”<cite>Walter L. · Google review</cite></blockquote>
+ <blockquote>“Cabinets came out flawless for a great price!”<cite>Philip C. · Google review</cite></blockquote>
+ <blockquote>“leaves the space immaculate every day”<cite>Karen G. · Google review</cite></blockquote>
+</div>
+<p class="lead" style="font-size:16px">Short excerpts from public Google reviews. The live site would pull in your newest reviews automatically.</p>
+</div></section>
+
+<section class="quote" id="estimate"><div class="wrap grid">
+<div><h2>Request a free estimate.</h2><p class="lead">Tell us about the room and what you have in mind, or call for a quicker answer.</p>
+<p class="contact">Phone: <a href="tel:+12019375402">(201) 937-5402</a><br>Email: <a href="mailto:Rnlpainting@aol.com">Rnlpainting@aol.com</a><br>Jersey City, Hoboken, Hudson &amp; Bergen County</p></div>
+<form id="f">
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Town<input></label>
+<label>Project<select><option>Interior painting</option><option>Wallpaper</option><option>Accent wall</option><option>Drywall repair</option><option>Deck refinishing</option><option>Kitchen backsplash</option></select></label>
+<label>Details<textarea rows="3" placeholder="Rooms, ceilings, timing…"></textarea></label>
+<button class="btn solid" type="submit">Send my request</button>
+<p class="demo-note" id="dn">Demo only — this form doesn't send.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>RNL Painting &amp; Design, LLC</b> · Jersey City, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="sticky"><a class="btn solid" href="tel:+12019375402">Call</a><a class="btn" style="background:var(--plum);color:#fff" href="#estimate">Free estimate</a></div>
+<script>
+let pat='solid',col='#3b2a4a';
+function draw(){
+ document.querySelectorAll('#wall .lay').forEach(l=>l.setAttribute('opacity',l.dataset.p===pat?1:0));
+ document.querySelector('[data-p=solid].lay').setAttribute('fill',col);
+ document.querySelectorAll('#wall .c').forEach(e=>e.setAttribute('fill',col));
+ document.querySelectorAll('#wall .cs').forEach(e=>e.setAttribute('stroke',col));
+}
+document.querySelectorAll('.pats button').forEach(b=>b.addEventListener('click',()=>{pat=b.dataset.p;document.querySelectorAll('.pats button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();}));
+document.querySelectorAll('.cols button').forEach(b=>b.addEventListener('click',()=>{col=b.dataset.c;document.querySelectorAll('.cols button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();e.target.querySelector('button').textContent='Demo only: on the live site this would send to Robert';});
+</script>
+</body></html>

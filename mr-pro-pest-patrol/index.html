@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mr. Pro Pest Patrol — Concept Preview</title>
+<meta name="description" content="Concept preview: Mr. Pro Pest Patrol, family-owned pest control for Union County, NJ.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#10291f;--moss:#1d4a37;--lime:#c6f04a;--paper:#f3f6f1;--ink:#0f1f18;--muted:#56665e;--warn:#ff8a3d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Lexend,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;padding-bottom:72px}
+h1,h2,h3{font-family:Syne,Lexend,sans-serif;font-weight:800;line-height:.98;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--forest);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Syne;font-weight:800;font-size:21px;text-decoration:none}.brand span{color:var(--lime)}
+.call{background:var(--lime);color:var(--forest);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;font-size:15px}
+.hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.hero .content{padding:36px 22px 80px;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;position:relative}
+.hero h1{font-size:clamp(50px,8.6vw,108px)}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{font-size:19px;color:rgba(255,255,255,.8);max-width:500px;margin:18px 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:10px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--lime);color:var(--forest)}.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.rating{margin-top:22px;font-weight:700}.rating span{color:#ffd24a;letter-spacing:2px}
+/* the scan line sweeps the hero once on load */
+.scan{position:absolute;left:0;right:0;top:0;height:3px;background:var(--lime);box-shadow:0 0 22px 6px rgba(198,240,74,.45);animation:scan 2.2s ease-in-out .3s 1 forwards;opacity:0}
+@keyframes scan{0%{top:0;opacity:1}90%{opacity:1}100%{top:100%;opacity:0}}
+/* spotter */
+.spot{background:#fff;color:var(--ink);border-radius:18px;padding:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.spot h2{font-size:30px;margin-bottom:4px}.spot .sub{color:var(--muted);font-size:15px;margin-bottom:16px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opts button{font:inherit;font-weight:500;font-size:14px;padding:12px 6px;border-radius:12px;border:2px solid #dde5df;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;line-height:1.2}
+.opts button span{font-size:26px;line-height:1}
+.opts button[aria-pressed=true]{border-color:var(--moss);background:#eaf6d0}
+.answer{margin-top:14px;padding:16px;border-radius:12px;background:var(--moss);color:#fff;font-size:15.5px;min-height:110px}
+.answer strong{color:var(--lime)}
+.answer a{display:inline-block;margin-top:10px}
+section{padding:84px 0}
+h2{font-size:clamp(36px,6vw,66px)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+.cols{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cols > div{background:#fff;border-radius:18px;padding:26px}
+.cols h3{font-size:28px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--paper);border:1.5px solid #d6e0d9;border-radius:999px;padding:7px 13px;font-size:15px}
+.trust{background:var(--lime);color:var(--forest)}.trust .lead{color:var(--moss)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.tgrid div{border-top:3px solid var(--forest);padding-top:14px}
+.tgrid h3{font-size:24px;margin-bottom:6px}
+.towns{margin-top:26px;columns:4;column-gap:20px;font-size:16px}
+.towns li{list-style:none;padding:3px 0;break-inside:avoid}
+.towns li::before{content:"● ";color:var(--moss);font-size:11px}
+blockquote{margin-top:36px;font-family:Syne;font-weight:700;font-size:clamp(28px,4vw,44px);line-height:1.1;border-left:8px solid var(--lime);padding-left:22px;max-width:900px}
+blockquote cite{display:block;font-family:Lexend;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+.book{background:var(--forest);color:#fff}.book .lead{color:rgba(255,255,255,.75)}
+.book .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:12px}
+label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid #cdd8d1;border-radius:10px;background:#fff}
+.demo-note{font-size:14px;color:var(--muted)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px;background:rgba(16,41,31,.97);z-index:9}
+.sticky a{flex:1;text-align:center}
+@media (max-width:860px){.hero .content,.cols,.book .grid,.tgrid{grid-template-columns:1fr}.towns{columns:2}.sticky{display:flex}nav .call{display:none}section{padding:64px 0}}
+@media (min-width:861px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){.scan{display:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Mr. Pro Pest Patrol by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">MR. PRO <span>PEST PATROL</span></a><a class="call" href="tel:+19083650891">(908) 365-0891</a></nav></div>
+
+<header class="hero"><div class="scan" aria-hidden="true"></div><div class="content">
+<div>
+ <h1>Spotted something? <em>We'll handle it.</em></h1>
+ <p>Family-owned pest control for Union County homes. Inspection first, then a treatment plan built for your house.</p>
+ <div class="btns"><a class="btn solid" href="tel:+19083650891">Call (908) 365-0891</a><a class="btn line" href="#book">Book an inspection</a></div>
+ <div class="rating"><span>★★★★★</span> 4.9 on Yelp · 20+ reviews</div>
+</div>
+<div class="spot">
+ <h2>What did you see?</h2>
+ <p class="sub">Tap it. We'll tell you what happens next.</p>
+ <div class="opts" role="group" aria-label="What pest did you see">
+  <button type="button" data-k="mice" aria-pressed="false"><span>🐭</span>Mice or rats</button>
+  <button type="button" data-k="roach" aria-pressed="false"><span>🪳</span>Roaches</button>
+  <button type="button" data-k="ants" aria-pressed="false"><span>🐜</span>Ants</button>
+  <button type="button" data-k="bed" aria-pressed="false"><span>🛏️</span>Bed bugs</button>
+  <button type="button" data-k="wasp" aria-pressed="false"><span>🐝</span>Wasps</button>
+  <button type="button" data-k="term" aria-pressed="false"><span>🪵</span>Termites</button>
+  <button type="button" data-k="wild" aria-pressed="false"><span>🦝</span>Wildlife</button>
+  <button type="button" data-k="mosq" aria-pressed="false"><span>🦟</span>Mosquitoes</button>
+  <button type="button" data-k="other" aria-pressed="false"><span>❓</span>Not sure</button>
+ </div>
+ <div class="answer" id="answer" aria-live="polite">Pick what you spotted to see the next step.</div>
+</div>
+</div></header>
+
+<section id="services"><div class="wrap">
+<h2>What we treat.</h2>
+<p class="lead">From the pantry to the crawl space.</p>
+<div class="cols">
+ <div><h3>General pest control</h3><div class="chips"><span>Ants</span><span>Spiders</span><span>Cockroaches</span><span>Mice &amp; rats</span><span>Bed bugs</span><span>Wasps &amp; stinging insects</span><span>Fleas &amp; ticks</span><span>Silverfish</span><span>Pantry pests</span></div></div>
+ <div><h3>Specialized services</h3><div class="chips"><span>Wildlife</span><span>Mosquitoes</span><span>Termites</span><span>Crawl space remediation &amp; encapsulation</span><span>Gutter covers</span></div></div>
+</div></div></section>
+
+<section class="trust"><div class="wrap">
+<h2>How it works.</h2>
+<div class="tgrid">
+ <div><h3>1. Inspect</h3><p>A licensed master technician looks over the property and finds the source.</p></div>
+ <div><h3>2. Treat</h3><p>A treatment plan tailored to your home, using industry-approved methods.</p></div>
+ <div><h3>3. Follow up</h3><p>Follow-up visits when needed, so the problem stays gone.</p></div>
+</div>
+<p class="lead" style="margin-top:28px">Licensed, fully insured and family-owned. Members of the New Jersey and National Pest Management Associations.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Where we work.</h2>
+<ul class="towns">
+<li>Berkeley Heights</li><li>Clark</li><li>Cranford</li><li>Elizabeth</li><li>Fanwood</li><li>Garwood</li><li>Hillside</li><li>Kenilworth</li><li>Linden</li><li>Mountainside</li><li>New Providence</li><li>Plainfield</li><li>Rahway</li><li>Roselle</li><li>Roselle Park</li><li>Scotch Plains</li><li>Springfield</li><li>Summit</li><li>Union</li><li>Westfield</li><li>Winfield</li>
+</ul>
+<blockquote>“Great experience we had droppings and now we don't on the first visit”<cite>Dark S. · Google review</cite></blockquote>
+</div></section>
+
+<section class="book" id="book"><div class="wrap grid">
+<div><h2>Book an inspection.</h2><p class="lead">Tell us what you're seeing and where. Prefer to talk? Call (908) 365-0891.<br><br>Email: <a href="mailto:mr.propestpatrol@gmail.com">mr.propestpatrol@gmail.com</a></p></div>
+<form onsubmit="event.preventDefault();document.getElementById('dn').textContent='Demo only — this form doesn\'t send.';">
+<label for="n">Name</label><input id="n" autocomplete="name">
+<label for="p">Phone</label><input id="p" type="tel" autocomplete="tel">
+<label for="t">Town</label><select id="t"><option>Berkeley Heights</option><option>Clark</option><option>Cranford</option><option>Elizabeth</option><option>Fanwood</option><option>Garwood</option><option>Hillside</option><option>Kenilworth</option><option>Linden</option><option>Mountainside</option><option>New Providence</option><option>Plainfield</option><option>Rahway</option><option>Roselle</option><option>Roselle Park</option><option>Scotch Plains</option><option>Springfield</option><option>Summit</option><option>Union</option><option>Westfield</option><option>Winfield</option><option>Somewhere else</option></select>
+<label for="s">What did you see?</label><select id="s"><option>Mice or rats</option><option>Roaches</option><option>Ants</option><option>Bed bugs</option><option>Wasps</option><option>Termites</option><option>Wildlife</option><option>Mosquitoes</option><option>Not sure</option></select>
+<label for="m">Details</label><textarea id="m" rows="3"></textarea>
+<button class="btn solid" type="submit">Request inspection</button>
+<p class="demo-note" id="dn">Demo only — this form doesn't send.</p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Mr. Pro Pest Patrol</b> · Elizabeth, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="sticky"><a class="btn solid" href="tel:+19083650891">Call</a><a class="btn line" href="#book">Book inspection</a></div>
+<script>
+const A={
+ mice:['Mice or rats','Droppings or scratching in the walls? We inspect, find how they get in, and treat.','Mice or rats'],
+ roach:['Roaches','Roaches spread fast. Book an inspection and we\'ll build a plan for your home.','Roaches'],
+ ants:['Ants','Trails in the kitchen or bath? We find the source and treat it.','Ants'],
+ bed:['Bed bugs','Bites or spots on the mattress? Call us. Bed bugs need a professional treatment.','Bed bugs'],
+ wasp:['Wasps & stinging insects','Keep your distance from the nest and let us take care of it.','Wasps'],
+ term:['Termites','Mud tubes or soft wood? Book a termite inspection.','Termites'],
+ wild:['Wildlife','Something in the attic or under the deck? We handle wildlife services.','Wildlife'],
+ mosq:['Mosquitoes','Take your yard back with mosquito service.','Mosquitoes'],
+ other:['Not sure?','No problem. Describe what you saw and we\'ll figure it out on the inspection.','Not sure']};
+const out=document.getElementById('answer');
+document.querySelectorAll('.opts button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.opts button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const a=A[b.dataset.k];document.getElementById('s').value=a[2];
+ out.innerHTML='<strong>'+a[0]+':</strong> '+a[1]+'<br><a class="btn solid" href="#book">Book an inspection</a>';}));
+</script>
+</body></html>

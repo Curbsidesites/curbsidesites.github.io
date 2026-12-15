@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Express Cleaning Team Corp. — Concept Preview</title>
+<meta name="description" content="Concept preview: Express Cleaning Team, family-owned home cleaning based in Fairview, NJ.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0e2a3b;--mint:#3fd1a6;--sky:#dff6ee;--paper:#fbfdfc;--ink:#10212b;--muted:#4e636e;--sun:#ffcf4d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.02;letter-spacing:-.03em;font-weight:800}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--navy);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Sora;font-weight:800;font-size:20px;text-decoration:none}.brand span{color:var(--mint)}
+.call{background:var(--mint);color:var(--navy);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px}
+.hero{background:var(--navy);color:#fff;padding:24px 0 84px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(46px,8vw,98px)}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero p{font-size:19px;color:rgba(255,255,255,.8);max-width:480px;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--mint);color:var(--navy)}.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.rating{margin-top:24px;font-weight:700}.rating span{color:var(--sun);letter-spacing:2px}
+.sparkle{position:absolute;width:10px;height:10px;background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.9;transform:scale(1.4)}}
+/* before/after */
+.ba{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:#ccc;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);touch-action:pan-y;user-select:none}
+.ba svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.ba .handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:22px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.ba .tag{position:absolute;top:12px;font:700 12px Sora;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;pointer-events:none}
+.ba .t1{left:12px;background:rgba(0,0,0,.55);color:#fff}.ba .t2{right:12px;background:var(--mint);color:var(--navy)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-cap{font-size:14px;color:rgba(255,255,255,.65);margin-top:10px}
+@media (prefers-reduced-motion:reduce){.sparkle{animation:none;display:none}}
+section{padding:84px 0}
+h2{font-size:clamp(34px,5vw,56px)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.perks span{background:var(--sky);color:var(--navy);font-weight:700;font-size:15px;padding:9px 16px;border-radius:999px}
+/* rooms */
+.rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.rooms div{background:#fff;border:1.5px solid #e1ebe7;border-radius:16px;padding:22px}
+.rooms h3{font-size:21px;margin-bottom:10px}
+.rooms ul{list-style:none;font-size:15px;color:var(--muted);display:grid;gap:6px}
+.rooms li::before{content:"✓ ";color:#14a37a;font-weight:700}
+.extras{background:var(--sky)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
+.cols h3{font-size:24px;margin-bottom:10px}
+.cols p,.cols li{color:var(--muted)}
+.cols ul{padding-left:20px;display:grid;gap:4px}
+.trust{background:var(--navy);color:#fff}
+.trust .lead{color:rgba(255,255,255,.78)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.stats div{border-top:3px solid var(--mint);padding-top:16px}
+.stats b{display:block;font-family:Sora;font-size:40px;line-height:1.05}
+.stats span{color:rgba(255,255,255,.75)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.contact{margin-top:22px;font-weight:600;line-height:1.9}.contact a{text-decoration:none;border-bottom:2px solid var(--mint)}
+form{background:#fff;border:1.5px solid #e1ebe7;border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -40px rgba(14,42,59,.5)}
+label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;margin-top:5px;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #cfdcd7;border-radius:10px;background:#fff}
+.demo-note{font-size:14px;color:var(--muted);background:var(--sky);padding:10px 12px;border-radius:10px}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid #e1ebe7}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sticky{display:none}
+@media (max-width:900px){.rooms{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.hero .grid,.cols,.quote .grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}section{padding:64px 0}
+.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:rgba(14,42,59,.97);z-index:30}.sticky a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media (max-width:520px){.rooms{grid-template-columns:1fr}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Express Cleaning Team Corp. by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">Express <span>Cleaning</span> Team</a><a class="call" href="tel:+12018708808">(201) 870-8808</a></nav></div>
+
+<header class="hero">
+<i class="sparkle" style="top:18%;left:46%" aria-hidden="true"></i><i class="sparkle" style="top:70%;left:8%;animation-delay:1s" aria-hidden="true"></i><i class="sparkle" style="top:30%;right:6%;animation-delay:2s" aria-hidden="true"></i>
+<div class="wrap grid">
+<div>
+ <h1>Come home to <em>clean.</em></h1>
+ <p>Family-owned home cleaning from Fairview, NJ. Regular, deep, move-in/move-out and post-construction cleaning, with no contract and no minimum commitment.</p>
+ <div class="btns"><a class="btn solid" href="#book">Request a cleaning</a><a class="btn line" href="tel:+12018708808">Call (201) 870-8808</a></div>
+ <div class="rating"><span>★★★★★</span> 4.8 on Yelp · 111 reviews</div>
+</div>
+<div>
+ <div class="ba" id="ba">
+  <svg viewBox="0 0 400 300" aria-hidden="true">
+   <rect width="400" height="300" fill="#cdbfa6"/><rect y="0" width="400" height="150" fill="#c8c2a8"/>
+   <rect x="40" y="30" width="120" height="80" fill="#b5ab92"/><rect x="48" y="38" width="104" height="64" fill="#a9b3a8"/>
+   <rect x="230" y="40" width="130" height="70" fill="#a8977a"/>
+   <rect y="150" width="400" height="24" fill="#8d8170"/><rect y="174" width="400" height="126" fill="#9a8a70"/>
+   <rect x="30" y="190" width="160" height="96" fill="#8b7b63"/><rect x="210" y="190" width="160" height="96" fill="#8b7b63"/>
+   <circle cx="110" cy="238" r="5" fill="#6e604c"/><circle cx="290" cy="238" r="5" fill="#6e604c"/>
+   <rect x="270" y="118" width="46" height="32" rx="3" fill="#7d7364"/>
+   <ellipse cx="120" cy="160" rx="40" ry="6" fill="#6f5f45" opacity=".7"/><ellipse cx="250" cy="162" rx="22" ry="4" fill="#6f5f45" opacity=".6"/>
+   <circle cx="90" cy="158" r="3" fill="#5e4e36"/><circle cx="170" cy="160" r="2.5" fill="#5e4e36"/><circle cx="330" cy="157" r="3" fill="#5e4e36"/>
+   <path d="M60 60 q20 10 40 -4" stroke="#8a8370" stroke-width="5" fill="none" opacity=".7"/>
+   <ellipse cx="300" cy="280" rx="50" ry="8" fill="#6a5a42" opacity=".5"/>
+  </svg>
+  <svg class="after" viewBox="0 0 400 300" aria-hidden="true">
+   <rect width="400" height="300" fill="#f4fbf8"/><rect y="0" width="400" height="150" fill="#eef8f4"/>
+   <rect x="40" y="30" width="120" height="80" fill="#fff"/><rect x="48" y="38" width="104" height="64" fill="#bfe6f5"/>
+   <rect x="230" y="40" width="130" height="70" fill="#dff6ee"/>
+   <rect y="150" width="400" height="24" fill="#ffffff"/><rect y="174" width="400" height="126" fill="#e7f2ee"/>
+   <rect x="30" y="190" width="160" height="96" fill="#ffffff"/><rect x="210" y="190" width="160" height="96" fill="#ffffff"/>
+   <circle cx="110" cy="238" r="5" fill="#9fb7ae"/><circle cx="290" cy="238" r="5" fill="#9fb7ae"/>
+   <rect x="270" y="118" width="46" height="32" rx="3" fill="#cfe2db"/>
+   <rect x="60" y="134" width="18" height="16" rx="3" fill="#3fd1a6"/><path d="M69 134 v-10" stroke="#2f8f6f" stroke-width="3"/><circle cx="69" cy="120" r="7" fill="#58c08f"/>
+   <path d="M120 70 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff"/><path d="M330 150 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#ffcf4d"/><path d="M180 220 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#3fd1a6"/>
+  </svg>
+  <div class="handle" id="h"></div><span class="tag t1">Before</span><span class="tag t2">After</span>
+  <input type="range" min="0" max="100" value="50" id="r" aria-label="Drag to compare before and after cleaning">
+ </div>
+ <p class="ba-cap">Drag the slider. Illustration only. The live site would show your own before and after photos.</p>
+</div>
+</div></header>
+
+<section><div class="wrap">
+<h2>Included in every cleaning.</h2>
+<p class="lead">One living room or family room is cleaned at no extra charge.</p>
+<div class="perks"><span>No contract</span><span>No minimum commitment</span><span>Pet friendly</span><span>Eco-friendly products</span><span>Cleaning packages available</span></div>
+<div class="rooms">
+ <div><h3>Kitchen</h3><ul><li>Counters, appliances, cabinets &amp; stove (outside)</li><li>Microwave inside &amp; out</li><li>Floors vacuumed, swept or mopped</li><li>Handles &amp; faucets sanitized</li></ul></div>
+ <div><h3>Bathroom</h3><ul><li>Toilet, tub, shower &amp; sink sanitized</li><li>Floor &amp; mirror</li><li>Handles &amp; faucets sanitized</li><li>Garbage out</li></ul></div>
+ <div><h3>Bedroom</h3><ul><li>Sheets changed (you supply them)</li><li>Vacuum and/or mop</li><li>Dust reachable surfaces</li><li>Window sills, mirrors, handles</li></ul></div>
+ <div><h3>Living room</h3><ul><li>Vacuum and/or mop</li><li>Furniture, lamps, frames &amp; shelves dusted</li><li>Window sills &amp; handles</li><li>Garbage out</li></ul></div>
+</div></div></section>
+
+<section class="extras"><div class="wrap">
+<h2>Need more than a regular clean?</h2>
+<div class="cols">
+ <div><h3>Specialty cleanings</h3><p><b>Deep cleaning:</b> more detailed, with products that kill bacteria and viruses. Recommended for move-ins.</p><p style="margin-top:10px"><b>Move-in / move-out:</b> a more thorough clean of an empty home.</p><p style="margin-top:10px"><b>Post-construction:</b> extra time to remove renovation dust.</p></div>
+ <div><h3>Add-ons</h3><ul><li>Inside cabinets, oven or fridge</li><li>Inside windows &amp; glass doors</li><li>Baseboards</li><li>Basement, den or office</li><li>Inside closets</li><li>Center rug cleaning</li></ul></div>
+</div></div></section>
+
+<section class="trust"><div class="wrap">
+<h2>Family owned and operated.</h2>
+<p class="lead">A team of background-checked professionals, licensed and insured, using high-grade disinfectant products. Save up to 20% with a recurring cleaning schedule.</p>
+<div class="stats"><div><b>4.8★</b><span>111 reviews on Yelp</span></div><div><b>Up to 20%</b><span>off recurring service</span></div><div><b>Mon–Sat</b><span>Mon–Fri 8:30–5, Sat 8–1</span></div></div>
+<p class="lead" style="font-size:16px;margin-top:30px">The live site would show your latest Google and Yelp reviews right here.</p>
+</div></section>
+
+<section class="quote" id="book"><div class="wrap grid">
+<div><h2>Request a cleaning.</h2><p class="lead">Tell us about your home and how often you'd like us. We'll get back to you to confirm a time.</p>
+<p class="contact">Phone: <a href="tel:+12018708808">(201) 870-8808</a><br>Email: <a href="mailto:expresscleaningteam@gmail.com">expresscleaningteam@gmail.com</a><br>Based in Fairview, NJ</p></div>
+<form id="f">
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Town<input></label>
+<label>Type of cleaning<select><option>Regular cleaning</option><option>Deep cleaning</option><option>Move-in / move-out</option><option>Post-construction</option></select></label>
+<label>How often<select><option>Just once</option><option>Weekly</option><option>Every two weeks</option><option>Monthly</option></select></label>
+<label>Details<textarea rows="3" placeholder="Bedrooms, bathrooms, pets, add-ons…"></textarea></label>
+<button class="btn solid" type="submit">Send my request</button>
+<p class="demo-note">Demo only — this form doesn't send.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Express Cleaning Team Corp.</b> · Fairview, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="sticky"><a class="btn solid" href="tel:+12018708808">Call</a><a class="btn line" href="#book">Book a cleaning</a></div>
+<script>
+const r=document.getElementById('r'),a=document.querySelector('.ba .after'),h=document.getElementById('h');
+function set(v){a.style.clipPath='inset(0 0 0 '+v+'%)';h.style.left=v+'%';}
+r.addEventListener('input',()=>set(r.value));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let v=50,t=0;const id=setInterval(()=>{t++;v=50+Math.sin(t/12)*30;set(v);r.value=v;if(t>75){clearInterval(id);set(50);r.value=50;}},16);r.addEventListener('pointerdown',()=>clearInterval(id),{once:true});}
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();e.target.querySelector('button').textContent='Demo only: on the live site this would send your request';});
+</script>
+</body></html>

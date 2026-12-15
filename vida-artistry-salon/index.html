@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vida Artistry Salon — Concept Preview</title>
+<meta name="description" content="Concept preview: Vida Artistry Salon, hair, color, facials, head spa and lashes on Chestnut Street in Roselle Park, NJ.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3b1f2b;--rose:#e9b8b0;--blush:#f8ece8;--gold:#b98a4e;--ink:#2a1820;--muted:#76606a;--cream:#fffaf7}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Mulish,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px;padding-bottom:72px}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Bodoni Moda';font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.02em}
+.brand i{font-weight:500;color:var(--gold)}
+.call{background:var(--plum);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px}
+.hero{background:var(--blush);overflow:hidden;position:relative}
+.hero .content{padding:46px 22px 80px;max-width:1120px;margin:0 auto;position:relative}
+.hero h1{font-size:clamp(50px,10vw,128px);font-weight:800;max-width:10ch}
+.hero h1 em{font-weight:500;color:var(--gold)}
+.hero h1 span{display:inline-block;opacity:0;transform:translateY(30px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 span:nth-child(2){animation-delay:.15s}.hero h1 span:nth-child(3){animation-delay:.3s}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p{font-size:19px;color:var(--muted);max-width:520px;margin:20px 0 26px}
+.swirl{position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;border:44px solid var(--rose);opacity:.55}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--plum);color:#fff}.btn.line{border:2px solid var(--plum);color:var(--plum);background:transparent}
+.rating{margin-top:26px;font-weight:800}.rating span{color:var(--gold);letter-spacing:2px}
+section{padding:84px 0}
+h2{font-size:clamp(36px,6vw,64px);font-weight:800}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* MENU */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:34px}
+.tabs button{font:inherit;font-weight:800;font-size:14px;padding:10px 16px;border-radius:999px;border:2px solid var(--plum);background:transparent;color:var(--plum);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--plum);color:#fff}
+.menu{margin-top:26px;background:#fff;border-radius:22px;padding:10px 26px;box-shadow:0 24px 50px -34px rgba(59,31,43,.5)}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px dashed #e4d3d0}
+.row:last-child{border-bottom:0}
+.row b{font-weight:800}.row small{display:block;color:var(--muted);font-size:13px}
+.row .price{font-family:'Bodoni Moda';font-weight:800;font-size:20px;white-space:nowrap}
+.row button{font:inherit;font-size:13px;font-weight:800;padding:8px 12px;border-radius:999px;border:0;background:var(--rose);color:var(--plum);cursor:pointer;white-space:nowrap}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.team{background:var(--plum);color:#fff}.team .lead{color:rgba(255,255,255,.8)}
+.people{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px}
+.people div{border-top:3px solid var(--rose);padding-top:14px}
+.people h3{font-size:22px;font-weight:500}.people p{font-size:14px;color:rgba(255,255,255,.75)}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.quotes blockquote{font-family:'Bodoni Moda';font-style:italic;font-size:clamp(26px,3vw,34px);line-height:1.15}
+.quotes cite{display:block;font-family:Mulish;font-style:normal;font-size:14px;color:var(--muted);margin-top:12px;font-weight:600}
+.visit{background:var(--blush)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.hours{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:4px 22px;font-size:16px}
+form{background:#fff;border-radius:22px;padding:28px;display:grid;gap:12px}
+label{font-weight:800;font-size:14px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid #dcc9c5;border-radius:10px;background:#fff}
+.demo-note{font-size:14px;color:var(--muted)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px;background:rgba(59,31,43,.97);z-index:9}
+.sticky a{flex:1;text-align:center}.sticky .btn.line{border-color:#fff;color:#fff}
+@media (max-width:860px){.grid,.quotes{grid-template-columns:1fr}.people{grid-template-columns:1fr 1fr}.sticky{display:flex}nav .call{display:none}section{padding:64px 0}.row{grid-template-columns:1fr auto}.row button{grid-column:1/-1;justify-self:start}}
+@media (min-width:861px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){.hero h1 span{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Vida Artistry Salon by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">VIDA <i>Artistry</i></a><a class="call" href="tel:+19082587333">908-258-7333</a></nav>
+
+<header class="hero"><div class="swirl" aria-hidden="true"></div><div class="content">
+ <h1><span>Hair,</span> <span>color</span> <span><em>&amp; glow.</em></span></h1>
+ <p>Cuts, balayage, Hydrafacials, head spa and lashes at Vida Artistry Salon on Chestnut Street in Roselle Park, NJ.</p>
+ <div class="btns"><a class="btn solid" href="#menu">See the menu &amp; prices</a><a class="btn line" href="#book">Request an appointment</a></div>
+ <div class="rating"><span>★★★★★</span> 4.8 on Yelp · 90+ reviews</div>
+</div></header>
+
+<section id="menu"><div class="wrap">
+<h2>Pick a service.</h2>
+<p class="lead">Real prices, straight from the salon's menu. Tap "Book this" and we'll pre-fill your request.</p>
+<div class="tabs" role="tablist" aria-label="Service categories">
+ <button role="tab" aria-selected="true" data-c="cut">Cutting</button>
+ <button role="tab" aria-selected="false" data-c="color">Color</button>
+ <button role="tab" aria-selected="false" data-c="spa">Facials &amp; Head Spa</button>
+ <button role="tab" aria-selected="false" data-c="lash">Lash &amp; Brow</button>
+ <button role="tab" aria-selected="false" data-c="occ">Occasions</button>
+</div>
+<div class="menu" id="list" role="tabpanel" aria-live="polite"></div>
+<p class="note">"&amp; up" prices vary with hair length and thickness. Creative color and color correction are by consultation.</p>
+</div></section>
+
+<section class="team"><div class="wrap">
+<h2>The Vida team.</h2>
+<p class="lead">Led by owner, master stylist and colorist Vanessa Amaral.</p>
+<div class="people">
+ <div><h3>Vanessa</h3><p>Owner · Master Stylist &amp; Colorist</p></div>
+ <div><h3>Juliana</h3><p>Senior Hair Artist</p></div>
+ <div><h3>Lilly</h3><p>Hair Artist</p></div>
+ <div><h3>Sam</h3><p>Hair Artist</p></div>
+ <div><h3>Andreia</h3><p>Esthetician</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>Clients say it best.</h2>
+<div class="quotes">
+ <blockquote>“I was so fortunate to find Vida Artistry.”<cite>Michelle O. · Yelp</cite></blockquote>
+ <blockquote>“Sam was amazing!”<cite>Swathi N. · Yelp</cite></blockquote>
+ <blockquote>“Juliana is an absolute gem!”<cite>Sara M. · Google</cite></blockquote>
+</div></div></section>
+
+<section class="visit" id="book"><div class="wrap grid">
+<div><h2>Come see us.</h2>
+<p class="lead">324 Chestnut Street, Roselle Park, NJ 07204<br><a href="tel:+19082587333">908-258-7333</a> · <a href="mailto:vida.artistry@gmail.com">vida.artistry@gmail.com</a></p>
+<div class="hours"><b>Tuesday</b><span>10:00am – 6:00pm</span><b>Wednesday</b><span>10:00am – 6:30pm</span><b>Thursday</b><span>10:00am – 8:00pm</span><b>Friday</b><span>10:00am – 7:00pm</span><b>Saturday</b><span>10:00am – 5:00pm</span><b>Sun &amp; Mon</b><span>Closed</span></div>
+<p class="lead" style="font-size:16px">Brides: ask about trials, in-salon and travel bridal hair and makeup.</p>
+</div>
+<form id="f" onsubmit="event.preventDefault();document.getElementById('dn').textContent='Demo only — this form doesn\'t send.';">
+<label for="n">Name</label><input id="n" autocomplete="name">
+<label for="p">Phone</label><input id="p" type="tel" autocomplete="tel">
+<label for="s">Service</label><input id="s" placeholder="e.g. Full Balayage">
+<label for="d">Preferred day</label><select id="d"><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select>
+<label for="m">Anything we should know?</label><textarea id="m" rows="3"></textarea>
+<button class="btn solid" type="submit">Request appointment</button>
+<p class="demo-note" id="dn">Demo only — this form doesn't send.</p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Vida Artistry Salon</b> · Roselle Park, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="sticky"><a class="btn solid" style="background:var(--rose);color:var(--plum)" href="tel:+19082587333">Call</a><a class="btn line" href="#book">Book</a></div>
+<script>
+const M={
+cut:[["Women's Haircut","$60 & up"],["Men's Cut","$35 & up"],["Girls (ages 1–10)","$25 & up"]],
+color:[["Full Color","$100 & up"],["Full Color with Haircut","$140 & up"],["Glaze","$80 & up"],["Face Frame Highlights","$110 & up"],["Partial Highlights","$180 & up"],["Full Highlights","$230 & up"],["Full Babylights","$250 & up"],["Full Balayage","$350 & up"],["Root Smudge & Toner","$100 & up"]],
+spa:[["Signature Hydrafacial","$200"],["Deluxe Hydrafacial","$250","Includes booster and LED light therapy"],["Platinum Hydrafacial","$325","Lymphatic drainage, booster & LED light therapy"],["Elevation Facial","$125"],["Signature Head Spa","$120"],["Head Spa + Express Facial","$150"]],
+lash:[["Full Classic Set","$130"],["Full Soft Hybrid Set","$150"],["Full Volume Set","$190"],["Lash Lift and Tint","$120"],["Deluxe Brow Lamination","$120"],["Brow Wax | Lip Wax","$15"]],
+occ:[["Blowout","$45 & up"],["Blowout & Styling","$55 & up"],["Updos","$90 & up"],["Makeup","$125 & up"],["Bridal Hair & Makeup","Please inquire"]]};
+const list=document.getElementById('list');
+function show(c){list.innerHTML=M[c].map(r=>`<div class="row"><div><b>${r[0]}</b>${r[2]?`<small>${r[2]}</small>`:''}</div><span class="price">${r[1]}</span><button type="button" data-s="${r[0]}">Book this</button></div>`).join('');}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));show(b.dataset.c);}));
+list.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.getElementById('s').value=b.dataset.s;document.getElementById('book').scrollIntoView();document.getElementById('n').focus({preventScroll:true});});
+show('cut');
+</script>
+</body></html>
