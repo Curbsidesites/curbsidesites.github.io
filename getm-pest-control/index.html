@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Get'm Pest Control — Jersey City, NJ — Concept Preview</title>
+<meta name="description" content="Residential and commercial pest control in Jersey City and North Jersey: roaches, mice and rats, bed bugs, termites, wasps and more. Concept preview.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,800;75..100,900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#12170f;--moss:#1f2a1a;--lime:#c8f03c;--bone:#f4f2ea;--ink:#12170f;--muted:#5b6156;--line:rgba(18,23,15,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--bone);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Archivo,'Arial Narrow',sans-serif;font-stretch:78%;font-weight:900;line-height:.95;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--night);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Archivo,'Arial Narrow',Arial,sans-serif;font-stretch:78%;font-weight:900;font-size:24px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand i{font-style:normal;color:var(--lime)}
+.call{background:var(--lime);color:var(--ink);text-decoration:none;font-weight:600;padding:11px 18px;border-radius:8px;font-size:15px}
+.hero{padding:30px 0 80px}
+.hero h1{font-size:clamp(58px,13vw,150px);max-width:9ch}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:19px;color:rgba(255,255,255,.75);max-width:520px;margin:20px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 22px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.lime{background:var(--lime);color:var(--ink)}.btn.line{border:2px solid rgba(255,255,255,.6);color:#fff}.btn.dark{background:var(--night);color:#fff}
+.rating{margin-top:26px;font-weight:600;font-size:15px}.rating span{color:var(--lime);letter-spacing:2px}
+section{padding:88px 0}
+h2{font-size:clamp(42px,7vw,80px);max-width:13ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SIGNATURE: pest picker */
+.picker{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:36px}
+.pest{min-width:0;overflow-wrap:break-word;background:#fff;border:2px solid var(--line);border-radius:12px;padding:16px 14px;text-align:left;font:inherit;cursor:pointer;color:var(--ink);transition:transform .15s,border-color .15s,background .15s}
+.pest b{display:block;font-family:Archivo,'Arial Narrow',Arial,sans-serif;font-stretch:78%;font-weight:900;font-size:24px;text-transform:uppercase;line-height:1}
+.pest small{display:block;color:var(--muted);font-size:14px;margin-top:6px;line-height:1.35}
+.pest:hover{border-color:var(--ink)}
+.pest[aria-pressed=true]{background:var(--night);color:#fff;border-color:var(--night);transform:translateY(-3px)}
+.pest[aria-pressed=true] small{color:rgba(255,255,255,.7)}
+.answer{margin-top:18px;background:var(--lime);border-radius:14px;padding:22px;display:none;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.answer.on{display:flex;animation:pop .35s ease-out}
+.answer h3{font-size:32px}.answer p{font-size:16px;max-width:520px}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.answer.on{animation:none}.pest{transition:none}html{scroll-behavior:auto}}
+.dark{background:var(--moss);color:#fff}.dark .lead{color:rgba(255,255,255,.72)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px}
+.cols h3{font-size:30px;color:var(--lime);margin-bottom:10px}
+.cols ul{list-style:none;columns:2;gap:20px}.cols li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12);break-inside:avoid}
+.towns{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.towns span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;background:#fff}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quotes blockquote{font-family:Archivo,'Arial Narrow',Arial,sans-serif;font-stretch:85%;font-weight:800;font-size:clamp(24px,2.8vw,30px);line-height:1.12;border-left:8px solid var(--lime);padding-left:18px}
+.quotes cite{display:block;font-family:'IBM Plex Sans';font-size:14px;font-weight:500;font-style:normal;color:var(--muted);margin-top:10px}
+.book{background:var(--night);color:#fff}.book .lead{color:rgba(255,255,255,.72)}
+.book .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.contact{margin-top:24px;font-weight:600;line-height:2}.contact a{text-decoration:none}
+form{background:#fff;color:var(--ink);border-radius:14px;padding:26px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4d6cd;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:90px}
+.demo-note{font-size:13px;color:var(--muted)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.picker{grid-template-columns:1fr 1fr}.pest b{font-size:20px}.pest small{font-size:13px}.cols,.book .grid,.quotes{grid-template-columns:1fr}section{padding:64px 0}.hero{padding:16px 0 60px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Get'm Pest Control by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top">
+<nav><a class="brand" href="#">Get<i>'</i>m Pest Control</a><a class="call" href="tel:+12016401919">(201) 640-1919</a></nav>
+<header class="hero"><div class="wrap">
+<h1>What's <span>bugging</span> you?</h1>
+<p>Pest control for homes and businesses in Jersey City and across North Jersey. Tell us what you're seeing and we'll take it from there.</p>
+<div class="btns"><a class="btn lime" href="#pick">Tell us what you're seeing</a><a class="btn line" href="tel:+12016401919">Call (201) 640-1919</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 stars on Google from 119 reviews</div>
+</div></header></div>
+
+<section id="pick"><div class="wrap"><h2>What are you seeing?</h2><p class="lead">Pick the closest match. You don't need to be sure, just point us in the right direction.</p>
+<div class="picker" role="group" aria-label="Choose a pest">
+<button class="pest" aria-pressed="false" data-p="Roaches"><b>Roaches</b><small>In the kitchen, bathroom, behind appliances</small></button>
+<button class="pest" aria-pressed="false" data-p="Mice &amp; rats"><b>Mice &amp; rats</b><small>Droppings, gnawing, scratching in the walls</small></button>
+<button class="pest" aria-pressed="false" data-p="Bed bugs"><b>Bed bugs</b><small>Bites in a line, spots on the mattress</small></button>
+<button class="pest" aria-pressed="false" data-p="Ants"><b>Ants</b><small>Trails along counters, windows or floors</small></button>
+<button class="pest" aria-pressed="false" data-p="Termites"><b>Termites</b><small>Swarmers, mud tubes, soft or hollow wood</small></button>
+<button class="pest" aria-pressed="false" data-p="Wasps &amp; hornets"><b>Wasps &amp; hornets</b><small>A nest under the eaves or in the yard</small></button>
+<button class="pest" aria-pressed="false" data-p="Spotted lanternflies"><b>Lantern&shy;flies</b><small>Spotted lanternflies or stink bugs outside</small></button>
+<button class="pest" aria-pressed="false" data-p="Not sure"><b>Not sure</b><small>Something's there. Let us take a look.</small></button>
+</div>
+<div class="answer" id="answer" aria-live="polite"><div><h3 id="aTitle">Roaches. Got it.</h3><p>Book a visit and tell us where you've spotted them. We'll set up a time that works for you.</p></div><a class="btn dark" href="#book">Book this visit</a></div>
+</div></section>
+
+<section class="dark"><div class="wrap"><h2>Homes. Businesses.</h2><p class="lead">Residential and commercial pest control, from a single apartment to a restaurant or warehouse.</p>
+<div class="cols">
+<div><h3>Common calls</h3><ul><li>Roaches</li><li>Mice &amp; rats</li><li>Bed bugs</li><li>Ants</li><li>Termites</li><li>Wasps &amp; hornets</li><li>Carpenter bees</li><li>Spotted lanternflies</li><li>Stink bugs</li><li>Fleas</li><li>Spiders</li><li>Silverfish</li></ul></div>
+<div><h3>Who we work for</h3><ul><li>Houses</li><li>Apartments</li><li>Landlords</li><li>Offices</li><li>Restaurants</li><li>Warehouses</li></ul></div>
+</div></div></section>
+
+<section><div class="wrap"><h2>Where we work</h2><p class="lead">Based in Jersey City, serving Hudson, Bergen, Essex and Passaic County towns, including:</p>
+<div class="towns"><span>Jersey City</span><span>Hoboken</span><span>Kearny</span><span>Newark</span><span>Irvington</span><span>Hackensack</span><span>Teaneck</span><span>Fort Lee</span><span>Bergenfield</span><span>Cresskill</span><span>Closter</span><span>Paterson</span><span>Clifton</span><span>Hawthorne</span></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>What customers say</h2><p class="lead">Short excerpts from public Google reviews. The live site would pull in your latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Friendly service, good work, and a very reasonable price.”<cite>Google review</cite></blockquote>
+<blockquote>“They were on time, professional, and thorough.”<cite>Google review</cite></blockquote>
+<blockquote>“Very responsive and courteous, willing to work around your schedule.”<cite>Google review</cite></blockquote>
+</div></div></section>
+
+<section class="book" id="book"><div class="wrap grid"><div><h2>Book a visit</h2><p class="lead">Tell us what you're seeing and where. We'll call you back to set a time.</p>
+<p class="contact">Phone: <a href="tel:+12016401919">(201) 640-1919</a><br>Email: <a href="mailto:getmpestcontrol@gmail.com">getmpestcontrol@gmail.com</a><br>Jersey City, NJ</p></div>
+<form id="bf">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>What are you seeing?<select id="pestSel"><option>Roaches</option><option>Mice &amp; rats</option><option>Bed bugs</option><option>Ants</option><option>Termites</option><option>Wasps &amp; hornets</option><option>Spotted lanternflies</option><option>Not sure</option></select></label>
+<label>Home or business?<select><option>Home / apartment</option><option>Business</option></select></label>
+<label>Details<textarea placeholder="Where you've seen them, town, best time to reach you…"></textarea></label>
+<button class="btn lime" type="submit">Request a visit</button><p class="demo-note" id="bn">Demo only: this form doesn't send anything.</p></form></div></section>
+
+<footer><div class="wrap"><span><b>Get'm Pest Control</b> · Jersey City, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn dark" href="tel:+12016401919">Call</a><a class="btn lime" href="#pick">Book a visit</a></div>
+<script>
+const ans=document.getElementById('answer'),t=document.getElementById('aTitle'),sel=document.getElementById('pestSel');
+document.querySelectorAll('.pest').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.pest').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const p=b.dataset.p;t.textContent=p==='Not sure'?'No problem. We\'ll figure it out.':p+'. Got it.';
+ sel.value=p;ans.classList.remove('on');void ans.offsetWidth;ans.classList.add('on');
+}));
+document.getElementById('bf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('bn').textContent='Demo only: on the live site this would send your request to Get\'m Pest Control.';});
+</script>
+</body></html>
