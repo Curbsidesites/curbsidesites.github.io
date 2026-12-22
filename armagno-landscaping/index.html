@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Armagno Landscaping, Totowa NJ | Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#173d2a;--green2:#24553b;--grass:#5e9a4c;--cream:#f4ecda;--paper:#faf6ec;--gold:#c8962b;--goldlt:#e8c871;--ink:#18231c;--muted:#5d665e}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Red Hat Text',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#0f2219;color:#efe6cf;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green);font-family:'Playfair Display',serif;font-weight:900;font-size:22px;line-height:1}
+.brand i{width:34px;height:34px;border-radius:50%;background:var(--green);display:grid;place-items:center;color:var(--goldlt);font-style:normal;font-size:18px}
+.call{background:var(--gold);color:#1b1407;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;font-size:15px;white-space:nowrap}
+/* HERO: mower stripes the lawn */
+.hero{position:relative;min-height:80vh;display:flex;align-items:center;background:var(--green);color:var(--cream);overflow:hidden}
+.stripes{position:absolute;inset:0;display:grid;grid-template-columns:repeat(8,1fr)}
+.stripes span{background:linear-gradient(var(--green2),var(--green2));background-size:100% 0;background-repeat:no-repeat;animation:mow .9s ease-out forwards}
+.stripes span:nth-child(even){background-image:linear-gradient(#1c4831,#1c4831)}
+@keyframes mow{to{background-size:100% 100%}}
+.mower{position:absolute;top:0;width:12.5%;height:100%;pointer-events:none}
+.mower b{position:absolute;left:50%;width:46px;height:34px;margin-left:-23px;background:var(--gold);border-radius:8px 8px 4px 4px;animation:drive 7.2s linear forwards;box-shadow:0 6px 0 #8a6519}
+@keyframes drive{0%{top:-40px}12%{top:100%}12.01%{opacity:0}100%{opacity:0}}
+.hero .content{position:relative;z-index:2;padding:70px 22px;max-width:1120px;margin:0 auto;width:100%}
+.tag{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--goldlt);border:1px solid rgba(232,200,113,.5);padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(50px,9.5vw,116px);font-weight:900;max-width:12ch;margin-top:18px}
+.hero h1 em{color:var(--goldlt);font-style:italic;font-weight:700}
+.hero p{font-size:19px;max-width:540px;margin:20px 0 28px;color:#e7dec7}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:10px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.gold{background:var(--gold);color:#1b1407}
+.btn.line{border:2px solid var(--cream);color:var(--cream)}
+.rating{margin-top:26px;font-weight:500;color:#e7dec7}
+.rating b{color:var(--goldlt);letter-spacing:2px;margin-right:6px}
+@media (prefers-reduced-motion:reduce){.stripes span{animation:none;background-size:100% 100%}.mower{display:none}html{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(38px,5.6vw,62px);font-weight:900;max-width:16ch;color:var(--green)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* PLAN YOUR YARD */
+.plan{background:var(--cream)}
+.plan-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:start;margin-top:38px}
+.yard{width:100%;border-radius:20px;display:block;background:#cfe4ea;box-shadow:0 30px 60px -36px rgba(23,61,42,.6)}
+.layer{opacity:0;transition:opacity .5s ease}
+.layer.on{opacity:1}
+.chips{display:grid;gap:10px}
+.chip{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:#fff;border:2px solid transparent;border-radius:14px;padding:14px 16px;font:inherit;cursor:pointer;color:var(--ink)}
+.chip i{flex:none;width:26px;height:26px;border-radius:7px;border:2px solid var(--green);display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px;font-weight:700}
+.chip[aria-pressed=true]{border-color:var(--green)}
+.chip[aria-pressed=true] i{background:var(--green)}
+.chip strong{display:block;font-size:17px}
+.chip>span{color:var(--ink)}.chip span span{display:block;font-size:14px;color:var(--muted)}
+.summary{margin-top:16px;font-weight:500;color:var(--green)}
+.summary a{color:var(--green);font-weight:700}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svc div{padding:24px 0;border-top:1px solid rgba(23,61,42,.18)}
+.svc h3{font-size:28px;color:var(--green);margin-bottom:6px}
+.svc p{color:var(--muted);font-size:16px}
+/* FAMILY */
+.family{background:var(--green);color:var(--cream)}
+.family h2{color:var(--cream)}
+.fam-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.family p{color:#ddd3bb;font-size:18px;margin-top:16px;max-width:520px}
+.gen{display:grid;gap:14px}
+.gen div{border:1px solid rgba(232,200,113,.4);border-radius:16px;padding:20px 22px}
+.gen b{font-family:'Playfair Display',serif;font-size:30px;color:var(--goldlt);display:block;line-height:1.1}
+.gen span{color:#ddd3bb;font-size:15px}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+blockquote{background:#fff;border-radius:18px;padding:28px;font-family:'Playfair Display',serif;font-size:26px;font-weight:700;line-height:1.2;color:var(--green);border-top:6px solid var(--gold)}
+blockquote cite{display:block;font-family:'Red Hat Text';font-style:normal;font-size:15px;font-weight:500;color:var(--muted);margin-top:14px}
+/* FORM */
+.quote{background:var(--cream)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{background:#fff;border-radius:20px;padding:28px;display:grid;gap:13px;box-shadow:0 30px 60px -34px rgba(23,61,42,.5)}
+label{font-size:14px;font-weight:700;color:var(--green)}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d8d0bd;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:96px}
+.demo-msg{display:none;font-size:14px;background:#edf3e6;color:var(--green);padding:12px;border-radius:10px}
+.contact{margin-top:24px;display:grid;gap:8px;font-weight:500}
+.contact a{color:var(--green);font-weight:700;text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .plan-grid,.fam-grid,.quote .grid,.svc,.quotes{grid-template-columns:1fr}
+ section{padding:64px 0}.hero{min-height:72vh}
+ nav .call{display:none}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--paper);box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}
+ .callbar a{flex:1}
+ body{padding-bottom:74px}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Armagno Landscaping by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><i aria-hidden="true">A</i>Armagno Landscaping</a><a class="call" href="tel:+18622876206">Call or text (862) 287-6206</a></nav>
+
+<header class="hero">
+ <div class="stripes" aria-hidden="true"><span></span><span style="animation-delay:.25s"></span><span style="animation-delay:.5s"></span><span style="animation-delay:.75s"></span><span style="animation-delay:1s"></span><span style="animation-delay:1.25s"></span><span style="animation-delay:1.5s"></span><span style="animation-delay:1.75s"></span></div>
+ <div class="content">
+  <span class="tag">Totowa, NJ · Family run since the '70s</span>
+  <h1>Sharp lawns. <em>Solid</em> stonework.</h1>
+  <p>Lawn care, landscaping, hardscaping, irrigation and snow removal across Passaic, Bergen, Essex and Morris County.</p>
+  <div class="btns"><a class="btn gold" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+18622876206">Call (862) 287-6206</a></div>
+  <p class="rating"><b>★★★★★</b>4.9 stars from 32 Google reviews</p>
+ </div>
+</header>
+
+<section class="plan" id="plan"><div class="wrap">
+ <h2>Plan your yard</h2>
+ <p class="lead">Tap what you'd like done and watch the yard come together. Then send the list to Chris for a free estimate.</p>
+ <div class="plan-grid">
+  <svg class="yard" viewBox="0 0 600 420" role="img" aria-label="Illustration of a backyard that changes as services are selected">
+   <rect width="600" height="420" fill="#cfe4ea"/>
+   <rect x="0" y="0" width="600" height="120" fill="#cfe4ea"/>
+   <rect x="40" y="40" width="230" height="120" fill="#ece3cf"/><polygon points="25,48 155,0 285,48" fill="#6d4a37"/>
+   <rect x="95" y="80" width="44" height="40" fill="#b7d2da" stroke="#fff" stroke-width="4"/><rect x="180" y="95" width="40" height="65" fill="#173d2a"/>
+   <!-- base lawn: shaggy -->
+   <rect id="lawnBase" y="160" width="600" height="260" fill="#9aa85a"/>
+   <g fill="#8a984c"><circle cx="80" cy="300" r="14"/><circle cx="380" cy="250" r="12"/><circle cx="520" cy="360" r="15"/><circle cx="250" cy="380" r="11"/></g>
+   <!-- lawn care -->
+   <g class="layer" id="L-lawn"><rect y="160" width="600" height="260" fill="#5e9a4c"/><path d="M0 195H600M0 255H600M0 315H600M0 375H600" stroke="#6eaa5a" stroke-width="30"/></g>
+   <!-- hardscape -->
+   <g class="layer" id="L-hard"><rect x="120" y="165" width="200" height="90" rx="4" fill="#cbbfa6"/><path d="M120 195H320M120 225H320M170 165V255M220 165V255M270 165V255" stroke="#b3a689" stroke-width="3"/><path d="M190 255 L170 420 H240 L250 255Z" fill="#cbbfa6"/><path d="M180 300H245M176 340H243M172 380H241" stroke="#b3a689" stroke-width="3"/><rect x="380" y="330" width="200" height="22" fill="#9c8f78"/><rect x="380" y="352" width="200" height="22" fill="#8c806a"/></g>
+   <!-- beds & mulch -->
+   <g class="layer" id="L-beds"><ellipse cx="470" cy="215" rx="100" ry="34" fill="#5a3826"/><circle cx="420" cy="200" r="22" fill="#2f6b38"/><circle cx="470" cy="192" r="27" fill="#3b7a42"/><circle cx="525" cy="202" r="21" fill="#2f6b38"/><circle cx="440" cy="228" r="6" fill="#f2b8c6"/><circle cx="500" cy="230" r="6" fill="#f6d26b"/><circle cx="465" cy="232" r="6" fill="#f2b8c6"/><ellipse cx="70" cy="300" rx="55" ry="26" fill="#5a3826"/><circle cx="55" cy="290" r="18" fill="#3b7a42"/><circle cx="88" cy="292" r="16" fill="#2f6b38"/></g>
+   <!-- irrigation -->
+   <g class="layer" id="L-water"><g fill="none" stroke="#7cc4e6" stroke-width="3" stroke-linecap="round"><path d="M360 300 q20 -30 40 0"/><path d="M350 300 q30 -50 60 0"/><path d="M500 280 q20 -30 40 0"/><path d="M490 280 q30 -50 60 0"/></g><circle cx="380" cy="300" r="5" fill="#4c5a56"/><circle cx="520" cy="280" r="5" fill="#4c5a56"/></g>
+   <!-- snow -->
+   <g class="layer" id="L-snow"><rect y="160" width="600" height="260" fill="#eef3f6" opacity=".92"/><path d="M190 255 L170 420 H240 L250 255Z" fill="#a8a29a"/><g fill="#fff"><circle cx="60" cy="40" r="4"/><circle cx="330" cy="70" r="3"/><circle cx="420" cy="30" r="4"/><circle cx="540" cy="90" r="3"/><circle cx="480" cy="60" r="4"/><circle cx="300" cy="20" r="3"/></g><path d="M240 400 l12 -6 M232 360 l12 -6 M226 320 l12 -6" stroke="#c8962b" stroke-width="4" stroke-linecap="round"/></g>
+  </svg>
+  <div>
+   <div class="chips" role="group" aria-label="Services to add to the yard">
+    <button class="chip" data-l="L-lawn" aria-pressed="false"><i aria-hidden="true">✓</i><span><strong>Lawn care &amp; maintenance</strong><span>Mowing, edging, aeration, seasonal cleanups</span></span></button>
+    <button class="chip" data-l="L-beds" aria-pressed="false"><i aria-hidden="true">✓</i><span><strong>Landscaping &amp; design</strong><span>Mulching, flower beds, shrub trimming, sod</span></span></button>
+    <button class="chip" data-l="L-hard" aria-pressed="false"><i aria-hidden="true">✓</i><span><strong>Hardscaping</strong><span>Patios, walkways, retaining walls, stonework</span></span></button>
+    <button class="chip" data-l="L-water" aria-pressed="false"><i aria-hidden="true">✓</i><span><strong>Irrigation</strong><span>Sprinkler installation, maintenance, repair</span></span></button>
+    <button class="chip" data-l="L-snow" aria-pressed="false"><i aria-hidden="true">✓</i><span><strong>Snow &amp; ice removal</strong><span>Plowing, salting, de-icing</span></span></button>
+   </div>
+   <p class="summary" id="summary" aria-live="polite">Nothing picked yet. Start with the lawn.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2>One crew for the whole property</h2>
+ <p class="lead">Residential and commercial, all four seasons.</p>
+ <div class="svc">
+  <div><h3>Lawn care &amp; maintenance</h3><p>Mowing, edging, aeration and seasonal cleanups.</p></div>
+  <div><h3>Landscaping &amp; design</h3><p>Mulching, flower beds, shrub trimming and sod.</p></div>
+  <div><h3>Hardscaping</h3><p>Patios, walkways, retaining walls and stonework.</p></div>
+  <div><h3>Irrigation</h3><p>Sprinkler installation, maintenance and repair.</p></div>
+  <div><h3>Commercial maintenance</h3><p>Ongoing care for commercial properties.</p></div>
+  <div><h3>Snow &amp; ice removal</h3><p>Plowing, salting and de-icing.</p></div>
+ </div>
+</div></section>
+
+<section class="family"><div class="wrap fam-grid">
+ <div><h2>A family name on every job</h2>
+ <p>Chris's grandfather Sam started the business in the '70s. Today Chris runs it, carrying on the same tradition of quality work in Totowa and across North Jersey.</p></div>
+ <div class="gen">
+  <div><b>Sam</b><span>Founder · started the business in the '70s</span></div>
+  <div><b>Chris</b><span>Owner · lawn care, hardscaping and commercial maintenance</span></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>What customers say</h2>
+ <p class="lead">Short excerpts from public Google reviews. The live site could keep this section filled with the latest ones automatically.</p>
+ <div class="quotes">
+  <blockquote>“Chris and his crew are honest and timely.”<cite>David G., Google review</cite></blockquote>
+  <blockquote>“Chris and his team are great!”<cite>Hassan, Google review</cite></blockquote>
+  <blockquote>“Chris has excellent communication and the best service”<cite>John A., Google review</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+ <div><h2>Get a free estimate</h2><p class="lead">Tell Chris what you need. He'll get back to you to set up a time.</p>
+  <div class="contact"><span>Call or text: <a href="tel:+18622876206">(862) 287-6206</a></span><span>Email: <a href="mailto:chris@armagnolandscaping.com">chris@armagnolandscaping.com</a></span><span>Based in Totowa, NJ</span></div></div>
+ <form id="qf" novalidate>
+  <label>Name<input name="name" autocomplete="name"></label>
+  <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Town<input name="town" autocomplete="address-level2" placeholder="e.g. Totowa, Wayne, Little Falls"></label>
+  <label>Services<input name="svc" id="svcField" placeholder="Pick some above, or type here"></label>
+  <label>Details<textarea name="msg" placeholder="Property size, timing, anything else…"></textarea></label>
+  <button class="btn gold" type="submit">Request my estimate</button>
+  <p class="demo-msg" id="dm" role="status">Demo only: on the live site, this would send your request straight to Chris.</p>
+ </form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Armagno Landscaping LLC</b> · Totowa, NJ · <span id="yr">2026</span></span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn gold" href="tel:+18622876206">Call</a><a class="btn" style="background:var(--green);color:var(--cream)" href="#quote">Free estimate</a></div>
+
+<script>
+// mower: one per stripe, staggered
+(function(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var h=document.querySelector('.hero');
+ for(var i=0;i<8;i++){var m=document.createElement('div');m.className='mower';m.setAttribute('aria-hidden','true');m.style.left=(i*12.5)+'%';var b=document.createElement('b');b.style.animationDuration='7.2s';b.style.animationDelay=(i*.25)+'s';m.appendChild(b);h.appendChild(m);}
+})();
+var chips=[].slice.call(document.querySelectorAll('.chip'));
+function update(){
+ var picked=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'}).map(function(c){return c.querySelector('strong').textContent});
+ var s=document.getElementById('summary');
+ if(!picked.length){s.textContent='Nothing picked yet. Start with the lawn.';}
+ else{s.innerHTML='Your list: '+picked.join(', ')+'. <a href="#quote">Send it for an estimate</a>';}
+ document.getElementById('svcField').value=picked.join(', ');
+}
+chips.forEach(function(c){c.addEventListener('click',function(){
+ var on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);
+ document.getElementById(c.dataset.l).classList.toggle('on',on);update();
+})});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dm').style.display='block'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body></html>

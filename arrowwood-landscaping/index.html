@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Arrowwood Landscaping, Fair Lawn NJ | Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;0,700;1,600&family=Commissioner:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3a2b;--deep:#142619;--moss:#4f7a4a;--cream:#f6f0e1;--paper:#fbf8f0;--gold:#d3a43a;--goldsoft:#ecd28d;--ink:#1d261f;--muted:#5b6459}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Commissioner,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:700;line-height:.98;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--deep);color:#f3ecd9;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Cormorant,serif;font-weight:700;font-size:25px;text-decoration:none;color:var(--forest);line-height:1}
+.brand small{display:block;font-family:Commissioner;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-top:4px}
+.call{background:var(--forest);color:var(--cream);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{position:relative;background:var(--forest);color:var(--cream);overflow:hidden}
+.hero .content{position:relative;z-index:2;padding:72px 22px 210px;max-width:1120px;margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--goldsoft);font-weight:700}
+.hero h1{font-size:clamp(52px,10vw,118px);max-width:12ch;margin-top:14px}
+.hero h1 em{font-style:italic;color:var(--goldsoft);font-weight:600}
+.hero p{font-size:19px;max-width:520px;margin:22px 0 28px;color:#e9e2cf}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.line{border:2px solid var(--cream);color:var(--cream)}
+.rating{margin-top:26px;font-weight:500;color:#e9e2cf;font-size:15px}
+.rating b{color:var(--goldsoft);letter-spacing:2px;margin-right:6px}
+.lawn{position:absolute;left:0;right:0;bottom:0;height:190px;z-index:1}
+.lawn svg{width:100%;height:100%;display:block}
+.blade{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:grow 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes grow{to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.blade{animation:none;transform:none}html{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(40px,6vw,66px);max-width:15ch;color:var(--forest)}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SEASONS */
+.seasons{background:var(--cream)}
+.tabs{display:inline-flex;gap:6px;background:#fff;border-radius:999px;padding:6px;margin-top:30px;box-shadow:0 10px 30px -18px rgba(20,38,25,.5);flex-wrap:wrap}
+.tab{border:0;background:transparent;font:inherit;font-weight:700;font-size:16px;padding:11px 20px;border-radius:999px;cursor:pointer;color:var(--forest)}
+.tab[aria-selected=true]{background:var(--forest);color:var(--cream)}
+.season-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;margin-top:34px}
+.yard{width:100%;border-radius:22px;overflow:hidden;display:block;background:#cfe3e8}
+.yard *{transition:fill .7s ease,opacity .7s ease,transform .7s ease}
+.panel h3{font-size:40px;color:var(--forest)}
+.panel p{color:var(--muted);margin:10px 0 18px}
+.panel ul{list-style:none;display:grid;gap:10px}
+.panel li{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:14px;padding:13px 16px;font-weight:500}
+.panel li::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--gold);margin-top:7px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e6dfcc;border-radius:20px;padding:26px}
+.card .num{font-family:Cormorant,serif;font-size:42px;color:var(--gold);line-height:1;font-weight:700}
+.card h3{font-size:30px;color:var(--forest);margin:10px 0 8px}
+.card p{color:var(--muted);font-size:16px}
+/* STORY */
+.story{background:var(--forest);color:var(--cream)}
+.story h2{color:var(--cream)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.story p{color:#e2dbc6;font-size:18px;margin-top:16px;max-width:520px}
+.since{font-family:Cormorant,serif;font-size:clamp(110px,18vw,220px);line-height:.85;color:var(--goldsoft);font-weight:700;font-style:italic}
+.since small{display:block;font-family:Commissioner;font-style:normal;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#cfc7b0;margin-top:14px;font-weight:500}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;gap:30px}
+blockquote{font-family:Cormorant,serif;font-size:clamp(32px,4.6vw,52px);font-weight:600;font-style:italic;line-height:1.08;max-width:22ch;color:var(--forest);border-left:6px solid var(--gold);padding-left:24px}
+blockquote cite{display:block;font-family:Commissioner;font-style:normal;font-size:15px;font-weight:500;color:var(--muted);margin-top:12px}
+/* QUOTE FORM */
+.quote{background:var(--cream)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{background:#fff;border-radius:22px;padding:28px;display:grid;gap:13px;box-shadow:0 30px 60px -34px rgba(20,38,25,.45)}
+label{font-size:14px;font-weight:700;color:var(--forest)}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d9d3c2;border-radius:12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:96px}
+.demo-msg{font-size:14px;color:var(--forest);background:#eef3e8;border-radius:10px;padding:12px;display:none}
+.contact{margin-top:24px;display:grid;gap:8px;font-weight:500}
+.contact a{text-decoration:none;color:var(--forest);font-weight:700}
+footer{padding:34px 0;font-size:14px;color:var(--muted);background:var(--paper)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .season-grid,.story-grid,.quote .grid{grid-template-columns:1fr}
+ .svc{grid-template-columns:1fr}
+ section{padding:64px 0}
+ .hero .content{padding:48px 22px 170px}
+ .lawn{height:150px}
+ nav .call{display:none}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--paper);box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}
+ .callbar a{flex:1}
+ body{padding-bottom:74px}
+ .tabs{display:flex;width:100%}.tab{flex:1;padding:11px 8px}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Arrowwood Landscaping by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Arrowwood<small>Landscape Design · Fair Lawn, NJ</small></a><a class="call" href="tel:+12017941744">(201) 794-1744</a></nav>
+
+<header class="hero">
+ <div class="content">
+  <p class="eyebrow">Fair Lawn, NJ · Since 1990</p>
+  <h1>Yards that grow <em>greener</em> the organic way.</h1>
+  <p>Landscape design, lawn and garden maintenance, and organic lawn care, built around your property and the seasons.</p>
+  <div class="btns"><a class="btn gold" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+12017941744">Call (201) 794-1744</a></div>
+  <p class="rating"><b>★★★★★</b>4.8 stars across 18 public reviews</p>
+ </div>
+ <div class="lawn" aria-hidden="true"><svg id="grass" viewBox="0 0 1200 190" preserveAspectRatio="none"></svg></div>
+</header>
+
+<section class="seasons" id="seasons"><div class="wrap">
+ <h2>What your yard needs this season</h2>
+ <p class="lead">Pick a season to see how Arrowwood looks after a property through the year.</p>
+ <div class="tabs" role="tablist" aria-label="Seasons">
+  <button class="tab" role="tab" id="t-spring" aria-controls="season-panel" aria-selected="true" data-s="spring">Spring</button>
+  <button class="tab" role="tab" id="t-summer" aria-controls="season-panel" aria-selected="false" data-s="summer" tabindex="-1">Summer</button>
+  <button class="tab" role="tab" id="t-fall" aria-controls="season-panel" aria-selected="false" data-s="fall" tabindex="-1">Fall</button>
+ </div>
+ <div class="season-grid">
+  <svg class="yard" viewBox="0 0 600 400" role="img" aria-label="Illustration of a front yard that changes with the season">
+   <rect id="sky" width="600" height="400" fill="#d8ecf0"/>
+   <circle id="sun" cx="500" cy="80" r="38" fill="#f3d27a"/>
+   <rect x="170" y="120" width="250" height="150" fill="#efe6d2"/>
+   <polygon points="150,125 295,50 440,125" fill="#7b4f3a"/>
+   <rect x="270" y="190" width="50" height="80" fill="#1f3a2b"/>
+   <rect x="195" y="150" width="50" height="44" fill="#bcd6dc" stroke="#fff" stroke-width="5"/>
+   <rect x="345" y="150" width="50" height="44" fill="#bcd6dc" stroke="#fff" stroke-width="5"/>
+   <rect id="lawnA" y="262" width="600" height="138" fill="#7fb069"/>
+   <path id="stripes" d="M0 300 H600 M0 335 H600 M0 370 H600" stroke="#6a9c56" stroke-width="16" opacity=".55"/>
+   <path d="M255 270 L230 400 H360 L335 270Z" fill="#d9cdb3"/>
+   <path d="M240 330 H350 M236 360 H354" stroke="#c4b697" stroke-width="3"/>
+   <ellipse cx="110" cy="275" rx="95" ry="20" fill="#5a3b2a" id="bed1"/>
+   <ellipse cx="490" cy="275" rx="95" ry="20" fill="#5a3b2a" id="bed2"/>
+   <g id="shrubs"><circle cx="70" cy="258" r="28" fill="#3f7040"/><circle cx="120" cy="250" r="34" fill="#4a7d47"/><circle cx="470" cy="252" r="32" fill="#3f7040"/><circle cx="525" cy="258" r="27" fill="#4a7d47"/></g>
+   <g id="flowers"><circle cx="60" cy="278" r="6" fill="#f2a7b5"/><circle cx="90" cy="281" r="6" fill="#f7d36b"/><circle cx="150" cy="280" r="6" fill="#f2a7b5"/><circle cx="450" cy="280" r="6" fill="#f7d36b"/><circle cx="500" cy="282" r="6" fill="#f2a7b5"/><circle cx="545" cy="279" r="6" fill="#f7d36b"/></g>
+   <rect x="560" y="150" width="14" height="120" fill="#5b4636"/>
+   <circle id="tree" cx="567" cy="130" r="52" fill="#4f8a4a"/>
+   <g id="leaves" opacity="0"><circle cx="420" cy="320" r="7" fill="#d9822b"/><circle cx="470" cy="350" r="6" fill="#c2552d"/><circle cx="520" cy="310" r="7" fill="#e3a83a"/><circle cx="160" cy="345" r="6" fill="#d9822b"/><circle cx="90" cy="320" r="7" fill="#c2552d"/><circle cx="560" cy="370" r="6" fill="#e3a83a"/></g>
+  </svg>
+  <div class="panel" id="season-panel" role="tabpanel" aria-labelledby="t-spring" aria-live="polite">
+   <h3 id="s-title">Spring wake-up</h3>
+   <p id="s-text">Clear out winter, feed the soil and get the beds ready.</p>
+   <ul id="s-list"></ul>
+   <p class="note">Every property is different. Arrowwood will recommend a plan after seeing yours.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2>Design, care and everything in between</h2>
+ <p class="lead">One crew for the whole yard, from the first drawing to the weekly cut.</p>
+ <div class="svc">
+  <div class="card"><span class="num">01</span><h3>Landscape design</h3><p>On-site consultations and rendered drawings, so you can see the plan before anything goes in the ground.</p></div>
+  <div class="card"><span class="num">02</span><h3>Lawn &amp; garden care</h3><p>Lawn cutting, aeration, shrub trimming, and spring and fall cleanups.</p></div>
+  <div class="card"><span class="num">03</span><h3>Organic lawn applications</h3><p>An organic approach to feeding your lawn and garden, in place of harsh chemicals.</p></div>
+  <div class="card"><span class="num">04</span><h3>Hardscaping</h3><p>Pavers, retaining walls, stoops and steps.</p></div>
+  <div class="card"><span class="num">05</span><h3>Ponds &amp; water features</h3><p>Water features that make the yard feel calm.</p></div>
+  <div class="card"><span class="num">06</span><h3>Exterior extras</h3><p>Power washing, driveway sealing and gutter cleaning.</p></div>
+ </div>
+</div></section>
+
+<section class="story"><div class="wrap story-grid">
+ <div class="since">1990<small>Founded in Fair Lawn, NJ</small></div>
+ <div><h2>Rooted in Fair Lawn for more than three decades</h2>
+ <p>Brian Blecher started Arrowwood Landscape Design in the spring of 1990. He studied Environmental Studies with a focus on landscape design and is a certified landscape technician.</p>
+ <p>Arrowwood pairs that design background with an organic approach to lawn and garden care.</p></div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>What neighbors say</h2>
+ <p class="lead">Arrowwood holds 4.8 stars across 18 public reviews. Here is one, quoted as written. The live site could pull in the latest Google reviews automatically.</p>
+ <div class="quotes">
+  <blockquote>“They are wonderful! Brian &amp; team maintain my mothers property in Fair Lawn.”<cite>Helen, Insider Pages review</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+ <div><h2>Get a free estimate</h2><p class="lead">Tell us a little about the yard. We'll call you back to set up a visit.</p>
+  <div class="contact"><span>Phone: <a href="tel:+12017941744">(201) 794-1744</a></span><span>Email: <a href="mailto:service@arrowwoodlandscaping.com">service@arrowwoodlandscaping.com</a></span><span>Based in Fair Lawn, NJ</span></div></div>
+ <form id="qf" novalidate>
+  <label>Name<input name="name" autocomplete="name"></label>
+  <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Town<input name="town" autocomplete="address-level2" placeholder="e.g. Fair Lawn"></label>
+  <label>What do you need?<select name="svc"><option>Landscape design</option><option>Lawn &amp; garden maintenance</option><option>Organic lawn applications</option><option>Hardscaping</option><option>Ponds &amp; water features</option><option>Power washing / driveway sealing</option><option>Something else</option></select></label>
+  <label>Details<textarea name="msg" placeholder="Size of the yard, what you'd like done, timing…"></textarea></label>
+  <button class="btn gold" type="submit">Request my estimate</button>
+  <p class="demo-msg" id="dm" role="status">Demo only: on the live site, this would send your request straight to Arrowwood.</p>
+ </form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Arrowwood Landscaping</b> · Fair Lawn, NJ · <span id="yr">2026</span></span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn gold" href="tel:+12017941744">Call</a><a class="btn" style="background:var(--forest);color:var(--cream)" href="#quote">Free estimate</a></div>
+
+<script>
+// Grass blades
+(function(){
+ var svg=document.getElementById('grass'),ns='http://www.w3.org/2000/svg',out='';
+ var cols=['#2f5a37','#3a6b3f','#4f7a4a','#5f8f52','#365f3a'];
+ for(var i=0;i<170;i++){
+  var x=i*7.1+Math.random()*4,h=70+Math.random()*110,w=6+Math.random()*6,lean=(Math.random()-.5)*26;
+  var d='M'+x+' 190 Q'+(x+lean*.4)+' '+(190-h*.55)+' '+(x+lean)+' '+(190-h)+' Q'+(x+w*.6+lean*.4)+' '+(190-h*.5)+' '+(x+w)+' 190Z';
+  out+='<path class="blade" d="'+d+'" fill="'+cols[i%5]+'" style="animation-delay:'+(Math.random()*.7).toFixed(2)+'s"/>';
+ }
+ svg.innerHTML=out;
+})();
+// Seasons
+var S={
+ spring:{t:'Spring wake-up',p:'Clear out winter, feed the soil and get the beds ready.',l:['Spring cleanup of beds and lawn','Aeration to help the lawn breathe','Organic lawn application to start the season','Planting and fresh bed edges'],sky:'#d8ecf0',sun:'#f3d27a',lawn:'#8cc46f',str:'#78ad5d',tree:'#8cc46f',shr:['#4f8a4a','#5c9a55'],fl:1,lv:0},
+ summer:{t:'Summer upkeep',p:'Keep it cut, trimmed and looking sharp all season.',l:['Regular lawn cutting','Shrub trimming','Organic care for lawn and garden','Pond and water feature upkeep'],sky:'#bfe1ef',sun:'#f6c445',lawn:'#5f9d4f',str:'#4f8a42',tree:'#3f7a3f',shr:['#2f6234','#3a7040'],fl:1,lv:0},
+ fall:{t:'Fall cleanup',p:'Leaves down, beds tidy, lawn ready to rest.',l:['Fall cleanup of leaves and debris','Shrub trimming before winter','Gutter cleaning','Driveway sealing'],sky:'#ead9c4',sun:'#eaa55a',lawn:'#8fa05a',str:'#7e8f4c',tree:'#d07a2f',shr:['#6b7a3a','#8a6f33'],fl:0,lv:1}
+};
+var tabs=[].slice.call(document.querySelectorAll('.tab'));
+function show(k){
+ var s=S[k];
+ document.getElementById('s-title').textContent=s.t;
+ document.getElementById('s-text').textContent=s.p;
+ document.getElementById('s-list').innerHTML=s.l.map(function(x){return '<li>'+x+'</li>'}).join('');
+ document.getElementById('sky').setAttribute('fill',s.sky);
+ document.getElementById('sun').setAttribute('fill',s.sun);
+ document.getElementById('lawnA').setAttribute('fill',s.lawn);
+ document.getElementById('stripes').setAttribute('stroke',s.str);
+ document.getElementById('tree').setAttribute('fill',s.tree);
+ [].slice.call(document.querySelectorAll('#shrubs circle')).forEach(function(c,i){c.setAttribute('fill',s.shr[i%2])});
+ document.getElementById('flowers').style.opacity=s.fl;
+ document.getElementById('leaves').style.opacity=s.lv;
+ tabs.forEach(function(t){var on=t.dataset.s===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)document.getElementById('season-panel').setAttribute('aria-labelledby',t.id)});
+}
+tabs.forEach(function(t,i){
+ t.addEventListener('click',function(){show(t.dataset.s)});
+ t.addEventListener('keydown',function(e){
+  var j=e.key==='ArrowRight'?(i+1)%tabs.length:e.key==='ArrowLeft'?(i-1+tabs.length)%tabs.length:-1;
+  if(j>-1){e.preventDefault();tabs[j].focus();show(tabs[j].dataset.s)}
+ });
+});
+show('spring');
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dm').style.display='block'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body></html>

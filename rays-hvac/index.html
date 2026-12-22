@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ray's HVAC, Union NJ: Concept Preview</title>
+<meta name="description" content="Concept preview for Ray's HVAC: residential, commercial and industrial heating and cooling in Union, NJ.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;900&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10212e;--slate:#2b3d4c;--frost:#eef6fa;--ice:#a9dcf0;--icy:#5fb7dc;--ember:#e8541e;--glow:#ff9a3c;--muted:#5a6a76;--line:rgba(16,33,46,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--frost);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1;letter-spacing:-.025em}
+a{color:inherit}:focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1140px;margin:0 auto}
+.brand{font-family:Outfit,system-ui,sans-serif;font-weight:900;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.brand b{color:var(--ember)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px}
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:40px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(48px,8.4vw,104px);font-weight:900;max-width:10ch}
+.hero h1 .cold{color:var(--icy)}.hero h1 .warm{color:var(--ember)}
+.hero p{font-size:19px;max-width:520px;margin:20px 0 28px;color:var(--slate)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--ember);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.rating{margin-top:26px;font-weight:700;color:var(--slate)}.rating span{color:var(--ember);letter-spacing:2px}
+/* thermostat */
+.dial-wrap{position:relative;display:grid;place-items:center}
+.halo{position:absolute;width:118%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--ice) 0%,transparent 62%);transition:background 1.8s ease}
+.halo.warm{background:radial-gradient(circle,rgba(255,154,60,.55) 0%,transparent 62%)}
+.dial{position:relative;width:min(380px,82vw);aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 40px 80px -40px rgba(16,33,46,.45),inset 0 0 0 12px var(--frost)}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}
+#arc{transition:stroke-dashoffset .1s linear}
+.readout{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.readout small{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.temp{font-family:Outfit,system-ui,sans-serif;font-weight:900;font-size:clamp(76px,16vw,124px);line-height:1;color:var(--ink)}
+.temp sup{font-size:.4em;vertical-align:.9em}
+.mode{font-weight:700;font-size:15px;color:var(--icy);transition:color .6s}.mode.warm{color:var(--ember)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.4vw,60px);font-weight:900;max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* services */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.svc div{padding:24px 0;border-top:2px solid var(--ink)}
+.svc h3{font-size:24px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+.svc .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ember);margin-bottom:10px}
+/* picker */
+.pick{background:var(--ink);color:#fff}
+.pick h2{color:#fff}.pick .lead{color:rgba(255,255,255,.72)}
+.pick-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:start}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);color:#fff;padding:16px;border-radius:14px;cursor:pointer;font:inherit;font-weight:500;font-size:16px;text-align:left;transition:border-color .2s,background .2s}
+.opt:hover{border-color:rgba(255,255,255,.4)}
+.opt[aria-pressed=true]{border-color:var(--glow);background:rgba(232,84,30,.18)}
+.opt i{font-style:normal;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none;font-size:18px}
+.opt .c{background:rgba(95,183,220,.22)}.opt .h{background:rgba(232,84,30,.25)}
+.answer{background:#fff;color:var(--ink);border-radius:20px;padding:30px;min-height:100%}
+.answer h3{font-size:30px;margin-bottom:10px}
+.answer p{color:var(--muted);margin-bottom:22px}
+.answer .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ember);margin-bottom:8px}
+/* reviews */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Outfit,system-ui,sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.18;border-top:6px solid var(--icy);padding-top:18px}
+.quotes blockquote:nth-child(2){border-color:var(--ember)}
+.quotes cite{display:block;font-family:'Instrument Sans',system-ui,sans-serif;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.areas span{background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-weight:500}
+/* form */
+.quote{background:linear-gradient(135deg,#cfeaf6 0%,#eef6fa 55%,#ffe2cf 100%)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:20px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(16,33,46,.4)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d3dbe0;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.contact{margin-top:22px;font-weight:600;font-size:18px}.contact a{text-decoration:none}
+.demo-msg{font-size:14px;color:var(--ember);font-weight:700;min-height:1em}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.hero .wrap,.pick-grid,.quote .grid{grid-template-columns:1fr}.svc,.quotes{grid-template-columns:1fr}
+.hero{padding:16px 0 56px}.dial-wrap{order:-1}.dial{width:min(260px,70vw)}
+section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1}body{padding-bottom:76px}nav .call{display:none}}
+@media(max-width:420px){.opts{grid-template-columns:1fr}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Ray's HVAC by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Ray's <b>HVAC</b></a><a class="call" href="tel:+12017803062">(201) 780-3062</a></nav>
+
+<header class="hero"><div class="wrap">
+<div><h1>From <span class="cold">cold</span> to <span class="warm">comfortable</span>, fast.</h1>
+<p>Heating and cooling repair, installation and maintenance for homes, businesses and industrial sites in Union, Irvington, Elizabeth and across Northern New Jersey.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+12017803062">Call (201) 780-3062</a></div>
+<div class="rating"><span>★★★★★</span> 4.7 stars on Angi</div></div>
+<div class="dial-wrap" aria-hidden="true"><div class="halo" id="halo"></div><div class="dial">
+<svg viewBox="0 0 200 200"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5fb7dc"/><stop offset=".55" stop-color="#ff9a3c"/><stop offset="1" stop-color="#e8541e"/></linearGradient></defs>
+<circle cx="100" cy="100" r="80" fill="none" stroke="#e3eef3" stroke-width="10" stroke-dasharray="377 503" transform="rotate(135 100 100)" stroke-linecap="round"/>
+<circle id="arc" cx="100" cy="100" r="80" fill="none" stroke="url(#g)" stroke-width="10" stroke-dasharray="377 503" stroke-dashoffset="377" transform="rotate(135 100 100)" stroke-linecap="round"/></svg>
+<div class="readout"><small>Indoor</small><div class="temp"><span id="t">58</span><sup>°</sup></div><div class="mode" id="mode">Heat on the way</div></div></div></div>
+</div></header>
+
+<section style="background:#fff"><div class="wrap"><h2>Heating and cooling, start to finish.</h2><p class="lead">One team for the whole job, from figuring out what's wrong to keeping the new system running.</p>
+<div class="svc">
+<div><span class="tag">Homes</span><h3>Residential HVAC</h3><p>Repairs, replacements and new installations for furnaces, boilers and central air.</p></div>
+<div><span class="tag">Businesses</span><h3>Commercial HVAC</h3><p>Installation, repair and monthly maintenance visits to keep your space comfortable.</p></div>
+<div><span class="tag">Industrial</span><h3>Industrial HVAC</h3><p>System design, installation and scheduled maintenance for larger equipment.</p></div>
+<div><span class="tag">Diagnosis</span><h3>Troubleshooting</h3><p>Not sure what's wrong? We find the problem and explain your options.</p></div>
+<div><span class="tag">Upkeep</span><h3>Routine maintenance</h3><p>Regular service that can help cut repair and energy costs over time.</p></div>
+<div><span class="tag">Urgent</span><h3>Emergency service</h3><p>When the heat quits or the AC dies, call and we'll get someone out.</p></div>
+</div></div></section>
+
+<section class="pick" id="pick"><div class="wrap"><h2>What's going on with your system?</h2><p class="lead">Pick the closest match. We'll point you to the right next step, and you can send it straight to Ray's team.</p>
+<div class="pick-grid">
+<div class="opts" role="group" aria-label="Choose a problem">
+<button class="opt" aria-pressed="true" data-k="noheat"><i class="h">🔥</i>No heat</button>
+<button class="opt" aria-pressed="false" data-k="boiler"><i class="h">♨</i>Boiler trouble</button>
+<button class="opt" aria-pressed="false" data-k="noac"><i class="c">❄</i>AC not cooling</button>
+<button class="opt" aria-pressed="false" data-k="noise"><i class="c">〰</i>Strange noises</button>
+<button class="opt" aria-pressed="false" data-k="new"><i class="h">＋</i>New system</button>
+<button class="opt" aria-pressed="false" data-k="biz"><i class="c">▦</i>Commercial unit</button>
+</div>
+<div class="answer" aria-live="polite"><p class="kicker" id="ak">Repair</p><h3 id="ah">No heat in the house</h3><p id="ap">Check that the thermostat is set to heat and the batteries are fresh. Still cold? Call us and we'll troubleshoot it for you.</p>
+<div class="btns"><a class="btn solid" href="#quote" id="abook">Book this repair</a><a class="btn dark" href="tel:+12017803062">Call now</a></div></div>
+</div></div></section>
+
+<section><div class="wrap"><h2>What customers say</h2><p class="lead">Short excerpts from reviews already shared on Ray's HVAC's own site. A live version could pull in your newest Google and Angi reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Called at 7:00am and the job was done by 11:00am.”<cite>Matthew I.</cite></blockquote>
+<blockquote>“Isaiah from Ray's HVAC was out there the same day.”<cite>Laura</cite></blockquote>
+<blockquote>“Ray's team responded very quickly, professionally and were reasonably priced.”<cite>Paul N.</cite></blockquote>
+</div>
+<h3 style="font-size:28px;margin-top:64px">Where we work</h3>
+<div class="areas"><span>Union</span><span>Irvington</span><span>Elizabeth</span><span>Union County</span><span>Morris County</span><span>Passaic County</span><span>Bergen County</span></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free estimate</h2><p class="lead" style="color:var(--slate)">Tell us what's happening. We'll call you back to talk it through and set up a visit.</p>
+<p class="contact">📞 <a href="tel:+12017803062">(201) 780-3062</a><br>✉️ <a href="mailto:rayshvac@outlook.com">rayshvac@outlook.com</a><br>📍 Union, NJ</p></div>
+<form id="f">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>What do you need?<select id="need"><option value="noheat">No heat</option><option value="boiler">Boiler repair</option><option value="noac">AC not cooling</option><option value="noise">Strange noises</option><option value="new">New system or installation</option><option value="biz">Commercial or industrial service</option><option value="maint">Maintenance</option></select></label>
+<label>Details<textarea placeholder="Type of system, what it's doing, best time to call…"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button><p class="demo-msg" id="dm" aria-live="polite"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>Ray's HVAC</b> · Union, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+12017803062">Call</a><a class="btn dark" href="#quote">Free estimate</a></div>
+<script>
+// thermostat warm-up on load
+(function(){
+ var t=document.getElementById('t'),arc=document.getElementById('arc'),mode=document.getElementById('mode'),halo=document.getElementById('halo');
+ var from=58,to=70,len=377;
+ function set(v){t.textContent=Math.round(v);arc.style.strokeDashoffset=len-len*((v-50)/30);}
+ function done(){mode.textContent='Comfortable';mode.classList.add('warm');halo.classList.add('warm');}
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){set(to);done();return;}
+ set(from);var start=null,dur=2200;
+ setTimeout(function(){requestAnimationFrame(function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/dur,1),e=1-Math.pow(1-p,3);set(from+(to-from)*e);if(p<1)requestAnimationFrame(step);else done();});},500);
+})();
+// what's wrong picker
+var A={
+ noheat:['Repair','No heat in the house','Check that the thermostat is set to heat and the batteries are fresh. Still cold? Call us and we\u2019ll troubleshoot it for you.','Book this repair'],
+ boiler:['Repair','Boiler not working','Boilers need a trained eye. Tell us what it\u2019s doing (no heat, no hot water, a leak) and we\u2019ll get someone out.','Book a boiler visit'],
+ noac:['Repair','AC running but not cooling','Make sure the filter isn\u2019t clogged and the outdoor unit is clear. If it\u2019s still blowing warm, we\u2019ll diagnose it.','Book this repair'],
+ noise:['Diagnosis','Banging, rattling or humming','New noises usually mean something has changed. Describe the sound and we\u2019ll troubleshoot it for you.','Book a diagnosis'],
+ new:['Installation','Replacing or adding a system','We design and install heating and cooling systems sized for your home or building. Estimates are free.','Get a free estimate'],
+ biz:['Commercial & industrial','Keeping a business comfortable','Installation, repairs and monthly maintenance visits for commercial and industrial systems.','Request service']
+};
+var sel=document.getElementById('need');
+document.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
+ var a=A[b.dataset.k];document.getElementById('ak').textContent=a[0];document.getElementById('ah').textContent=a[1];document.getElementById('ap').textContent=a[2];document.getElementById('abook').textContent=a[3];
+ document.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed',x===b)});sel.value=b.dataset.k;
+});});
+document.getElementById('abook').addEventListener('click',function(){setTimeout(function(){sel.focus({preventScroll:true})},400)});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dm').textContent='Demo only: on the live site this would send your request to Ray\u2019s HVAC.';});
+</script>
+</body></html>

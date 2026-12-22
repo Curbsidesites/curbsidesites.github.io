@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Salon East, Bloomfield NJ — Concept Preview</title>
+<meta name="description" content="Salon East is a hair salon at 874 Broad Street in Bloomfield, NJ: cuts, color, balayage, keratin and waxing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a2140;--lilac:#cdbdff;--lilac2:#ede6ff;--peach:#ffc8b3;--mint:#bdeedb;--butter:#fff1b8;--paper:#fffaf6;--muted:#6b6380;--hot:#7b4dff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:.98;letter-spacing:-.025em}
+a{color:inherit}:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Syne,system-ui,sans-serif;font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.brand i{font-style:normal;color:var(--hot)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px}
+/* HERO with balayage sweep */
+.hero{position:relative;overflow:hidden;background:var(--lilac2);border-radius:0 0 36px 36px}
+.strands{position:absolute;inset:0;width:100%;height:100%}
+.hero .content{position:relative;padding:70px 22px 80px;max-width:1120px;margin:0 auto}
+.tag{display:inline-block;background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}
+.hero h1{font-size:clamp(54px,11vw,140px);font-weight:800;margin:20px 0 0;max-width:9ch}
+.hero h1 span{background:linear-gradient(90deg,var(--ink) 0 50%,var(--hot) 50% 100%);background-size:200% 100%;background-position:0 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:tint 1.8s cubic-bezier(.6,0,.2,1) .6s forwards}
+@keyframes tint{to{background-position:-100% 0}}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 28px;color:#4a4160}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--ink);color:#fff}.btn.soft{background:#fff;color:var(--ink)}
+.rating{margin-top:26px;font-weight:700}.rating b{color:#f2a100;letter-spacing:2px;margin-right:6px}
+.sweep stop{transition:none}
+@media (prefers-reduced-motion:reduce){.hero h1 span{animation:none;background:none;color:var(--ink)}.strands animate{display:none}html{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.6vw,64px);font-weight:800;max-width:15ch}
+.sub{color:var(--muted);font-size:18px;max-width:560px;margin-top:14px}
+/* MENU */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 24px}
+.chip{border:0;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;cursor:pointer;background:#f1edf7;color:var(--ink)}
+.chip[aria-selected=true]{background:var(--ink);color:#fff}
+.svc{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:18px;align-items:center;background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 1px 0 rgba(42,33,64,.06);animation:pop .35s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.row h3{font-family:'DM Sans';font-size:18px;font-weight:700;letter-spacing:0;line-height:1.2}
+.dur{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);margin-top:6px}
+.bar{height:8px;border-radius:9px;background:var(--c,var(--lilac));min-width:10px}
+.price{font-family:Syne,system-ui,sans-serif;font-weight:800;font-size:24px}
+.book{background:var(--lilac2);color:var(--ink);border:0;font:inherit;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;cursor:pointer}
+.book:hover{background:var(--lilac)}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+/* REVIEWS */
+.rev{background:var(--peach);border-radius:36px;margin:0 12px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.quotes blockquote{background:#fff;border-radius:22px;padding:26px;font-family:Syne,system-ui,sans-serif;font-weight:600;font-size:22px;line-height:1.2}
+.quotes cite{display:block;font-family:'DM Sans';font-style:normal;font-size:14px;color:var(--muted);margin-top:14px;font-weight:500}
+/* VISIT + FORM */
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.info{margin-top:24px;display:grid;gap:14px}
+.info div{background:#fff;border-radius:18px;padding:18px 20px}
+.info b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--hot)}
+.hours{width:100%;font-size:16px}.hours td{padding:2px 0}.hours td+td{text-align:right}
+form{background:var(--mint);border-radius:26px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid rgba(42,33,64,.15);border-radius:12px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:90px}
+.msg{font-weight:700;font-size:14px}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.quotes,.visit .grid{grid-template-columns:1fr}section{padding:64px 0}.rev{margin:0 8px;border-radius:28px}
+.row{grid-template-columns:1fr auto;row-gap:10px}.row .book{grid-column:1/-1;justify-self:start}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(42,33,64,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Salon East by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+
+<header class="hero">
+<svg class="strands" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8f74e6"/><stop offset="0" stop-color="#ffc8b3"><animate attributeName="offset" from="0" to=".55" dur="2.2s" begin=".3s" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1"/></stop><stop offset="1" stop-color="#fff1b8"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-linecap="round" opacity=".9">
+<path d="M760 -20 C700 160 900 300 820 460 S780 650 860 760" stroke-width="34"/>
+<path d="M850 -20 C800 170 990 290 920 470 S880 660 960 760" stroke-width="30"/>
+<path d="M940 -20 C900 160 1080 300 1010 470 S980 650 1060 760" stroke-width="34"/>
+<path d="M1030 -20 C990 170 1170 300 1100 470 S1070 660 1150 760" stroke-width="28"/>
+<path d="M1120 -20 C1080 160 1260 300 1190 470 S1160 650 1240 760" stroke-width="34"/>
+</g></svg>
+<nav><a class="brand" href="#">Salon<i>East</i></a><a class="call" href="tel:+18622133101">(862) 213-3101</a></nav>
+<div class="content">
+<span class="tag">874 Broad Street · Bloomfield, NJ</span>
+<h1><span>Treat yourself.</span></h1>
+<p>Cuts, color, balayage, keratin and waxing on Broad Street in Bloomfield. Pick a service, see the price and time up front, and book.</p>
+<div class="btns"><a class="btn solid" href="#menu">See services &amp; prices</a><a class="btn soft" href="tel:+18622133101">Call the salon</a></div>
+<div class="rating"><b>★★★★★</b>4.8 stars from 40 Google reviews</div>
+</div></header>
+
+<section id="menu"><div class="wrap">
+<h2>Services, prices, and how long it takes.</h2>
+<p class="sub">Every price is a starting price. Tap “Book” and we'll hold your spot in the request form.</p>
+<div class="chips" role="tablist" aria-label="Service type">
+<button class="chip" role="tab" aria-selected="true" data-k="cut">Cuts &amp; blowouts</button>
+<button class="chip" role="tab" aria-selected="false" data-k="color">Color</button>
+<button class="chip" role="tab" aria-selected="false" data-k="treat">Treatments</button>
+<button class="chip" role="tab" aria-selected="false" data-k="wax">Wax</button>
+</div>
+<div class="svc" id="svc" aria-live="polite"></div>
+<p class="note">Hair extensions: please call for pricing.</p>
+</div></section>
+
+<section class="rev"><div class="wrap">
+<h2>What clients say.</h2>
+<p class="sub">Short excerpts from public Google reviews. The live site would show your newest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“First time there and I will recommend it to all my friends.”<cite>Luana O. · Google</cite></blockquote>
+<blockquote>“Fabulous salon ! Love my color and cuts !”<cite>Lisa B. · Google</cite></blockquote>
+<blockquote>“Marlene always gives me the best cuts.”<cite>Addy A. · Google</cite></blockquote>
+</div></div></section>
+
+<section class="visit" id="book"><div class="wrap grid"><div>
+<h2>Come see us on Broad Street.</h2>
+<div class="info">
+<div><b>Address</b>874 Broad Street, Bloomfield, NJ 07003</div>
+<div><b>Call or email</b><a href="tel:+18622133101">(862) 213-3101</a><br><a href="mailto:info@saloneastnj.com">info@saloneastnj.com</a></div>
+<div><b>Hours</b><table class="hours"><tr><td>Wednesday</td><td>9:30 AM – 5 PM</td></tr><tr><td>Thursday &amp; Friday</td><td>9:30 AM – 6:30 PM</td></tr><tr><td>Saturday</td><td>8 AM – 4:30 PM</td></tr><tr><td>Sun, Mon, Tue</td><td>Closed</td></tr></table></div>
+</div></div>
+<form id="f">
+<h3 style="font-size:30px">Request an appointment</h3>
+<label>Service<select id="pick"></select></label>
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Preferred day<select><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></label>
+<label>Anything we should know?<textarea placeholder="Hair length, current color, inspiration…"></textarea></label>
+<button class="btn solid" type="submit">Request my appointment</button>
+<p class="msg" id="msg" hidden>Demo only: on the live site this would send your request to the salon.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Salon East</b> · 874 Broad Street, Bloomfield, NJ · © 2026</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+18622133101">Call</a><a class="btn" style="background:var(--lilac)" href="#book">Book</a></div>
+<script>
+const S={cut:[["Women's Cut and Style",90,65],["Girl's Cut and Style",60,55],["Men's Cut and Style",30,30],["Boy's Cut and Style",30,30],["Blowout",60,30]],
+color:[["Color Single Process",120,68],["Color Double Process",180,150],["Gloss",30,45],["Face Frame Highlights",120,95],["Partial Highlights",120,130],["Full Highlights",120,160],["Partial Balayage",240,150],["Full Balayage",240,200],["Ombré",240,150],["Fantasy Color",240,200],["Extra Bowl",10,15]],
+treat:[["Keratin Express",90,230],["Keratin",240,325],["Protein Treatment",30,30]],
+wax:[["Lip Wax",15,8],["Eyebrows Wax",15,12],["Sideburns Wax",15,10],["Chin Wax",15,10],["Face Wax",15,30]]};
+const col={cut:"var(--lilac)",color:"var(--peach)",treat:"var(--mint)",wax:"var(--butter)"};
+const fmt=m=>m<60?m+" min":(Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":""));
+const box=document.getElementById('svc'),pick=document.getElementById('pick');
+Object.values(S).flat().forEach(([n,,p])=>{const o=document.createElement('option');o.textContent=n+" (from $"+p+")";o.value=n;pick.appendChild(o)});
+function show(k){box.innerHTML="";S[k].forEach(([n,m,p],i)=>{const d=document.createElement('div');d.className="row";d.style.animationDelay=(i*40)+"ms";
+d.innerHTML=`<div><h3>${n}</h3><div class="dur"><span class="bar" style="--c:${col[k]};width:${Math.max(12,m/240*160)}px"></span>${fmt(m)}</div></div><div class="price">$${p}+</div><button class="book" aria-label="Book ${n}">Book</button>`;
+d.querySelector('.book').onclick=()=>{pick.value=n;document.getElementById('book').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});setTimeout(()=>pick.focus({preventScroll:true}),400)};box.appendChild(d)})}
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-selected',x===c));show(c.dataset.k)});
+show('cut');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').hidden=false});
+</script>
+</body></html>

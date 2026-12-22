@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RK Roofing, Caldwell NJ | Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#262d33;--slate2:#353e46;--tile:#4a555e;--copper:#c07a45;--copper-lt:#e0a675;--patina:#6f9c90;--paper:#f4f2ee;--muted:#5d666d;--line:rgba(0,0,0,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--slate);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Barlow Condensed',system-ui,sans-serif;line-height:.95;letter-spacing:.005em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--copper-lt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#111518;color:#e9e6e1;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{font-family:'Barlow Condensed';font-weight:800;font-size:28px;text-decoration:none;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:22px;background:var(--copper);clip-path:polygon(50% 0,100% 100%,0 100%);display:inline-block}
+.call{background:var(--slate);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px}
+/* HERO with slates laying down */
+.hero{position:relative;background:var(--slate);color:#fff;overflow:hidden}
+.roof{position:absolute;inset:0;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:46px;gap:4px;padding:4px;transform:skewY(-6deg) translateY(-30px);opacity:.55}
+.roof span{background:linear-gradient(180deg,var(--tile),#3c464e);border-radius:2px 2px 6px 6px;transform:translateY(-70px);opacity:0;animation:lay .5s cubic-bezier(.2,.8,.2,1) forwards}
+.roof span:nth-child(odd){background:linear-gradient(180deg,#56626b,#414b53)}
+.roof span.cu{background:linear-gradient(180deg,var(--copper-lt),var(--copper))}
+@keyframes lay{to{transform:none;opacity:1}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,33,38,.96) 0%,rgba(28,33,38,.86) 50%,rgba(28,33,38,.35) 100%)}
+.hero .content{position:relative;z-index:2;padding:90px 22px 80px;max-width:1140px;margin:0 auto}
+.kicker{font-weight:700;color:var(--copper-lt);letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.hero h1{font-size:clamp(58px,11vw,132px);font-weight:800;margin-top:14px;max-width:9ch}
+.hero h1 em{font-style:normal;color:var(--copper-lt)}
+.hero p{font-size:19px;max-width:520px;margin:20px 0 28px;color:rgba(255,255,255,.86)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.cu{background:var(--copper);color:#1b1f23}
+.btn.cu:hover{background:var(--copper-lt)}
+.btn.line{border:2px solid rgba(255,255,255,.75);color:#fff}
+.rating{margin-top:30px;font-weight:700;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rating span{color:#f3b33d;letter-spacing:2px}
+.rating small{font-weight:500;color:rgba(255,255,255,.7);font-size:15px}
+@media (prefers-reduced-motion:reduce){.roof span{animation:none;transform:none;opacity:1}html{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(42px,6vw,72px);font-weight:800;max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* services */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:var(--slate2)}
+.card.c2::before{background:var(--copper)}.card.c3::before{background:var(--patina)}
+.card h3{font-size:30px;margin-bottom:8px}.card p{color:var(--muted);font-size:16px}
+.card ul{margin-top:12px;padding-left:18px;color:var(--slate);font-size:15px}
+/* storm checklist */
+.storm{background:var(--slate);color:#fff}
+.storm h2{color:#fff}.storm .lead{color:rgba(255,255,255,.72)}
+.storm-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;margin-top:40px;align-items:center}
+.house{width:100%;background:#1d2328;border-radius:14px}
+.hot{opacity:0;transition:opacity .35s}
+.hot.on{opacity:1}
+.checks{display:grid;gap:10px}
+.chk{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:2px solid rgba(255,255,255,.08);border-radius:10px;padding:14px 16px;cursor:pointer;font-size:16px;color:#fff;text-align:left;font-family:inherit;width:100%}
+.chk b{display:block;font-size:17px}.chk small{color:rgba(255,255,255,.65);font-size:14px}
+.chk .box{flex:none;width:24px;height:24px;border-radius:5px;border:2px solid rgba(255,255,255,.5);margin-top:2px;display:grid;place-items:center;font-size:15px;font-weight:800;color:#1b1f23}
+.chk[aria-pressed=true]{border-color:var(--copper);background:rgba(192,122,69,.14)}
+.chk[aria-pressed=true] .box{background:var(--copper);border-color:var(--copper)}
+.chk[aria-pressed=true] .box::after{content:"✓"}
+.verdict{margin-top:18px;background:#fff;color:var(--slate);border-radius:10px;padding:18px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.verdict strong{font-family:'Barlow Condensed';font-size:28px;text-transform:uppercase;display:block;line-height:1}
+.verdict p{font-size:15px;color:var(--muted);max-width:34ch}
+.meter{display:flex;gap:4px;margin-top:8px}.meter i{width:26px;height:8px;border-radius:2px;background:#dcd8d2}
+.meter i.on{background:var(--copper)}
+/* reviews */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quotes blockquote{font-family:'Barlow Condensed';font-weight:600;font-size:clamp(26px,2.6vw,32px);line-height:1.08;text-transform:none;border-top:4px solid var(--copper);padding-top:18px}
+.quotes cite{display:block;font-family:'Public Sans';font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+.badge{display:inline-flex;gap:10px;align-items:center;margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:700}
+.badge span{color:#e2a521;letter-spacing:2px}
+/* showroom strip */
+.strip{background:#e9e5df}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.strip h3{font-size:26px}.strip p{color:var(--muted);font-size:16px;margin-top:4px}
+.strip a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--copper)}
+/* quote */
+.quote{background:var(--slate2);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.quote h2{color:#fff}.quote .lead{color:rgba(255,255,255,.78)}
+form{background:#fff;color:var(--slate);border-radius:12px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfccc7;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--slate)}
+textarea{min-height:90px}
+.formnote{font-size:14px;font-weight:700;color:#7a4a22;min-height:1em}
+.lines{margin-top:26px;display:grid;gap:10px}
+.lines a{display:flex;justify-content:space-between;gap:12px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18);padding:10px 0;font-weight:600}
+.lines a span{color:rgba(255,255,255,.65);font-weight:500}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .svc,.storm-grid,.quote .grid,.quotes,.strip .wrap{grid-template-columns:1fr}
+ section{padding:64px 0}.hero .content{padding:64px 22px 60px}
+ .roof{grid-template-columns:repeat(6,1fr)}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}
+ .callbar a{flex:1}body{padding-bottom:74px}nav .call{display:none}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for RK Roofing by <a href="https://curbsidesites.github.io/" style="text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><i aria-hidden="true"></i>RK Roofing</a><a class="call" href="tel:+19732262605">(973) 226-2605</a></nav>
+
+<header class="hero">
+ <div class="roof" id="roof" aria-hidden="true"></div>
+ <div class="content">
+  <div class="kicker">Caldwell, NJ · GAF Master Elite contractor</div>
+  <h1>Slate. Tile. <em>Shingle.</em> Done right.</h1>
+  <p>Residential and commercial roofing, siding, and gutters &amp; leaders across northern New Jersey. Installs, repairs and maintenance from a Caldwell office and showroom.</p>
+  <div class="btns"><a class="btn cu" href="#quote">Request a free estimate</a><a class="btn line" href="#storm">Check your roof</a></div>
+  <div class="rating"><span aria-hidden="true">★★★★★</span> 4.9 on Google <small>· 57 reviews</small></div>
+ </div>
+</header>
+
+<section><div class="wrap">
+ <h2>What we put on your house</h2>
+ <p class="lead">One crew for the whole exterior, from the ridge line down to the leaders.</p>
+ <div class="svc">
+  <div class="card"><h3>Roofing</h3><p>Residential and commercial roofs: new installs, repairs and ongoing maintenance.</p><ul><li>Asphalt shingles</li><li>Slate &amp; tile roofing</li><li>Commercial roofing</li></ul></div>
+  <div class="card c2"><h3>Siding</h3><p>Siding installs across Caldwell, Essex County and the rest of northern New Jersey.</p><ul><li>Residential siding</li><li>Siding gallery</li><li>Samples in the Caldwell showroom</li></ul></div>
+  <div class="card c3"><h3>Gutters &amp; leaders</h3><p>Gutters and leaders that move water off the roof and away from the house.</p><ul><li>Gutters</li><li>Leaders</li></ul></div>
+ </div>
+</div></section>
+
+<section class="storm" id="storm"><div class="wrap">
+ <h2>After the storm: quick roof check</h2>
+ <p class="lead">Walk around the house and tap anything you notice. We'll show you where it is and whether it's worth a call.</p>
+ <div class="storm-grid">
+  <svg class="house" viewBox="0 0 520 380" role="img" aria-label="House illustration that highlights the parts of the roof you check">
+   <rect x="0" y="330" width="520" height="50" fill="#2c3a33"/>
+   <rect x="80" y="180" width="360" height="150" fill="#cfc8bd"/>
+   <g fill="#b9b1a4"><rect x="80" y="205" width="360" height="3"/><rect x="80" y="235" width="360" height="3"/><rect x="80" y="265" width="360" height="3"/><rect x="80" y="295" width="360" height="3"/></g>
+   <polygon points="50,185 260,50 470,185" fill="#4a555e"/>
+   <g stroke="#3a434a" stroke-width="2"><line x1="95" y1="160" x2="425" y2="160"/><line x1="134" y1="135" x2="386" y2="135"/><line x1="173" y1="110" x2="347" y2="110"/><line x1="212" y1="85" x2="308" y2="85"/></g>
+   <rect x="330" y="70" width="34" height="70" fill="#8a5a3e"/><rect x="326" y="64" width="42" height="10" fill="#6e4630"/>
+   <rect x="46" y="183" width="428" height="10" rx="3" fill="#9aa3a9"/>
+   <rect x="452" y="190" width="10" height="140" fill="#9aa3a9"/>
+   <rect x="120" y="220" width="70" height="60" fill="#e8eef0" stroke="#7d756a" stroke-width="4"/>
+   <rect x="330" y="220" width="70" height="60" fill="#e8eef0" stroke="#7d756a" stroke-width="4"/>
+   <rect x="228" y="245" width="64" height="85" fill="#6b4a36"/>
+   <!-- hotspots -->
+   <g class="hot" data-k="shingles"><polygon points="180,118 214,118 206,132 176,132" fill="#c07a45"/><circle cx="196" cy="125" r="26" fill="none" stroke="#e0a675" stroke-width="4" stroke-dasharray="6 5"/></g>
+   <g class="hot" data-k="granules"><circle cx="445" cy="340" r="24" fill="none" stroke="#e0a675" stroke-width="4" stroke-dasharray="6 5"/><g fill="#e0a675"><circle cx="437" cy="342" r="2.5"/><circle cx="446" cy="336" r="2.5"/><circle cx="453" cy="345" r="2.5"/><circle cx="442" cy="349" r="2.5"/></g></g>
+   <g class="hot" data-k="gutter"><rect x="40" y="176" width="200" height="24" rx="6" fill="none" stroke="#e0a675" stroke-width="4" stroke-dasharray="6 5"/></g>
+   <g class="hot" data-k="flashing"><circle cx="347" cy="138" r="30" fill="none" stroke="#e0a675" stroke-width="4" stroke-dasharray="6 5"/></g>
+   <g class="hot" data-k="stain"><rect x="104" y="196" width="104" height="26" rx="8" fill="rgba(122,90,50,.35)"/><rect x="100" y="192" width="112" height="34" rx="10" fill="none" stroke="#e0a675" stroke-width="4" stroke-dasharray="6 5"/></g>
+   <g class="hot" data-k="siding"><rect x="300" y="282" width="130" height="30" rx="6" fill="none" stroke="#e0a675" stroke-width="4" stroke-dasharray="6 5"/><line x1="320" y1="296" x2="410" y2="300" stroke="#7d756a" stroke-width="3"/></g>
+  </svg>
+  <div>
+   <div class="checks" role="group" aria-label="Storm damage signs">
+    <button class="chk" data-k="shingles" aria-pressed="false"><span class="box" aria-hidden="true"></span><span><b>Missing or lifted shingles</b><small>Gaps, curled edges, pieces in the yard</small></span></button>
+    <button class="chk" data-k="granules" aria-pressed="false"><span class="box" aria-hidden="true"></span><span><b>Granules by the downspout</b><small>Gritty "sand" collecting where water exits</small></span></button>
+    <button class="chk" data-k="gutter" aria-pressed="false"><span class="box" aria-hidden="true"></span><span><b>Sagging or overflowing gutters</b><small>Water spilling over the edge in rain</small></span></button>
+    <button class="chk" data-k="flashing" aria-pressed="false"><span class="box" aria-hidden="true"></span><span><b>Loose flashing at the chimney</b><small>Bent metal, gaps where roof meets brick</small></span></button>
+    <button class="chk" data-k="stain" aria-pressed="false"><span class="box" aria-hidden="true"></span><span><b>Stains on a ceiling or attic</b><small>Brown rings, damp insulation</small></span></button>
+    <button class="chk" data-k="siding" aria-pressed="false"><span class="box" aria-hidden="true"></span><span><b>Cracked or loose siding</b><small>Panels rattling or pulled away</small></span></button>
+   </div>
+   <div class="verdict" aria-live="polite"><div><strong id="vt">Nothing checked yet</strong><div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><p id="vp">Tap any sign you spot from the ground. Please don't climb on the roof.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Neighbors who called us</h2>
+ <p class="lead">Short excerpts from customer testimonials. The live site would keep your newest Google reviews right here on the homepage.</p>
+ <div class="quotes">
+  <blockquote>“Very pleased with the professionalism of the crew!”<cite>Joseph S.</cite></blockquote>
+  <blockquote>“Excellent service. Responsive management. Honest + reliable.”<cite>William D.</cite></blockquote>
+  <blockquote>“From start to finish, RK customer service and workmanship was excellent.”<cite>Jerry, West Caldwell, NJ</cite></blockquote>
+ </div>
+ <div class="badge"><span aria-hidden="true">★★★★★</span> 4.9 average from 57 Google reviews</div>
+</div></section>
+
+<section class="strip"><div class="wrap">
+ <div><h3>Visit the showroom</h3><p>35 Roseland Ave, Caldwell, NJ 07006. See slate, roofing and siding samples in person.</p></div>
+ <div><h3>Office hours</h3><p>Monday to Friday, 9 AM to 4 PM.</p></div>
+ <div><h3>Call your county line</h3><p>Essex, Morris and Sussex each have a local number. <a href="#quote">See all numbers</a></p></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+ <div><h2>Free estimate</h2><p class="lead">Tell us about the roof, siding or gutters. We'll call back to set up a time to look.</p>
+  <div class="lines">
+   <a href="tel:+19732262605">Essex County <span>(973) 226-2605</span></a>
+   <a href="tel:+19735860202">Morris County <span>(973) 586-0202</span></a>
+   <a href="tel:+19737290017">Sussex County <span>(973) 729-0017</span></a>
+  </div>
+ </div>
+ <form id="qf" novalidate>
+  <label>Name<input name="n" autocomplete="name"></label>
+  <label>Phone<input name="p" type="tel" autocomplete="tel"></label>
+  <label>Town<input name="t" autocomplete="address-level2" placeholder="e.g. Caldwell"></label>
+  <label>What do you need?<select name="s" id="svcsel"><option>Roof repair</option><option>New roof (shingle)</option><option>Slate or tile roof</option><option>Siding</option><option>Gutters &amp; leaders</option><option>Commercial roofing</option><option>Not sure yet</option></select></label>
+  <label>Details<textarea name="d" id="details" placeholder="What did you notice? Any leaks?"></textarea></label>
+  <button class="btn cu" type="submit">Request my estimate</button>
+  <p class="formnote" id="fn" role="status"></p>
+ </form>
+</div></section>
+
+<footer><div class="wrap"><span><b>RK Roofing</b> · Caldwell, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn cu" href="tel:+19732262605">Call</a><a class="btn" style="background:var(--slate);color:#fff" href="#quote">Free estimate</a></div>
+
+<script>
+// lay the slates
+(function(){var r=document.getElementById('roof'),n=window.innerWidth<860?6*14:12*14,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+for(var i=0;i<n;i++){var s=document.createElement('span');var row=Math.floor(i/(window.innerWidth<860?6:12));if(!reduce)s.style.animationDelay=(row*90+(i%12)*25)+'ms';if(i%17===5)s.className='cu';r.appendChild(s);}})();
+// storm checklist
+var picked=new Set();
+var labels={shingles:'Missing or lifted shingles',granules:'Granules by the downspout',gutter:'Sagging or overflowing gutters',flashing:'Loose flashing at the chimney',stain:'Stains on a ceiling or attic',siding:'Cracked or loose siding'};
+document.querySelectorAll('.chk').forEach(function(b){b.addEventListener('click',function(){
+ var k=b.dataset.k,on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+ on?picked.add(k):picked.delete(k);
+ document.querySelector('.hot[data-k="'+k+'"]').classList.toggle('on',on);
+ var c=picked.size;document.querySelectorAll('.meter i').forEach(function(m,i){m.classList.toggle('on',i<c)});
+ var vt=document.getElementById('vt'),vp=document.getElementById('vp');
+ if(c===0){vt.textContent='Nothing checked yet';vp.textContent="Tap any sign you spot from the ground. Please don't climb on the roof.";}
+ else if(c<3){vt.textContent=c+' sign'+(c>1?'s':'')+' spotted';vp.textContent='Worth having someone take a look before the next storm.';}
+ else{vt.textContent=c+' signs spotted';vp.textContent='Call for an inspection soon. Small leaks grow fast.';}
+ document.getElementById('details').value=c?'Storm check: '+Array.from(picked).map(function(x){return labels[x]}).join(', '):'';
+})});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('fn').textContent='Demo only: on the live site this would send your request to RK Roofing.';});
+</script>
+</body></html>
