@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Blooming Landscape — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,600..800,100&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1d3a27;--leaf:#4f7a3a;--moss:#7f9f55;--stone:#e3d6bf;--paver:#b4835c;--clay:#9a5b3c;--cream:#f7f2e8;--ink:#1b2a20;--muted:#5a6457}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;line-height:1.02;letter-spacing:-.015em;font-weight:700}
+a{color:inherit}:focus-visible{outline:3px solid #e7b84a;outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--forest);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 22px;max-width:1160px;margin:0 auto}
+.brand{font-family:Fraunces,serif;font-variation-settings:'SOFT' 100;font-weight:800;font-size:23px;text-decoration:none;color:var(--forest);display:flex;align-items:center;gap:9px}
+.brand svg{flex:none}
+.links{display:flex;gap:22px;font-weight:600;font-size:15px}.links a{text-decoration:none}.links a:hover{color:var(--leaf)}
+.call{background:var(--forest);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--forest);color:#fff}
+.btn.warm{background:#e7b84a;color:var(--ink)}
+.btn.line{border:2px solid var(--forest);color:var(--forest);padding:13px 22px}
+
+/* HERO + season scene */
+.hero{padding:26px 0 70px}
+.hero .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf)}
+.hero h1{font-size:clamp(48px,7.4vw,96px);color:var(--forest);margin:12px 0 18px;max-width:10ch}
+.hero h1 em{font-style:italic;color:var(--leaf)}
+.hero p.sub{font-size:19px;color:var(--muted);max-width:470px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.rating{margin-top:24px;font-weight:600;font-size:15px;color:var(--muted)}.rating b{color:var(--ink)}.rating span{color:#d99a1e;letter-spacing:2px}
+
+.scene-card{background:#fff;border-radius:28px;padding:14px;box-shadow:0 40px 70px -40px rgba(29,58,39,.45)}
+.scene{display:block;width:100%;height:auto;border-radius:18px}
+.scene *{transition:fill .7s ease,opacity .7s ease,stroke .7s ease}
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--cream);border-radius:999px;padding:5px;margin-top:14px}
+.seasons button{font:inherit;font-weight:700;font-size:15px;border:0;background:transparent;color:var(--muted);padding:10px 4px;border-radius:999px;cursor:pointer}
+.seasons button[aria-pressed=true]{background:var(--forest);color:#fff}
+.season-svc{padding:18px 8px 6px}
+.season-svc h3{font-size:22px;color:var(--forest)}
+.season-svc ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.season-svc li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.season-svc li::before{content:"";flex:none;width:10px;height:10px;border-radius:3px;background:var(--paver);margin-top:8px;transform:rotate(45deg)}
+.season-svc .fade{animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fall-leaf{animation:drift 5s linear infinite}
+@keyframes drift{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(-40px,230px) rotate(320deg)}}
+.flake{animation:snow 6s linear infinite}
+@keyframes snow{0%{transform:translateY(-20px)}100%{transform:translateY(330px)}}
+
+section{padding:88px 0}
+h2{font-size:clamp(36px,5vw,60px);color:var(--forest);max-width:17ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+
+/* SERVICES */
+.svc{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc article{background:#fff;border-radius:20px;padding:26px;border:1px solid rgba(29,58,39,.08)}
+.svc .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px}
+.svc h3{font-size:23px;margin-bottom:6px;color:var(--forest)}.svc p{color:var(--muted);font-size:16px}
+
+/* FAMILY */
+.family{background:var(--forest);color:#fff}
+.family h2{color:#fff}.family .lead{color:rgba(255,255,255,.78)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:42px}
+.person{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:28px;display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start}
+.mono{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:800;font-size:26px;color:var(--forest)}
+.person h3{font-size:26px}.person .role{color:#cfe0b4;font-weight:600;font-size:15px;margin:4px 0 10px}.person p{color:rgba(255,255,255,.8);font-size:16px}
+
+/* REVIEWS */
+.reviews .box{margin-top:36px;display:flex;gap:30px;align-items:center;flex-wrap:wrap;background:#fff;border-radius:24px;padding:34px;border:1px solid rgba(29,58,39,.08)}
+.big{font-family:Fraunces,serif;font-weight:800;font-size:88px;line-height:1;color:var(--forest)}
+.stars{color:#d99a1e;font-size:26px;letter-spacing:3px}
+.reviews .meta{font-weight:600}.reviews small{display:block;color:var(--muted);font-size:15px;font-weight:400;margin-top:4px;max-width:46ch}
+
+/* AREA */
+.towns{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
+.towns li{list-style:none;background:var(--stone);padding:8px 15px;border-radius:999px;font-weight:600;font-size:15px}
+.towns li.home{background:var(--leaf);color:#fff}
+
+/* QUOTE */
+.quote{background:var(--stone)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.contact{margin-top:26px;display:grid;gap:12px;font-weight:600}
+.contact div{display:grid;grid-template-columns:90px 1fr;gap:10px}.contact span{color:var(--muted);font-weight:500}
+.contact a{text-decoration:none;border-bottom:2px solid var(--paver)}
+form{background:#fff;border-radius:22px;padding:28px;display:grid;gap:13px;box-shadow:0 30px 60px -34px rgba(0,0,0,.35)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d8d1c2;border-radius:12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:92px}
+.form-note{font-size:14px;color:var(--leaf);font-weight:700;min-height:1px}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:900px){.hero .grid,.quote .grid,.people{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.links{display:none}}
+@media(max-width:640px){
+ .svc{grid-template-columns:1fr}section{padding:64px 0}.hero{padding:14px 0 54px}.hero .grid{gap:30px}
+ .person{grid-template-columns:1fr}.big{font-size:70px}.reviews .box{padding:26px}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1}
+ body{padding-bottom:76px}nav .call,.hero .btn.line{display:none}.seasons button{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Blooming Landscape by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+
+<nav aria-label="Main"><a class="brand" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 27C15 17 9 10 3 8c0 10 5 17 12 19z" fill="#4f7a3a"/><path d="M15 27c0-10 6-17 12-19 0 10-5 17-12 19z" fill="#7f9f55"/><circle cx="15" cy="8" r="4.5" fill="#e7b84a"/></svg>Blooming Landscape</a>
+<div class="links"><a href="#services">Services</a><a href="#family">Our family</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#quote">Contact</a></div>
+<a class="call" href="tel:+18622814989">862-281-4989</a></nav>
+
+<header class="hero" id="top"><div class="wrap grid">
+<div>
+<p class="eyebrow">West Orange, NJ · Family business</p>
+<h1>Crafting outdoor spaces <em>in New Jersey.</em></h1>
+<p class="sub">Landscape design, paver patios, hardscapes, fences and weekly lawn care from a father-and-son team with over 20 years in the trade.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+18622814989">Call 862-281-4989</a></div>
+<p class="rating"><span aria-hidden="true">★★★★★</span> <b>4.7</b> from 63 reviews on Birdeye</p>
+</div>
+
+<div class="scene-card" id="yard" data-season="spring">
+<svg class="scene" viewBox="0 0 800 470" role="img" aria-labelledby="scene-title">
+<title id="scene-title">Illustrated backyard with lawn, a shade tree and a paver patio. The colors change with the season you pick.</title>
+<rect id="sky" width="800" height="470" fill="#cfe6ef"/>
+<circle id="sun" cx="660" cy="90" r="42" fill="#f6d36b"/>
+<path id="hill" d="M0 250 C140 190 260 215 400 235 C540 255 660 195 800 220 V470 H0Z" fill="#8fb36b"/>
+<path id="lawn" d="M0 290 C200 262 420 280 800 268 V470 H0Z" fill="#5f9440"/>
+<!-- fence -->
+<g id="fence" fill="#efe7d6">
+<rect x="430" y="208" width="360" height="9" rx="2"/><rect x="430" y="236" width="360" height="9" rx="2"/>
+<g id="pickets"><rect x="440" y="196" width="12" height="80" rx="3"/><rect x="480" y="196" width="12" height="80" rx="3"/><rect x="520" y="196" width="12" height="80" rx="3"/><rect x="560" y="196" width="12" height="80" rx="3"/><rect x="600" y="196" width="12" height="80" rx="3"/><rect x="640" y="196" width="12" height="80" rx="3"/><rect x="680" y="196" width="12" height="80" rx="3"/><rect x="720" y="196" width="12" height="80" rx="3"/><rect x="760" y="196" width="12" height="80" rx="3"/></g>
+</g>
+<!-- tree -->
+<path d="M178 330 C182 280 176 230 186 190 L204 190 C212 232 206 282 212 330Z" fill="#6b4a33"/>
+<path d="M192 238 L150 205 M200 220 L240 188" stroke="#6b4a33" stroke-width="8" stroke-linecap="round"/>
+<g id="bare" opacity="0" stroke="#6b4a33" stroke-linecap="round" fill="none"><path d="M195 195 L195 120 M195 150 L150 105 M195 140 L245 100 M160 120 L135 95 M230 112 L262 100 M195 120 L180 80 M195 120 L215 78 M150 205 L110 180 M240 188 L285 165" stroke-width="6"/><path d="M135 95 L120 88 M262 100 L280 90 M180 80 L172 64 M215 78 L226 62 M110 180 L95 170 M285 165 L300 152" stroke-width="3"/></g>
+<g id="canopy">
+<circle cx="195" cy="150" r="78" fill="#3f7a35"/><circle cx="130" cy="178" r="54" fill="#3f7a35"/><circle cx="262" cy="172" r="58" fill="#3f7a35"/>
+<circle class="c2" cx="170" cy="120" r="44" fill="#5c9a45"/><circle class="c2" cx="236" cy="132" r="40" fill="#5c9a45"/><circle class="c2" cx="150" cy="185" r="30" fill="#5c9a45"/>
+</g>
+<!-- shrubs / bed -->
+<ellipse id="bed" cx="380" cy="300" rx="120" ry="20" fill="#5a3d2b"/>
+<g id="shrubs"><circle cx="320" cy="286" r="24" fill="#356b2f"/><circle cx="370" cy="280" r="30" fill="#356b2f"/><circle cx="430" cy="287" r="24" fill="#356b2f"/></g>
+<g id="flowers"><circle cx="312" cy="275" r="6" fill="#e86f8f"/><circle cx="330" cy="268" r="5" fill="#f4c542"/><circle cx="362" cy="262" r="6" fill="#ffffff"/><circle cx="384" cy="266" r="6" fill="#e86f8f"/><circle cx="420" cy="274" r="5" fill="#f4c542"/><circle cx="438" cy="282" r="6" fill="#b48ce0"/><circle cx="350" cy="280" r="5" fill="#b48ce0"/></g>
+<!-- paver patio in perspective -->
+<polygon id="patio" points="300,470 800,470 800,330 470,330" fill="#c79a6f"/>
+<g id="joints" stroke="#a87a52" stroke-width="3">
+<line x1="364" y1="432" x2="800" y2="432"/><line x1="404" y1="398" x2="800" y2="398"/><line x1="440" y1="365" x2="800" y2="365"/>
+<line x1="540" y1="330" x2="440" y2="470"/><line x1="610" y1="330" x2="570" y2="470"/><line x1="680" y1="330" x2="690" y2="470"/><line x1="750" y1="330" x2="790" y2="470"/>
+</g>
+<!-- patio set -->
+<g id="furniture"><rect x="600" y="352" width="96" height="10" rx="4" fill="#3b3a36"/><rect x="612" y="362" width="7" height="36" fill="#3b3a36"/><rect x="677" y="362" width="7" height="36" fill="#3b3a36"/><rect x="636" y="318" width="6" height="36" fill="#3b3a36"/><path id="umbrella" d="M590 322 Q639 270 688 322Z" fill="#9a5b3c"/></g>
+<!-- seasonal overlays -->
+<g id="snow" opacity="0">
+<g class="flakes" fill="#fff"><circle class="flake" cx="80" cy="20" r="4"/><circle class="flake" cx="250" cy="0" r="3" style="animation-delay:-2s"/><circle class="flake" cx="420" cy="10" r="4" style="animation-delay:-4s"/><circle class="flake" cx="560" cy="-10" r="3" style="animation-delay:-1s"/><circle class="flake" cx="720" cy="30" r="4" style="animation-delay:-3s"/><circle class="flake" cx="340" cy="40" r="3" style="animation-delay:-5s"/></g>
+</g>
+<g id="leaves" opacity="0"><ellipse class="fall-leaf" cx="220" cy="200" rx="7" ry="4" fill="#d1792f"/><ellipse class="fall-leaf" cx="290" cy="190" rx="7" ry="4" fill="#b8462c" style="animation-delay:-1.6s"/><ellipse class="fall-leaf" cx="150" cy="210" rx="7" ry="4" fill="#e2a637" style="animation-delay:-3.2s"/>
+<ellipse cx="120" cy="330" rx="9" ry="4" fill="#d1792f"/><ellipse cx="250" cy="340" rx="9" ry="4" fill="#b8462c"/><ellipse cx="90" cy="360" rx="9" ry="4" fill="#e2a637"/><ellipse cx="200" cy="372" rx="9" ry="4" fill="#d1792f"/></g>
+</svg>
+<div class="seasons" role="group" aria-label="Pick a season">
+<button type="button" data-s="spring" aria-pressed="true">Spring</button><button type="button" data-s="summer" aria-pressed="false">Summer</button><button type="button" data-s="fall" aria-pressed="false">Fall</button><button type="button" data-s="winter" aria-pressed="false">Winter</button>
+</div>
+<div class="season-svc" aria-live="polite"><div id="svc-out"></div></div>
+</div>
+</div></header>
+
+<section id="services" style="padding-top:40px"><div class="wrap"><h2>Everything outside your door</h2><p class="lead">From the first sketch to the weekly mow, one family handles the design, the build and the care.</p>
+<div class="svc">
+<article><div class="ico" style="background:#e4eed6"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d3a27" stroke-width="2"><path d="M3 21l6-6M14 4l6 6-9 9H5v-6z"/></svg></div><h3>Landscape design</h3><p>Master plans, 3D renderings and lighting design, so you can see the yard before anything goes in the ground.</p></article>
+<article><div class="ico" style="background:#f1e3d2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d3a27" stroke-width="2"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div><h3>Paver patios, walkways &amp; driveways</h3><p>Paver surfaces for the places you sit, walk and park.</p></article>
+<article><div class="ico" style="background:#ebe5da"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d3a27" stroke-width="2"><path d="M3 20h18M4 16h16M5 12h14M6 8h12"/></svg></div><h3>Hardscape construction</h3><p>Retaining walls, outdoor kitchens and fireplaces.</p></article>
+<article><div class="ico" style="background:#e4eed6"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d3a27" stroke-width="2"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"/></svg></div><h3>Landscape &amp; garden installation</h3><p>New plantings and garden beds, put in to match the plan.</p></article>
+<article><div class="ico" style="background:#f1e3d2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d3a27" stroke-width="2"><path d="M5 21V6l2-3 2 3v15M15 21V6l2-3 2 3v15M3 10h18M3 16h18"/></svg></div><h3>Fence installation</h3><p>Vinyl, aluminum, wood and chain link fencing.</p></article>
+<article><div class="ico" style="background:#ebe5da"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d3a27" stroke-width="2"><path d="M3 20h18M6 20v-6M10 20v-9M14 20v-7M18 20v-10"/></svg></div><h3>Lawn &amp; property care</h3><p>Weekly lawn maintenance, pruning, mulch and bed care, seasonal plantings and clean-ups.</p></article>
+</div></div></section>
+
+<section class="family" id="family"><div class="wrap"><h2>A father-and-son business</h2><p class="lead">Blooming Landscape has been crafting outdoor spaces in New Jersey for over 20 years, and it's still run by the family that started it.</p>
+<div class="people">
+<div class="person"><div class="mono" style="background:#cfe0b4" aria-hidden="true">MS</div><div><h3>Michael Sanchez</h3><p class="role">Owner · Landscape designer</p><p>Michael owns the business today and works as its landscape designer.</p></div></div>
+<div class="person"><div class="mono" style="background:#e3d6bf" aria-hidden="true">AS</div><div><h3>Alfredo Sanchez</h3><p class="role">Founder · ISA Certified Arborist</p><p>Alfredo, Michael's father, founded the company and is an ISA Certified Arborist.</p></div></div>
+</div></div></section>
+
+<section class="reviews" id="reviews"><div class="wrap"><h2>What customers say</h2><p class="lead">Homeowners rate Blooming Landscape highly on Birdeye. The live site would show your latest reviews here automatically.</p>
+<div class="box"><div class="big">4.7</div><div><div class="stars" aria-label="4.7 out of 5 stars">★★★★★</div><p class="meta">Based on 63 reviews on Birdeye<small>Review excerpts would appear here once they're pulled in from your review profile.</small></p></div><a class="btn line" href="#quote" style="margin-left:auto">Start your project</a></div>
+</div></section>
+
+<section id="area" style="padding-top:0"><div class="wrap"><h2>Where we work</h2><p class="lead">Based in West Orange and serving these nearby towns.</p>
+<ul class="towns"><li class="home">West Orange</li><li>Upper Montclair</li><li>Montclair</li><li>Livingston</li><li>Roseland</li><li>Summit</li><li>Maplewood</li><li>Short Hills</li><li>Chatham</li><li>New Providence</li><li>Union</li><li>Bloomfield</li><li>Mountain Lakes</li><li>Montville</li><li>Caldwell</li><li>West Caldwell</li><li>North Caldwell</li><li>Springfield</li><li>Glen Ridge</li><li>Essex Fells</li></ul>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free estimate</h2><p class="lead">Tell us about your yard. We'll call you back to talk it through and set up a visit.</p>
+<div class="contact"><div><span>Phone</span><a href="tel:+18622814989">862-281-4989</a></div><div><span>Email</span><a href="mailto:office@trustblooming.com">office@trustblooming.com</a></div><div><span>Based in</span>West Orange, NJ</div><div><span>Hours</span><p>Mon–Fri 8 AM – 4 PM<br>Sat upon availability<br>Sun closed</p></div></div></div>
+<form id="qf" novalidate>
+<label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Town<input name="town" autocomplete="address-level2" placeholder="e.g. Montclair"></label>
+<label>Project<select name="project"><option>Landscape design</option><option>Paver patio, walkway or driveway</option><option>Retaining wall, outdoor kitchen or fireplace</option><option>Landscape / garden installation</option><option>Fence installation</option><option>Lawn maintenance &amp; clean-ups</option><option>Something else</option></select></label>
+<label>Details<textarea name="details" placeholder="Size of the area, what you have in mind, timing…"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button><p class="form-note" id="fnote" role="status"></p></form></div></section>
+
+<footer><div class="wrap"><span>© 2026 Blooming Landscape · West Orange, NJ</span><span>Concept preview by Curbside Sites</span></div></footer>
+<div class="callbar"><a class="btn warm" href="tel:+18622814989">Call</a><a class="btn solid" href="#quote">Free estimate</a></div>
+
+<script>
+const S={
+ spring:{sky:'#cfe6ef',sun:'#f6d36b',hill:'#8fb36b',lawn:'#5f9440',c1:'#4f8a3a',c2:'#8cc06a',shrub:'#3f7a35',patio:'#c79a6f',joint:'#a87a52',umb:'#9a5b3c',flowers:1,snow:0,leaves:0,
+  t:'Spring: wake the yard up',l:['Spring clean-ups and fresh mulch for the beds','Landscape and garden installation','Seasonal plantings','Landscape design: master plans and 3D renderings']},
+ summer:{sky:'#a9d6ec',sun:'#ffcf3f',hill:'#6fa04a',lawn:'#3f7d2c',c1:'#2f6a2a',c2:'#4f8f3a',shrub:'#2c5f28',patio:'#cf9f70',joint:'#a87a52',umb:'#c0633d',flowers:.85,snow:0,leaves:0,
+  t:'Summer: live out there',l:['Weekly lawn maintenance','Paver patios, walkways and driveways','Outdoor kitchens and fireplaces','Fence installation: vinyl, aluminum, wood, chain link']},
+ fall:{sky:'#e9d7bd',sun:'#f0a84a',hill:'#b39a55',lawn:'#7f8f3d',c1:'#c0602d',c2:'#e2a637',shrub:'#8a5a2e',patio:'#b98c63',joint:'#957049',umb:'#7a4a33',flowers:0,snow:0,leaves:1,
+  t:'Fall: tidy up and build',l:['Fall clean-ups','Pruning trees and shrubs','Retaining walls and hardscape construction','Landscape lighting design']},
+ winter:{sky:'#d3dde6',sun:'#f4f1e8',hill:'#e6ebee',lawn:'#f3f5f6',c1:'#6b5546',c2:'#7d6656',shrub:'#55684f',patio:'#a7917d',joint:'#8a7562',umb:'#6c6a65',flowers:0,snow:1,leaves:0,
+  t:'Winter: plan next year',l:['Landscape design: master plans and 3D renderings','Lighting design','Plan a patio, walkway or outdoor kitchen for spring','Pruning']}
+};
+const $=id=>document.getElementById(id);
+function set(k){const s=S[k];
+ $('sky').setAttribute('fill',s.sky);$('sun').setAttribute('fill',s.sun);$('hill').setAttribute('fill',s.hill);$('lawn').setAttribute('fill',s.lawn);
+ document.querySelectorAll('#canopy circle').forEach(c=>c.setAttribute('fill',c.classList.contains('c2')?s.c2:s.c1));
+ $('canopy').setAttribute('opacity',k==='winter'?0:1);$('bare').setAttribute('opacity',k==='winter'?1:0);
+ document.querySelectorAll('#shrubs circle').forEach(c=>c.setAttribute('fill',s.shrub));
+ $('patio').setAttribute('fill',s.patio);$('joints').setAttribute('stroke',s.joint);$('umbrella').setAttribute('fill',s.umb);
+ $('flowers').setAttribute('opacity',s.flowers);$('snow').setAttribute('opacity',s.snow);$('leaves').setAttribute('opacity',s.leaves);
+ $('yard').dataset.season=k;
+ $('svc-out').innerHTML='<div class="fade"><h3>'+s.t+'</h3><ul>'+s.l.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
+ document.querySelectorAll('.seasons button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===k));
+}
+document.querySelectorAll('.seasons button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.s)));
+set('spring');
+$('qf').addEventListener('submit',e=>{e.preventDefault();$('fnote').textContent="Demo only — this form doesn't send anything. On the live site, your request would go straight to Blooming Landscape.";});
+</script>
+</body></html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>OnTrak Garage Doors — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2240;--navy2:#16325a;--steel:#c9d2dd;--orange:#ff6b1a;--paper:#f2f1ee;--muted:#5a6472;--line:rgba(13,34,64,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--navy);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Barlow Condensed',system-ui,sans-serif;line-height:.95;letter-spacing:-.005em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#06142a;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+/* NAV */
+.top{background:var(--navy);color:#fff;position:relative;z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{font-family:'Barlow Condensed';font-weight:800;font-size:26px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:10px;text-transform:uppercase}
+.brand svg{flex:none}
+.brand small{font-weight:600;font-size:15px;opacity:.7;letter-spacing:.08em}
+.links{display:flex;gap:22px;font-weight:600;font-size:15px}.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1;color:var(--orange)}
+.call{background:var(--orange);color:#0d2240;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;min-height:82vh;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 120px),radial-gradient(ellipse at 80% 20%,rgba(255,107,26,.16),transparent 55%)}
+.hero .content{position:relative;width:100%;max-width:1140px;margin:0 auto;padding:64px 22px 72px;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.eyebrow:before{content:"";width:26px;height:3px;background:var(--orange)}
+.hero h1{font-size:clamp(54px,9vw,108px);font-weight:800;margin:14px 0 18px;max-width:9ch}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.sub{font-size:19px;max-width:520px;color:rgba(255,255,255,.82)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--orange);color:#0d2240}
+.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn.navy{background:var(--navy);color:#fff}
+.addr{margin-top:26px;font-size:15px;color:rgba(255,255,255,.75)}.addr b{color:#fff}
+/* stats panel */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(255,255,255,.12);border-radius:10px;overflow:hidden}
+.stats div{background:var(--navy2);padding:22px 20px}
+.stats strong{display:block;font-family:'Barlow Condensed';font-weight:800;font-size:52px;line-height:1;color:#fff}
+.stats strong span{color:var(--orange)}
+.stats small{font-size:14px;color:rgba(255,255,255,.72);font-weight:500}
+/* THE DOOR */
+.door{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;background:#dfe5ec;animation:rollup 1.5s cubic-bezier(.65,0,.25,1) .55s forwards;box-shadow:0 18px 30px rgba(0,0,0,.45)}
+.door .panel{flex:1;border-bottom:3px solid #aeb9c6;background:linear-gradient(180deg,#eef2f6 0%,#dbe2ea 55%,#c6d0db 100%);position:relative}
+.door .panel:after{content:"";position:absolute;left:6%;right:6%;top:22%;bottom:22%;border:2px solid rgba(13,34,64,.10);border-radius:3px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 2px),rgba(13,34,64,.10) calc(25% - 2px) 25%)}
+.door .handle{position:absolute;bottom:6%;left:50%;width:120px;height:16px;margin-left:-60px;background:var(--navy);border-radius:4px;z-index:2}
+.door .stripe{height:14px;flex:none;background:repeating-linear-gradient(135deg,var(--orange) 0 18px,var(--navy) 18px 36px)}
+.door .label{position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center;font-family:'Barlow Condensed';font-weight:800;font-size:clamp(34px,7vw,80px);color:var(--navy);text-transform:uppercase;z-index:2;opacity:.9}
+@keyframes rollup{0%{transform:translateY(0)}12%{transform:translateY(2%)}100%{transform:translateY(-102%);visibility:hidden}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.door{display:none}*{transition:none!important}}
+/* SECTIONS */
+section{padding:92px 0}
+h2{font-size:clamp(40px,6vw,72px);font-weight:800;max-width:16ch}
+.kicker{font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SYMPTOM PICKER */
+.fix{background:#fff}
+.symptoms{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sym{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;text-align:left;background:var(--paper);border:2px solid transparent;border-radius:10px;padding:18px;cursor:pointer;font:inherit;color:var(--navy);transition:border-color .2s,transform .2s,background .2s}
+.sym:hover{border-color:var(--navy);transform:translateY(-2px)}
+.sym[aria-pressed=true]{border-color:var(--orange);background:#fff4ec}
+.sym svg{width:52px;height:52px}
+.sym b{display:block;font-family:'Barlow Condensed';font-size:24px;text-transform:uppercase;line-height:1.05}
+.sym span span{font-size:15px;color:var(--muted)}
+.answer{margin-top:22px;min-height:56px;padding:16px 20px;border-left:6px solid var(--orange);background:var(--paper);border-radius:0 8px 8px 0;font-size:17px}
+.answer a{font-weight:700}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.svc div{padding:22px 0;border-top:2px solid var(--line);display:grid;grid-template-columns:40px 1fr;gap:14px}
+.svc i{font-style:normal;font-family:'Barlow Condensed';font-weight:800;font-size:22px;color:var(--orange)}
+.svc h3{font-size:28px;margin-bottom:4px}.svc p{color:var(--muted);font-size:16px}
+.dealer{margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;padding:22px;border:2px dashed var(--line);border-radius:10px}
+.dealer b{font-weight:700;margin-right:8px}
+.dealer span{font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;padding:4px 14px;background:var(--navy);color:#fff;border-radius:4px}
+/* ABOUT */
+.about{background:var(--navy);color:#fff}
+.about .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.about h2{color:#fff}.about .lead{color:rgba(255,255,255,.78)}
+.facts{list-style:none;display:grid;gap:2px;background:rgba(255,255,255,.12);border-radius:10px;overflow:hidden}
+.facts li{background:var(--navy2);padding:18px 22px;display:flex;justify-content:space-between;gap:16px;font-size:16px}
+.facts li span{color:rgba(255,255,255,.7)}.facts li b{text-align:right}
+/* REVIEWS */
+.score{display:flex;align-items:baseline;gap:14px;margin-top:20px;flex-wrap:wrap}
+.score strong{font-family:'Barlow Condensed';font-size:72px;font-weight:800;line-height:1}
+.stars{color:var(--orange);letter-spacing:3px;font-size:22px}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quotes blockquote{background:#fff;border-top:6px solid var(--orange);border-radius:0 0 10px 10px;padding:26px;font-family:'Barlow Condensed';font-size:30px;font-weight:600;line-height:1.1}
+.quotes cite{display:block;font-family:Barlow;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:14px}
+/* ESTIMATE */
+.est{background:linear-gradient(180deg,var(--navy) 0,var(--navy) 100%);color:#fff;position:relative}
+.est:before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:repeating-linear-gradient(135deg,var(--orange) 0 18px,var(--navy) 18px 36px)}
+.est .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.est h2{color:#fff}.est .lead{color:rgba(255,255,255,.8)}
+.contact{margin-top:28px;display:grid;gap:12px;font-size:17px}
+.contact div{display:grid;grid-template-columns:90px 1fr;gap:10px;border-top:1px solid rgba(255,255,255,.15);padding-top:12px}
+.contact span{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);padding-top:3px}
+.contact a{text-decoration:none;font-weight:600}
+form{background:#fff;color:var(--navy);border-radius:12px;padding:28px;display:grid;gap:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+form h3{font-size:30px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cdd3db;border-radius:8px;font:inherit;font-size:16px;color:var(--navy);background:#fff}
+input:focus,select:focus,textarea:focus{border-color:var(--orange);outline:none;box-shadow:0 0 0 3px rgba(255,107,26,.25)}
+textarea{min-height:100px}
+.flash{animation:flash 1.2s ease}
+@keyframes flash{0%,40%{box-shadow:0 0 0 6px var(--orange)}100%{box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}}
+.formnote{font-size:14px;color:var(--muted);min-height:1.2em}
+.formnote.on{color:#a33d00;font-weight:700}
+footer{padding:44px 0 36px;font-size:15px;background:#06142a;color:rgba(255,255,255,.72)}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+footer h3{font-size:20px;color:#fff;margin-bottom:10px}
+footer ul{list-style:none;display:grid;gap:4px}footer a{text-decoration:none}footer a:hover{color:var(--orange)}
+footer .base{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px}
+.callbar{display:none}
+@media(max-width:900px){.hero .content,.about .grid,.est .grid{grid-template-columns:1fr}.symptoms{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}.links{display:none}}
+@media(max-width:640px){
+ section{padding:64px 0}.hero{min-height:auto}.hero .content{padding:52px 22px 56px;gap:36px}
+ .symptoms,.svc{grid-template-columns:1fr}.sym{padding:14px}
+ .stats strong{font-size:42px}.stats div{padding:18px 16px}
+ footer .cols{grid-template-columns:1fr}
+ nav .call{display:none}.brand small{display:none}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.18);z-index:30}.callbar a{flex:1}
+ body{padding-bottom:76px}
+ form{padding:22px}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for OnTrak Garage Doors by <a href="https://curbsidesites.github.io/"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+
+<div class="top"><nav aria-label="Main">
+<a class="brand" href="#top"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path d="M2 11 17 2l15 9v17H2z" fill="none" stroke="#ff6b1a" stroke-width="3" stroke-linejoin="round"/><rect x="8" y="14" width="18" height="3" fill="#fff"/><rect x="8" y="19" width="18" height="3" fill="#fff"/><rect x="8" y="24" width="18" height="3" fill="#fff"/></svg>OnTrak <small>Garage Doors</small></a>
+<div class="links"><a href="#fix">What's wrong?</a><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#estimate">Estimate</a></div>
+<a class="call" href="tel:+19089262788">(908) 926-2788</a></nav></div>
+
+<header class="hero" id="top">
+<div class="door" aria-hidden="true"><div class="panel"></div><div class="panel"></div><div class="panel"><div class="label">OnTrak</div></div><div class="panel"></div><div class="panel"><div class="handle"></div></div><div class="stripe"></div></div>
+<div class="content">
+<div><span class="eyebrow">Linden, NJ · Since 2005</span>
+<h1>Your door, back <em>on track.</em></h1>
+<p class="sub">Garage door repair, installation, openers and maintenance for homes and businesses. Emergency service available, 6:00am to 8:00pm. Ask for Al.</p>
+<div class="btns"><a class="btn solid" href="#fix">What's wrong with your door?</a><a class="btn line" href="tel:+19089262788">Call (908) 926-2788</a></div>
+<p class="addr"><b>1820 Klem Ave, Linden, NJ 07036</b> · Licensed &amp; fully insured</p></div>
+<div class="stats" aria-label="OnTrak at a glance">
+<div><strong>1200<span>+</span></strong><small>satisfied customers</small></div>
+<div><strong>4.9<span>★</span></strong><small>on Google · 49 reviews</small></div>
+<div><strong>2005</strong><small>quality service since</small></div>
+<div><strong>6am</strong><small>open 6:00am – 8:00pm</small></div>
+</div></div></header>
+
+<section class="fix" id="fix"><div class="wrap">
+<p class="kicker">Start here</p><h2>What's wrong with your door?</h2>
+<p class="lead">Pick the closest match. We'll fill in the estimate form for you, so you only have to add your name and number.</p>
+<div class="symptoms" role="group" aria-label="Garage door problems">
+<button class="sym" type="button" aria-pressed="false" data-svc="Garage door repair" data-msg="My garage door won't open (or won't close all the way)." data-tip="A door that won't move can be the opener, the springs or the cables. Don't force it. Call and describe what the door is doing."><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="8" width="44" height="38" rx="3" fill="#0d2240"/><rect x="9" y="14" width="34" height="6" fill="#c9d2dd"/><rect x="9" y="23" width="34" height="6" fill="#c9d2dd"/><rect x="9" y="32" width="34" height="6" fill="#c9d2dd"/><circle cx="40" cy="40" r="10" fill="#ff6b1a"/><path d="M36 36l8 8M44 36l-8 8" stroke="#fff" stroke-width="3"/></svg><span><b>Won't open</b><span>Stuck, half-way, or reverses</span></span></button>
+<button class="sym" type="button" aria-pressed="false" data-svc="Garage door maintenance" data-msg="My garage door is noisy (grinding, squeaking or banging)." data-tip="Noise usually means worn rollers, dry hinges or a loose track. A maintenance visit is often all it takes."><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="8" width="30" height="38" rx="3" fill="#0d2240"/><rect x="9" y="14" width="20" height="6" fill="#c9d2dd"/><rect x="9" y="23" width="20" height="6" fill="#c9d2dd"/><rect x="9" y="32" width="20" height="6" fill="#c9d2dd"/><path d="M38 18q6 8 0 16M43 13q10 13 0 26" fill="none" stroke="#ff6b1a" stroke-width="3" stroke-linecap="round"/></svg><span><b>Noisy</b><span>Grinding, squeaking, banging</span></span></button>
+<button class="sym" type="button" aria-pressed="false" data-svc="Garage door openers" data-msg="My opener or remote isn't working right." data-tip="Openers and remotes are a common fix. If it's time for a new opener, OnTrak installs those too."><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="14" y="4" width="24" height="44" rx="6" fill="#0d2240"/><circle cx="26" cy="18" r="6" fill="#ff6b1a"/><rect x="20" y="30" width="12" height="4" rx="2" fill="#c9d2dd"/><rect x="20" y="37" width="12" height="4" rx="2" fill="#c9d2dd"/></svg><span><b>Opener / remote</b><span>Unresponsive, slow, or dead</span></span></button>
+<button class="sym" type="button" aria-pressed="false" data-svc="Garage door repair" data-msg="I think I have a broken spring or cable." data-tip="Springs and cables are under heavy tension. Please don't try this one yourself. Give us a call."><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M6 26c3-8 5 8 8 0s5 8 8 0" fill="none" stroke="#0d2240" stroke-width="4" stroke-linecap="round"/><path d="M30 26c3-8 5 8 8 0s5 8 8 0" fill="none" stroke="#0d2240" stroke-width="4" stroke-linecap="round"/><path d="M26 10l-3 8 5 4-3 8" fill="none" stroke="#ff6b1a" stroke-width="3" stroke-linejoin="round"/></svg><span><b>Spring or cable</b><span>Loud bang, door very heavy</span></span></button>
+<button class="sym" type="button" aria-pressed="false" data-svc="Garage door repair" data-msg="My garage door came off its track (crooked or jammed)." data-tip="An off-track door can drop without warning. Leave it where it is and give us a call."><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="6" width="5" height="40" fill="#0d2240"/><rect x="41" y="6" width="5" height="40" fill="#0d2240"/><g transform="rotate(-12 26 28)"><rect x="12" y="16" width="28" height="7" fill="#ff6b1a"/><rect x="12" y="26" width="28" height="7" fill="#c9d2dd"/><rect x="12" y="36" width="28" height="7" fill="#c9d2dd"/></g></svg><span><b>Off track</b><span>Crooked, jammed, or bent</span></span></button>
+<button class="sym" type="button" aria-pressed="false" data-svc="Garage door installation" data-msg="I'm looking for a new garage door." data-tip="OnTrak is an authorized dealer for CHI Overhead Doors, Clopay and Haas, with doors to choose from for every kind of home."><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M4 20 26 6l22 14v26H4z" fill="#0d2240"/><rect x="11" y="24" width="30" height="5" fill="#c9d2dd"/><rect x="11" y="31" width="30" height="5" fill="#c9d2dd"/><rect x="11" y="38" width="30" height="5" fill="#c9d2dd"/><circle cx="41" cy="13" r="9" fill="#ff6b1a"/><path d="M41 8v10M36 13h10" stroke="#fff" stroke-width="3"/></svg><span><b>New door</b><span>Replace or upgrade</span></span></button>
+</div>
+<p class="answer" id="answer" aria-live="polite">Tap a problem above. Not sure what's going on? <a href="tel:+19089262788">Call (908) 926-2788</a> and describe the sound or what the door is doing.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<p class="kicker">Services</p><h2>Homes, shops and everything with a door.</h2>
+<p class="lead">Residential and commercial garage doors, from a quick repair to a full installation.</p>
+<div class="svc">
+<div id="svc-repair"><i>01</i><span><h3>Garage door repair</h3><p>Doors that are stuck, off track, noisy or just not right.</p></span></div>
+<div id="svc-install"><i>02</i><span><h3>Installation</h3><p>New garage doors for homes and businesses.</p></span></div>
+<div id="svc-openers"><i>03</i><span><h3>Garage door openers</h3><p>Opener and remote repair and replacement.</p></span></div>
+<div id="svc-maint"><i>04</i><span><h3>Maintenance</h3><p>Keep your door running smoothly and quietly.</p></span></div>
+<div id="svc-commercial"><i>05</i><span><h3>Residential &amp; commercial</h3><p>From single-car garages to commercial doors.</p></span></div>
+<div id="svc-emergency"><i>06</i><span><h3>Emergency service</h3><p>Door stuck open or won't close? Call <a href="tel:+19089262788">(908) 926-2788</a>.</p></span></div>
+</div>
+<div class="dealer"><b>Authorized dealer for</b><span>CHI Overhead Doors</span><span>Clopay</span><span>Haas</span></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap grid">
+<div><p class="kicker">About</p><h2>Ask for Al.</h2><p class="lead">OnTrak was founded by Al and has provided quality garage door service from Linden since 2005, for more than 1,200 satisfied customers. Call and ask for Al.</p>
+<div class="btns"><a class="btn solid" href="#estimate">Get an estimate</a></div></div>
+<ul class="facts">
+<li><span>Based at</span><b>1820 Klem Ave, Linden, NJ 07036</b></li>
+<li><span>Hours</span><b>6:00am – 8:00pm</b></li>
+<li><span>Serving since</span><b>2005</b></li>
+<li><span>Customers</span><b>1,200+ satisfied</b></li>
+<li><span>Credentials</span><b>Licensed &amp; fully insured<br>LIC. #13VH05845200</b></li>
+</ul></div></section>
+
+<section id="reviews"><div class="wrap">
+<p class="kicker">Reviews</p><h2>What Linden says.</h2>
+<div class="score"><strong>4.9</strong><span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span><span>from 49 Google reviews</span></div>
+<div class="quotes">
+<blockquote>“He paid attention to every detail.”<cite>Noreen K. · Google review</cite></blockquote>
+<blockquote>“He is extremely responsive and gave a fair estimate.”<cite>Jigar P. · Google review</cite></blockquote>
+<blockquote>“I recommend Ontrak to anyone who needs help with their garages!”<cite>Brandon R. · Google review</cite></blockquote>
+</div></div></section>
+
+<section class="est" id="estimate"><div class="wrap grid">
+<div><p class="kicker">Free estimate</p><h2>Tell us what's going on.</h2><p class="lead">Send the details and OnTrak will call you back. If your door is stuck open or unsafe, call instead.</p>
+<div class="contact">
+<div><span>Phone</span><a href="tel:+19089262788">(908) 926-2788</a></div>
+<div><span>Email</span><a href="mailto:info@ontraknj.com">info@ontraknj.com</a></div>
+<div><span>Shop</span><b style="font-weight:600">1820 Klem Ave, Linden, NJ 07036</b></div>
+<div><span>Hours</span><b style="font-weight:600">6:00am – 8:00pm</b></div>
+</div></div>
+<form id="form" novalidate>
+<h3>Request an estimate</h3>
+<label>Name<input name="name" autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Service<select id="service" name="service"><option>Garage door repair</option><option>Garage door installation</option><option>Garage door openers</option><option>Garage door maintenance</option><option>Commercial garage doors</option><option>Emergency service</option></select></label>
+<label>What's happening?<textarea id="details" name="details" placeholder="What the door is doing, when it started, residential or commercial…"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button>
+<p class="formnote" id="formnote" aria-live="polite"></p>
+</form></div></section>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><h3>OnTrak Garage Doors</h3><p>1820 Klem Ave, Linden, NJ 07036<br><a href="tel:+19089262788">(908) 926-2788</a> · <a href="mailto:info@ontraknj.com">info@ontraknj.com</a><br>6:00am – 8:00pm<br>Licensed &amp; fully insured · LIC. #13VH05845200</p></div>
+<div><h3>Services</h3><ul><li><a href="#svc-repair">Garage door repair</a></li><li><a href="#svc-install">Installation</a></li><li><a href="#svc-openers">Openers</a></li><li><a href="#svc-maint">Maintenance</a></li><li><a href="#svc-commercial">Commercial doors</a></li><li><a href="#svc-emergency">Emergency service</a></li></ul></div>
+<div><h3>Explore</h3><ul><li><a href="#fix">What's wrong with your door?</a></li><li><a href="#about">About Al</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#estimate">Free estimate</a></li></ul></div>
+</div>
+<div class="base"><span>© 2026 OnTrak Garage Doors</span><span>Concept preview by Curbside Sites. Not the official site.</span></div>
+</div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19089262788">Call now</a><a class="btn navy" href="#estimate">Free estimate</a></div>
+<script>
+const syms=document.querySelectorAll('.sym'),ans=document.getElementById('answer'),
+ sel=document.getElementById('service'),det=document.getElementById('details'),form=document.getElementById('form');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+syms.forEach(b=>b.addEventListener('click',()=>{
+ syms.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ sel.value=b.dataset.svc;det.value=b.dataset.msg+' ';
+ ans.innerHTML='<b>'+b.querySelector('b').textContent+':</b> '+b.dataset.tip+' <a href="#estimate" id="go">Your estimate form is filled in →</a>';
+ document.getElementById('go').addEventListener('click',e=>{e.preventDefault();goForm();});
+}));
+function goForm(){
+ document.getElementById('estimate').scrollIntoView({behavior:reduce?'auto':'smooth'});
+ form.classList.remove('flash');void form.offsetWidth;if(!reduce)form.classList.add('flash');
+ setTimeout(()=>form.querySelector('input').focus({preventScroll:true}),reduce?0:600);
+}
+form.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('formnote');n.textContent="Demo only — this form doesn't send anything. On the live site, your request would go straight to OnTrak.";n.classList.add('on');});
+</script>
+</body></html>
