@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>I Do Windows | Window &amp; Gutter Cleaning in Mendham, NJ — Concept Preview</title>
+<meta name="description" content="Family-run window and gutter cleaning in Mendham, NJ, serving Morris and Somerset Counties since 1983. Concept preview by Curbside Sites.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter+Tight:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e2f2e;--spruce:#174a47;--glass:#d7ecf3;--sky:#9fd0e3;--sun:#f2c14e;--paper:#f6f4ee;--muted:#55625f;--line:rgba(14,47,46,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.02;letter-spacing:-.02em;font-weight:800}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px;opacity:.94}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--sun);color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.line{border:2px solid var(--ink);color:var(--ink)}
+
+/* HERO */
+.hero{padding:30px 0 70px}
+.hero .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--spruce)}
+.hero h1{font-size:clamp(48px,8.4vw,104px);margin:14px 0 18px;max-width:9ch}
+.hero h1 em{font-style:italic;color:var(--spruce)}
+.hero p.sub{font-size:19px;color:var(--muted);max-width:480px;margin-bottom:26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:24px;font-weight:700;font-size:15px}
+.rating span{color:#d99a00;letter-spacing:2px}
+
+/* SIGNATURE: before / after window */
+.ba{position:relative;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 40px 70px -40px rgba(14,47,46,.55);touch-action:pan-y;user-select:none;-webkit-user-select:none;aspect-ratio:5/6;cursor:ew-resize}
+.ba svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ba .dirty{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:0;pointer-events:none}
+.ba .handle::before{content:"";position:absolute;top:0;bottom:0;left:-2px;width:4px;background:#fff;box-shadow:0 0 0 1px rgba(14,47,46,.25)}
+.ba .knob{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--sun);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.ba .tag{position:absolute;top:14px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:999px;pointer-events:none}
+.ba .tag.l{left:14px;background:var(--ink);color:#fff}
+.ba .tag.r{right:14px;background:rgba(255,255,255,.88);color:var(--ink)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba:has(input:focus-visible){outline:3px solid var(--sun);outline-offset:4px}
+.ba-note{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
+.ba.sweep .dirty{transition:clip-path 1.5s cubic-bezier(.65,0,.25,1)}
+.ba.sweep .handle{transition:left 1.5s cubic-bezier(.65,0,.25,1)}
+@media (prefers-reduced-motion:reduce){.ba.sweep .dirty,.ba.sweep .handle{transition:none}}
+
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.2vw,60px);max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+
+/* WHY */
+.why{background:var(--ink);color:#fff}
+.why h2{color:#fff}.why .lead{color:rgba(255,255,255,.75)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.18)}
+.facts div{padding:24px 22px 0 0}
+.facts b{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,48px);color:var(--sun);line-height:1}
+.facts span{display:block;margin-top:10px;color:rgba(255,255,255,.82);font-size:16px}
+
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svc div{padding:22px 0;border-top:1px solid var(--line)}
+.svc h3{font-size:24px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+
+/* AREA */
+.area{background:var(--glass)}
+.towns{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.towns h3{font-size:22px;margin-bottom:12px}
+.towns ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.towns li{background:#fff;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;gap:34px}
+.quotes blockquote{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3.6vw,40px);font-weight:600;line-height:1.15;max-width:24ch;border-left:8px solid var(--sky);padding-left:22px}
+.quotes cite{display:block;font-family:'Inter Tight',sans-serif;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:10px}
+
+/* QUOTE FORM */
+.quote{background:var(--spruce);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote h2{color:#fff}.quote .lead{color:rgba(255,255,255,.82)}
+.contact{margin-top:26px;font-weight:600;display:grid;gap:8px;font-size:17px}
+.contact a{text-decoration:none;border-bottom:2px solid var(--sun)}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd6d4;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 16px;font-weight:500;font-size:15px}
+.checks label{font-weight:500;font-size:15px;display:flex;align-items:center;gap:6px}
+.checks input{width:auto;margin:0}
+.sent{display:none;background:#e7f4ec;border-radius:10px;padding:12px 14px;font-weight:600;font-size:15px}
+.sent.show{display:block}
+
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .hero .grid,.svc,.quote .grid,.towns{grid-template-columns:1fr}
+ .hero{padding:10px 0 56px}.hero .grid{gap:30px}
+ .facts{grid-template-columns:1fr 1fr}.facts div{padding-bottom:22px}
+ section{padding:64px 0}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:30}.callbar a{flex:1;text-align:center}
+ body{padding-bottom:76px}nav .call{display:none}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for I Do Windows by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+
+<nav><a class="brand" href="#"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="3" fill="#0e2f2e"/><rect x="5" y="5" width="9" height="9" fill="#9fd0e3"/><rect x="16" y="5" width="9" height="9" fill="#d7ecf3"/><rect x="5" y="16" width="9" height="9" fill="#d7ecf3"/><rect x="16" y="16" width="9" height="9" fill="#9fd0e3"/></svg>I Do Windows</a><a class="call" href="tel:+19735437527">(973) 543-7527</a></nav>
+
+<header class="hero"><div class="wrap grid">
+ <div>
+  <p class="eyebrow">Mendham, NJ · Since 1983</p>
+  <h1>See the view <em>again.</em></h1>
+  <p class="sub">Family-run window and gutter cleaning for homes across Morris and Somerset Counties. An owner is on every job, and every estimate is free.</p>
+  <div class="btns"><a class="btn solid" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+19735437527">Call (973) 543-7527</a></div>
+  <p class="rating"><span>★★★★★</span> 5.0 on Yelp · 13 reviews</p>
+ </div>
+ <div>
+  <div class="ba" id="ba" style="--x:50%">
+   <!-- CLEAN window (after) -->
+   <svg viewBox="0 0 500 600" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fc1dc"/><stop offset=".7" stop-color="#cfe9f2"/><stop offset="1" stop-color="#eef7f9"/></linearGradient>
+     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity=".22"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></linearGradient>
+     <g id="scene">
+      <rect width="500" height="600" fill="url(#sky)"/>
+      <circle cx="380" cy="120" r="38" fill="#fff6d6"/>
+      <path d="M0 360 Q90 300 190 340 T380 320 T500 330 V600 H0Z" fill="#6f9f7a"/>
+      <path d="M0 410 Q120 370 250 400 T500 390 V600 H0Z" fill="#4f8360"/>
+      <g fill="#2f5e45"><ellipse cx="80" cy="350" rx="38" ry="62"/><ellipse cx="140" cy="370" rx="30" ry="50"/><ellipse cx="420" cy="345" rx="44" ry="70"/></g>
+      <rect x="225" y="360" width="90" height="62" fill="#f3efe5"/><path d="M215 362 L270 324 L325 362Z" fill="#9b4b3c"/><rect x="262" y="388" width="16" height="34" fill="#6b4a32"/>
+      <path d="M0 480 Q250 450 500 490 V600 H0Z" fill="#3d6b4f"/>
+     </g>
+    </defs>
+    <use href="#scene"/>
+    <rect width="500" height="600" fill="url(#shine)"/>
+   </svg>
+   <!-- DIRTY window (before) -->
+   <svg class="dirty" viewBox="0 0 500 600" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <defs>
+     <filter id="grime" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018 .03" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .36  0 0 0 0 .24  0 0 0 -1.6 1.25"/></filter>
+     <filter id="specks" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="1" seed="3"/><feColorMatrix values="0 0 0 0 .25  0 0 0 0 .22  0 0 0 0 .16  0 0 0 -9 6.2"/></filter>
+     <filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+    </defs>
+    <g filter="url(#blur)"><use href="#scene"/></g>
+    <rect width="500" height="600" fill="#b9ad8c" opacity=".42"/>
+    <rect width="500" height="600" filter="url(#grime)" opacity=".9"/>
+    <rect width="500" height="600" filter="url(#specks)" opacity=".7"/>
+    <g fill="none" stroke="#8a7c5c" stroke-opacity=".45" stroke-width="6" stroke-linecap="round">
+     <path d="M60 40 V170"/><path d="M150 30 V120"/><path d="M330 50 V210"/><path d="M430 40 V150"/><path d="M95 320 V430"/><path d="M380 330 V470"/>
+    </g>
+    <path d="M0 600 V530 Q120 500 250 540 T500 520 V600Z" fill="#6c5d3f" opacity=".55"/>
+   </svg>
+   <!-- Window frame on top of both -->
+   <svg viewBox="0 0 500 600" aria-hidden="true" preserveAspectRatio="xMidYMid slice" style="pointer-events:none">
+    <g fill="#fbfaf6"><rect x="0" y="0" width="500" height="26"/><rect x="0" y="574" width="500" height="26"/><rect x="0" y="0" width="26" height="600"/><rect x="474" y="0" width="26" height="600"/><rect x="0" y="288" width="500" height="24"/><rect x="241" y="0" width="18" height="600"/><rect x="0" y="146" width="500" height="10"/><rect x="0" y="444" width="500" height="10"/></g>
+   </svg>
+   <div class="handle"><div class="knob"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="6" width="24" height="6" rx="2" fill="#0e2f2e"/><rect x="13" y="12" width="4" height="15" rx="2" fill="#0e2f2e"/><rect x="3" y="4" width="24" height="3" rx="1.5" fill="#174a47"/></svg></div></div>
+   <span class="tag l">Before</span><span class="tag r">After</span>
+   <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Drag to compare a dirty window with a clean one">
+  </div>
+  <p class="ba-note">Drag the squeegee to clean the glass.</p>
+ </div>
+</div></header>
+
+<section class="why"><div class="wrap">
+ <h2>Why homeowners keep calling I Do Windows</h2>
+ <p class="lead">Same family, same careful crew, and an owner on every job. Some customers have trusted us with their windows for over 20 years.</p>
+ <div class="facts">
+  <div><b>1983</b><span>Family-run and serving Morris and Somerset Counties ever since</span></div>
+  <div><b>40+</b><span>Years in business</span></div>
+  <div><b>Free</b><span>On-site estimates with no obligation</span></div>
+  <div><b>Insured</b><span>Fully insured and bonded, with environmentally friendly cleaning</span></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Glass, gutters, and the details in between</h2>
+ <p class="lead">Inside and out, for homes and businesses.</p>
+ <div class="svc">
+  <div><h3>Window cleaning</h3><p>Streak-free glass inside and out, including sills, tracks, skylights and mirrors.</p></div>
+  <div><h3>Gutter cleaning</h3><p>Leaves and debris cleared so rainwater drains properly and away from your house.</p></div>
+  <div><h3>Screen cleaning &amp; repair</h3><p>Screens washed, and tears or holes repaired.</p></div>
+  <div><h3>Stain removal</h3><p>Hard water, mineral and oxidation stains treated on glass.</p></div>
+  <div><h3>Shower doors</h3><p>Soap scum, hard water marks and grime removed.</p></div>
+  <div><h3>Construction clean-up</h3><p>Glass and frames cleaned after a renovation, plus ceiling fans and other hard-to-reach spots.</p></div>
+ </div>
+</div></section>
+
+<section class="area"><div class="wrap">
+ <h2>Where we work</h2>
+ <p class="lead">Based in Mendham, serving towns across Morris and Somerset Counties.</p>
+ <div class="towns">
+  <div><h3>Morris County</h3><ul><li>Mendham</li><li>Morristown</li><li>Chester</li><li>Brookside</li><li>Randolph</li><li>Harding</li><li>New Vernon</li><li>Long Valley</li><li>Flanders</li><li>Mount Olive</li><li>Roxbury</li><li>Succasunna</li><li>Ledgewood</li><li>Ironia</li><li>Mount Freedom</li></ul></div>
+  <div><h3>Somerset County</h3><ul><li>Bernardsville</li><li>Basking Ridge</li><li>Bedminster</li><li>Far Hills</li><li>Gladstone</li><li>Peapack</li><li>Liberty Corner</li></ul></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>What customers say</h2>
+ <p class="lead">Short excerpts from testimonials customers have shared with I Do Windows.</p>
+ <div class="quotes">
+  <blockquote>“Without question the best window cleaners in the area”<cite>Barbara, Mendham</cite></blockquote>
+  <blockquote>“Been using their service for over 20 years now.”<cite>William, Far Hills</cite></blockquote>
+  <blockquote>“The best window cleaners I’ve ever used!!!”<cite>Betty, Ledgewood</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+ <div>
+  <h2>Get a free estimate</h2>
+  <p class="lead">Tell us a little about your home. We'll call to set up a time for an on-site estimate.</p>
+  <div class="contact">
+   <span>Phone: <a href="tel:+19735437527">(973) 543-7527</a></span>
+   <span>Email: <a href="mailto:info.idowindows@gmail.com">info.idowindows@gmail.com</a></span>
+   <span>Mendham, NJ 07945</span>
+  </div>
+ </div>
+ <form id="estimate">
+  <label>Name<input autocomplete="name" required></label>
+  <label>Phone<input type="tel" autocomplete="tel" required></label>
+  <label>Town<input autocomplete="address-level2" placeholder="e.g. Chester"></label>
+  <div><span style="font-size:14px;font-weight:700">What do you need?</span>
+   <div class="checks"><label><input type="checkbox" checked> Windows</label><label><input type="checkbox"> Gutters</label><label><input type="checkbox"> Screens</label><label><input type="checkbox"> Stain removal</label></div></div>
+  <label>House size<select><option>One story</option><option>Two stories</option><option>Three stories</option></select></label>
+  <label>Details<textarea placeholder="Number of windows, skylights, best time to reach you…"></textarea></label>
+  <button class="btn solid" type="submit">Request my free estimate</button>
+  <p class="sent" role="status" id="sent">Demo only, nothing was sent. On the live site this request would go straight to I Do Windows.</p>
+ </form>
+</div></section>
+
+<footer><div class="wrap"><span><b>I Do Windows</b> · Mendham, NJ · <a href="tel:+19735437527">(973) 543-7527</a> · © <span id="yr">2026</span></span><span><a href="https://curbsidesites.github.io/">Concept by Curbside Sites</a>. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19735437527">Call</a><a class="btn dark" href="#quote">Free estimate</a></div>
+
+<script>
+(function(){
+ var ba=document.getElementById('ba'),r=document.getElementById('baRange');
+ function set(v){ba.style.setProperty('--x',v+'%');r.value=v;}
+ r.addEventListener('input',function(){ba.classList.remove('sweep');set(r.value);});
+ var drag=false;
+ function fromEvent(e){var b=ba.getBoundingClientRect();return Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100));}
+ ba.addEventListener('pointerdown',function(e){drag=true;ba.classList.remove('sweep');set(fromEvent(e));});
+ window.addEventListener('pointermove',function(e){if(drag)set(fromEvent(e));});
+ window.addEventListener('pointerup',function(){drag=false;});
+ // On load: one squeegee pass across the glass, then settle in the middle
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  set(100);
+  setTimeout(function(){ba.classList.add('sweep');set(18);},450);
+  setTimeout(function(){set(50);},2000);
+  setTimeout(function(){ba.classList.remove('sweep');},3600);
+ }
+ document.getElementById('estimate').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').classList.add('show');});
+ document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body></html>

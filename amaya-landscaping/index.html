@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Amaya Landscaping &amp; Junk Removal | South Plainfield, NJ — Concept Preview</title>
+<meta name="description" content="Landscaping, lawn care, hardscaping, grading, yard drainage and junk removal in South Plainfield, Edison, Piscataway and New Brunswick, NJ.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#17331f;--leaf:#2f6b3a;--lime:#c6e04a;--soil:#6b4a2f;--cream:#f5f2e8;--muted:#5a6159;--sky:#cfe6ee}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--forest);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Archivo Black',Impact,system-ui,sans-serif;font-weight:400;line-height:1;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid #e8a317;outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#0d1f12;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Archivo Black',Impact,sans-serif;font-size:19px;text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--leaf)}
+.call{background:var(--forest);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--lime);color:var(--forest)}
+.btn.line{border:2px solid #fff;color:#fff}
+/* HERO: lawn stripes mowed in on load */
+.hero{position:relative;background:var(--leaf);color:#fff;overflow:hidden}
+.stripes{position:absolute;inset:0;display:flex}
+.stripes i{flex:1;background:#2a5f34;transform:scaleY(0);transform-origin:top;animation:mow .9s cubic-bezier(.6,0,.2,1) forwards}
+.stripes i:nth-child(even){background:#357540}
+.stripes i:nth-child(1){animation-delay:.1s}.stripes i:nth-child(2){animation-delay:.22s}.stripes i:nth-child(3){animation-delay:.34s}.stripes i:nth-child(4){animation-delay:.46s}.stripes i:nth-child(5){animation-delay:.58s}.stripes i:nth-child(6){animation-delay:.7s}.stripes i:nth-child(7){animation-delay:.82s}.stripes i:nth-child(8){animation-delay:.94s}
+@keyframes mow{to{transform:scaleY(1)}}
+.hero .content{position:relative;padding:72px 22px 80px;max-width:1120px;margin:0 auto}
+.hero .kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--lime)}
+.hero h1{font-size:clamp(48px,10vw,120px);max-width:10ch;margin-top:14px}
+.hero p{font-size:19px;max-width:540px;margin:20px 0 28px;opacity:.92}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:30px;font-weight:700}.rating span{color:#ffd24a;letter-spacing:2px}
+section{padding:88px 0}
+h2{font-size:clamp(34px,5.4vw,60px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SEASONS */
+.seasons{background:var(--forest);color:#fff}
+.seasons .lead{color:rgba(255,255,255,.75)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.tab{font:inherit;font-weight:700;font-size:16px;padding:11px 20px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+.tab[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:var(--forest)}
+.season-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center;margin-top:30px}
+.yard{width:100%;height:auto;border-radius:20px;display:block;background:var(--sky)}
+.yard *{transition:fill .7s ease,opacity .7s ease}
+.season-copy h3{font-size:clamp(28px,4vw,40px);color:var(--lime)}
+.season-copy p{margin-top:12px;color:rgba(255,255,255,.82)}
+.season-copy ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.season-copy li{padding:12px 16px;background:rgba(255,255,255,.07);border-radius:12px;font-weight:500}
+.season-copy li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--lime);margin-right:10px}
+.flake,.fall-leaf{opacity:0}
+.winter .flake{opacity:1;animation:snow 5s linear infinite}
+.fall .fall-leaf{opacity:1;animation:drift 4.5s ease-in infinite}
+@keyframes snow{from{transform:translateY(-40px)}to{transform:translateY(300px)}}
+@keyframes drift{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(40px,190px) rotate(260deg)}}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svc div{padding:22px 0;border-top:2px solid rgba(23,51,31,.14)}
+.svc h3{font-size:22px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+.towns{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px}
+.towns span{background:#e6ecd9;padding:8px 14px;border-radius:999px;font-weight:700;font-size:15px}
+/* REVIEWS */
+.reviews{background:#e9eedd}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:'Archivo Black',Impact,sans-serif;font-size:clamp(22px,2.4vw,28px);line-height:1.2;border-top:8px solid var(--leaf);padding-top:18px}
+.quotes cite{display:block;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:10px}
+/* QUOTE FORM */
+.quote{background:var(--leaf);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:rgba(255,255,255,.88)}
+form{background:#fff;color:var(--forest);border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd5c8;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--forest)}
+textarea{min-height:90px}
+.sent{display:none;background:#eef6d2;border-radius:10px;padding:12px;font-weight:700;font-size:15px}
+.contact{margin-top:22px;font-weight:600;line-height:1.9;overflow-wrap:anywhere}.quote .grid>div{min-width:0}.contact a{text-decoration:none;border-bottom:2px solid var(--lime)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:820px){.svc,.season-grid,.quote .grid,.quotes{grid-template-columns:1fr}section{padding:64px 0}.hero .content{padding:56px 22px 64px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:76px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stripes i{animation:none;transform:none}.winter .flake,.fall .fall-leaf{animation:none}.yard *{transition:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Amaya Landscaping &amp; Junk Removal by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Amaya<small>Landscaping &amp; Junk Removal</small></a><a class="call" href="tel:+19083314200">(908) 331-4200</a></nav>
+
+<header class="hero"><div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="content"><div class="kicker">South Plainfield, NJ · Middlesex County</div>
+<h1>Yards that look cared for.</h1>
+<p>Lawn care, landscaping, hardscaping, grading and drainage, plus junk removal and demolition when the yard needs clearing first.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free quote</a><a class="btn line" href="tel:+19083314200">Call (908) 331-4200</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 stars on Yelp · 24 reviews</div></div></header>
+
+<section class="seasons" id="seasons"><div class="wrap">
+<h2>What your yard needs right now</h2>
+<p class="lead">Pick a season to see the yard change, along with the work that matters most that time of year.</p>
+<div class="tabs" role="tablist" aria-label="Seasons">
+<button class="tab" role="tab" id="t-spring" aria-controls="season-panel" aria-selected="true" data-s="spring">Spring</button>
+<button class="tab" role="tab" id="t-summer" aria-controls="season-panel" aria-selected="false" data-s="summer">Summer</button>
+<button class="tab" role="tab" id="t-fall" aria-controls="season-panel" aria-selected="false" data-s="fall">Fall</button>
+<button class="tab" role="tab" id="t-winter" aria-controls="season-panel" aria-selected="false" data-s="winter">Winter</button>
+</div>
+<div class="season-grid">
+<svg class="yard spring" id="yard" viewBox="0 0 600 380" role="img" aria-label="Illustrated front yard that changes with the season">
+<rect id="sky" width="600" height="380" fill="#cfe6ee"/>
+<circle id="sun" cx="520" cy="70" r="34" fill="#ffd24a"/>
+<rect x="260" y="120" width="230" height="150" fill="#efe6d4"/><polygon points="245,125 375,50 505,125" fill="#7a3e2c"/>
+<polygon id="snowroof" points="245,125 375,50 505,125 495,128 375,60 255,128" fill="#fff" opacity="0"/>
+<rect x="355" y="185" width="44" height="85" fill="#17331f"/><rect x="285" y="150" width="46" height="40" fill="#cfe6ee" stroke="#fff" stroke-width="4"/><rect x="420" y="150" width="46" height="40" fill="#cfe6ee" stroke="#fff" stroke-width="4"/>
+<rect id="lawn" x="0" y="265" width="600" height="115" fill="#5fae4a"/>
+<g id="mowlines" opacity=".35"><rect x="0" y="285" width="600" height="14" fill="#3f8a33"/><rect x="0" y="315" width="600" height="14" fill="#3f8a33"/><rect x="0" y="345" width="600" height="14" fill="#3f8a33"/></g>
+<polygon points="355,270 399,270 430,380 330,380" fill="#c9b9a0"/>
+<g fill="#a89a84" opacity=".7"><rect x="352" y="290" width="50" height="4"/><rect x="345" y="315" width="64" height="4"/><rect x="338" y="345" width="80" height="4"/></g>
+<rect x="105" y="170" width="18" height="105" fill="#5b3d26"/>
+<circle id="c1" cx="114" cy="150" r="62" fill="#79c35a"/><circle id="c2" cx="72" cy="178" r="40" fill="#6bb84f"/><circle id="c3" cx="158" cy="176" r="42" fill="#6bb84f"/>
+<g id="blooms"><circle cx="90" cy="130" r="6" fill="#f6b5c8"/><circle cx="135" cy="120" r="6" fill="#f6b5c8"/><circle cx="150" cy="165" r="6" fill="#f6b5c8"/><circle cx="70" cy="170" r="6" fill="#f6b5c8"/><circle cx="114" cy="170" r="6" fill="#f6b5c8"/></g>
+<g id="shrubs"><ellipse cx="290" cy="268" rx="30" ry="20" fill="#3f8a33"/><ellipse cx="470" cy="268" rx="30" ry="20" fill="#3f8a33"/></g>
+<g id="flowers"><circle cx="270" cy="282" r="5" fill="#ffd24a"/><circle cx="290" cy="286" r="5" fill="#e86a5a"/><circle cx="310" cy="282" r="5" fill="#ffd24a"/><circle cx="450" cy="282" r="5" fill="#e86a5a"/><circle cx="470" cy="286" r="5" fill="#ffd24a"/><circle cx="490" cy="282" r="5" fill="#e86a5a"/></g>
+<g id="ground-leaves" opacity="0"><ellipse cx="60" cy="300" rx="9" ry="5" fill="#d9822b"/><ellipse cx="160" cy="320" rx="9" ry="5" fill="#c2471f"/><ellipse cx="210" cy="292" rx="9" ry="5" fill="#e8b230"/><ellipse cx="120" cy="350" rx="9" ry="5" fill="#d9822b"/><ellipse cx="520" cy="320" rx="9" ry="5" fill="#c2471f"/></g>
+<g class="fall-leaf"><ellipse cx="90" cy="150" rx="8" ry="4" fill="#d9822b"/></g>
+<g class="fall-leaf" style="animation-delay:1.5s"><ellipse cx="140" cy="140" rx="8" ry="4" fill="#c2471f"/></g>
+<g class="fall-leaf" style="animation-delay:3s"><ellipse cx="60" cy="170" rx="8" ry="4" fill="#e8b230"/></g>
+<g fill="#fff"><circle class="flake" cx="60" cy="20" r="4"/><circle class="flake" cx="180" cy="40" r="3" style="animation-delay:1s"/><circle class="flake" cx="300" cy="10" r="4" style="animation-delay:2.2s"/><circle class="flake" cx="430" cy="30" r="3" style="animation-delay:.6s"/><circle class="flake" cx="560" cy="15" r="4" style="animation-delay:3s"/><circle class="flake" cx="240" cy="60" r="3" style="animation-delay:4s"/></g>
+</svg>
+<div class="season-copy" id="season-panel" role="tabpanel" aria-live="polite" aria-labelledby="t-spring">
+<h3 id="s-title">Spring: wake the yard up</h3>
+<p id="s-text">Clear out what winter left behind and fix the low spots before the grass fills in.</p>
+<ul id="s-list"><li>Yard cleanup</li><li>Grading &amp; leveling</li><li>Landscaping &amp; planting</li></ul>
+</div></div></div></section>
+
+<section id="services"><div class="wrap"><h2>One crew for the whole yard</h2><p class="lead">From weekly mowing to a full regrade, plus the hauling and demolition that often has to come first.</p>
+<div class="svc">
+<div><h3>Landscaping &amp; maintenance</h3><p>Design, planting and ongoing care to keep beds and borders sharp.</p></div>
+<div><h3>Lawn care</h3><p>Regular mowing, edging and seasonal care for a thick, even lawn.</p></div>
+<div><h3>Hardscaping</h3><p>Patios, walkways and other stone features built to last.</p></div>
+<div><h3>Grading &amp; leveling</h3><p>Reshaping soil so the yard is even and water moves the right way.</p></div>
+<div><h3>Yard drainage</h3><p>Solutions for standing water, soggy spots and runoff toward the house.</p></div>
+<div><h3>Yard cleanup</h3><p>Leaves, branches and debris cleared out, spring and fall.</p></div>
+<div><h3>Junk removal</h3><p>Old furniture, yard waste and clutter hauled away.</p></div>
+<div><h3>Demolition</h3><p>Sheds, decks and other structures taken down and removed.</p></div>
+</div>
+<div class="towns" aria-label="Service area"><span>South Plainfield</span><span>Edison</span><span>Piscataway</span><span>New Brunswick</span><span>Middlesex County</span><span>Somerset County</span></div>
+</div></section>
+
+<section class="reviews"><div class="wrap"><h2>Neighbors say it best</h2><p class="lead">Short excerpts from public Google reviews. The live site would show your latest reviews automatically, instead of empty stars.</p>
+<div class="quotes">
+<blockquote>“Jamie and his crew are absolutely amazing!”<cite>Allison S., Google reviewer</cite></blockquote>
+<blockquote>“Very professional &amp; easy to communicate with!”<cite>Samantha S., Google reviewer</cite></blockquote>
+<blockquote>“We will definitely be using their services again.”<cite>Anna L., Google reviewer</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free quote</h2><p class="lead">Tell us what the yard needs. We'll call you back to set up a time to take a look.</p>
+<p class="contact">Phone: <a href="tel:+19083314200">(908) 331-4200</a><br>Email: <a href="mailto:amayalandscaping.junk.removal1@gmail.com">amayalandscaping.junk.removal1@gmail.com</a><br>Based in South Plainfield, NJ</p></div>
+<form id="qf">
+<label>Name<input autocomplete="name" required></label><label>Phone<input type="tel" autocomplete="tel" required></label>
+<label>Town<select><option>South Plainfield</option><option>Edison</option><option>Piscataway</option><option>New Brunswick</option><option>Somewhere else nearby</option></select></label>
+<label>Service<select><option>Lawn care</option><option>Landscaping</option><option>Hardscaping</option><option>Grading &amp; leveling</option><option>Yard drainage</option><option>Yard cleanup</option><option>Junk removal</option><option>Demolition</option></select></label>
+<label>Details<textarea placeholder="Yard size, what's going on, timing…"></textarea></label>
+<button class="btn solid" type="submit">Request my quote</button>
+<p class="sent" id="sent" role="status">Demo only, nothing was sent. On the live site this would go straight to your inbox.</p></form></div></section>
+
+<footer><div class="wrap"><span><b>Amaya Landscaping &amp; Junk Removal LLC</b> · South Plainfield, NJ · © <span id="yr">2026</span></span><span><a href="https://curbsidesites.github.io/">Concept by Curbside Sites</a></span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19083314200">Call</a><a class="btn" style="background:var(--forest);color:#fff" href="#quote">Free quote</a></div>
+<script>
+const S={
+ spring:{t:'Spring: wake the yard up',p:'Clear out what winter left behind and fix the low spots before the grass fills in.',l:['Yard cleanup','Grading & leveling','Landscaping & planting'],sky:'#cfe6ee',lawn:'#5fae4a',c:['#79c35a','#6bb84f','#6bb84f'],blooms:1,flowers:1,leaves:0,sun:1,shrub:'#3f8a33',snowroof:0,mow:.35},
+ summer:{t:'Summer: keep it sharp',p:'Weekly care keeps the lawn even, and dry weather is the time to build that patio.',l:['Lawn care & mowing','Hardscaping','Landscaping maintenance'],sky:'#bfe3f2',lawn:'#3f9a3a',c:['#2f7d32','#2a7330','#2a7330'],blooms:0,flowers:1,leaves:0,sun:1,shrub:'#2a6b2c',snowroof:0,mow:.45},
+ fall:{t:'Fall: clear it out',p:'Get leaves and debris off the lawn, and sort out drainage before the wet months.',l:['Yard cleanup & leaf removal','Yard drainage','Junk removal'],sky:'#f1dfc4',lawn:'#8aa64a',c:['#e0892c','#c2471f','#e8b230'],blooms:0,flowers:0,leaves:1,sun:1,shrub:'#8a5a2b',snowroof:0,mow:.15},
+ winter:{t:'Winter: plan the big jobs',p:'A quiet yard is a good time to haul things away, take down old structures and plan spring projects.',l:['Junk removal','Demolition','Spring project planning'],sky:'#dfe6ec',lawn:'#f4f6f8',c:['#7a6a5a','#6d5e50','#6d5e50'],blooms:0,flowers:0,leaves:0,sun:0,shrub:'#c9d3cf',snowroof:1,mow:0}
+};
+const yard=document.getElementById('yard');
+function setSeason(k){const s=S[k];
+ yard.setAttribute('class','yard '+k);
+ sky.setAttribute('fill',s.sky);lawn.setAttribute('fill',s.lawn);
+ ['c1','c2','c3'].forEach((id,i)=>document.getElementById(id).setAttribute('fill',s.c[i]));
+ blooms.style.opacity=s.blooms;flowers.style.opacity=s.flowers;document.getElementById('ground-leaves').style.opacity=s.leaves;
+ sun.style.opacity=s.sun;snowroof.style.opacity=s.snowroof;mowlines.style.opacity=s.mow;
+ document.querySelectorAll('#shrubs ellipse').forEach(e=>e.setAttribute('fill',s.shrub));
+ document.getElementById('s-title').textContent=s.t;document.getElementById('s-text').textContent=s.p;
+ const ul=document.getElementById('s-list');ul.innerHTML='';s.l.forEach(x=>{const li=document.createElement('li');li.textContent=x;ul.appendChild(li)});
+ document.querySelectorAll('.tab').forEach(b=>{const on=b.dataset.s===k;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on)document.getElementById('season-panel').setAttribute('aria-labelledby',b.id)});
+}
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>setSeason(b.dataset.s));
+ b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();setSeason(n.dataset.s)}})});
+const m=new Date().getMonth();setSeason(m<2||m===11?'winter':m<5?'spring':m<8?'summer':'fall');
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').style.display='block'});
+</script>
+</body></html>
