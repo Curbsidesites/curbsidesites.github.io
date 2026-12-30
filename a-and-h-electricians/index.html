@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A &amp; H Electricians, Cranford NJ — Concept Preview</title>
+<meta name="description" content="Concept preview for A &amp; H Electricians, electricians at 5 Lenhome Dr in Cranford, NJ serving Union, Somerset and Morris counties.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0e1320;--night2:#182033;--amber:#ffb23f;--glow:#ffe1a6;--paper:#fbf7ef;--ink:#151a26;--muted:#5b6170;--line:rgba(21,26,38,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid #4fa3ff;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+/* HERO: lights on */
+.hero{position:relative;background:var(--night);color:#fff;overflow:hidden;transition:background .9s ease}
+.hero .halo{position:absolute;left:50%;top:-30%;width:140vw;height:120%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 30%,rgba(255,214,140,.55),rgba(255,178,63,.18) 40%,transparent 68%);opacity:0;transition:opacity 1s ease;pointer-events:none}
+.hero.lit{background:#2a2216}.hero.lit .halo{opacity:1}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Syne;font-weight:800;font-size:20px;text-decoration:none}
+.call{background:var(--amber);color:var(--ink);text-decoration:none;font-weight:600;padding:11px 18px;border-radius:999px;font-size:15px}
+.hero .inner{position:relative;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:56px 22px 80px;max-width:1120px;margin:0 auto}
+.hero h1{font-size:clamp(46px,9.5vw,112px);font-weight:800;max-width:11ch;color:rgba(255,255,255,.35);transition:color .9s ease,text-shadow .9s ease}
+.hero.lit h1{color:#fff;text-shadow:0 0 40px rgba(255,190,90,.35)}
+.hero p{font-size:19px;max-width:520px;margin:20px 0 28px;color:rgba(255,255,255,.78)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.amber{background:var(--amber);color:var(--ink)}
+.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.rating{margin-top:26px;font-weight:600}.rating span{color:var(--amber);letter-spacing:2px}
+/* the switch */
+.plate{width:128px;height:200px;background:linear-gradient(160deg,#f6f1e6,#d9d1c0);border-radius:16px;box-shadow:0 20px 40px -12px rgba(0,0,0,.6),inset 0 -4px 0 rgba(0,0,0,.08);display:grid;place-items:center;position:relative}
+.plate:before,.plate:after{content:"";position:absolute;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:#b8ad97}
+.plate:before{top:14px}.plate:after{bottom:14px}
+.toggle{width:52px;height:104px;border-radius:10px;background:#e8e1d2;border:0;cursor:pointer;position:relative;box-shadow:inset 0 2px 6px rgba(0,0,0,.18)}
+.toggle i{position:absolute;left:6px;right:6px;height:48px;border-radius:7px;background:linear-gradient(#fff,#ece5d6);box-shadow:0 4px 8px rgba(0,0,0,.25);bottom:6px;transition:bottom .25s cubic-bezier(.5,1.6,.5,1)}
+.toggle[aria-pressed=true] i{bottom:50px}
+.toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sw-label{display:block;text-align:center;font-size:13px;margin-top:12px;color:rgba(255,255,255,.6);letter-spacing:.08em;text-transform:uppercase}
+section{padding:84px 0}
+h2{font-size:clamp(34px,5.4vw,58px);font-weight:800;max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+.svc{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.svc h3{font-size:22px;margin:12px 0 6px}.svc p{color:var(--muted);font-size:16px}
+.bulb{width:12px;height:12px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 6px rgba(255,178,63,.2)}
+.towns{background:var(--night2);color:#fff}
+.towns h2{color:#fff}.towns .lead{color:rgba(255,255,255,.72)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;font-size:15px}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Syne;font-size:clamp(24px,2.8vw,32px);font-weight:600;line-height:1.15;border-top:4px solid var(--amber);padding-top:18px}
+.quotes cite{display:block;font-family:'Work Sans';font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+.owners{margin-top:12px;font-size:18px;color:var(--muted);max-width:560px}
+.quote{background:var(--amber)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote .lead{color:#3b3222}
+form{background:#fff;border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+label{font-size:14px;font-weight:600}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d6d6d6;border-radius:10px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:90px}
+.btn.dark{background:var(--night);color:#fff}
+.msg{font-size:15px;font-weight:600;min-height:1.2em}
+.contact{margin-top:22px;font-weight:600;line-height:1.9}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.svc,.quotes,.quote .grid{grid-template-columns:1fr}section{padding:64px 0}
+.hero .inner{grid-template-columns:1fr;padding:36px 22px 64px}.switch{order:-1;display:flex;align-items:center;gap:16px}.plate{width:84px;height:132px;border-radius:12px}.toggle{width:36px;height:72px}.toggle i{height:32px;left:4px;right:4px;bottom:4px}.toggle[aria-pressed=true] i{bottom:36px}.sw-label{margin-top:0;text-align:left}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for A &amp; H Electricians by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<header class="hero" id="hero"><div class="halo" aria-hidden="true"></div>
+<nav aria-label="Main"><a class="brand" href="#">A &amp; H Electricians</a><a class="call" href="tel:+19082727909">908-272-7909</a></nav>
+<div class="inner">
+<div><h1>Bringing your vision to light.</h1>
+<p>Electricians based in Cranford, wiring homes and businesses across Union, Somerset and Morris counties. Lighting, panels, generators and full rewires.</p>
+<div class="btns"><a class="btn amber" href="#quote">Get an estimate</a><a class="btn line" href="tel:+19082727909">Call 908-272-7909</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 stars on Google</div></div>
+<div class="switch"><div class="plate"><button class="toggle" id="toggle" aria-pressed="false"><i></i><span>Light switch</span></button></div><span class="sw-label" id="swl">Flip the switch</span></div>
+</div></header>
+
+<section><div class="wrap">
+<h2>Homes, shops and everything wired in between</h2>
+<p class="lead">Residential and commercial electrical work, from a single fixture to a whole building.</p>
+<div class="svc">
+<div><span class="bulb"></span><h3>Lighting</h3><p>Lighting design and installation, inside and out.</p></div>
+<div><span class="bulb"></span><h3>Wiring &amp; rewiring</h3><p>New circuits, renovations and complete rewires.</p></div>
+<div><span class="bulb"></span><h3>Electrical panels</h3><p>Panel installation and service upgrades.</p></div>
+<div><span class="bulb"></span><h3>Generators</h3><p>Generator installation to keep the power on.</p></div>
+<div><span class="bulb"></span><h3>Residential</h3><p>Repairs, upgrades and new work for your home.</p></div>
+<div><span class="bulb"></span><h3>Commercial</h3><p>Electrical contracting for local businesses and buildings.</p></div>
+</div></div></section>
+
+<section class="towns"><div class="wrap">
+<h2>Right here in Union County</h2>
+<p class="lead">Based on Lenhome Dr in Cranford and working across Union, Somerset and Morris counties.</p>
+<div class="chips"><span>Cranford</span><span>Clark</span><span>Garwood</span><span>Westfield</span><span>Fanwood</span><span>Scotch Plains</span><span>Springfield</span><span>Summit</span><span>New Providence</span><span>Roselle Park</span><span>Berkeley Heights</span><span>Chatham</span></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>What neighbors say</h2>
+<p class="owners">A &amp; H is run by Liam Higgins and Mike Ahern. Here are a few short excerpts from public Google reviews.</p>
+<div class="quotes">
+<blockquote>“Liam was great to work with and so helpful and communicative!”<cite>Rachel H., Google review</cite></blockquote>
+<blockquote>“Great guys and great service”<cite>Joanne C., Google review</cite></blockquote>
+<blockquote>“They are fabulous.”<cite>John C., Google review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get an estimate</h2><p class="lead">Tell us about the job. We'll call you back to talk it through and set up a visit.</p>
+<p class="contact">📞 <a href="tel:+19082727909">908-272-7909</a><br>✉️ <a href="mailto:info@aandhelectricians.com">info@aandhelectricians.com</a><br>📍 5 Lenhome Dr, Cranford, NJ 07016</p></div>
+<form id="f" novalidate>
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Town<input autocomplete="address-level2" placeholder="e.g. Westfield"></label>
+<label>What do you need?<select><option>Lighting</option><option>Wiring / rewiring</option><option>Electrical panel</option><option>Generator</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="Rooms, timing, anything we should know…"></textarea></label>
+<button class="btn dark" type="submit">Request my estimate</button><p class="msg" id="msg" role="status"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>A &amp; H Electricians</b> · Cranford, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn amber" href="tel:+19082727909">Call</a><a class="btn dark" href="#quote">Get an estimate</a></div>
+<script>
+var hero=document.getElementById('hero'),t=document.getElementById('toggle'),l=document.getElementById('swl');
+function set(on){hero.classList.toggle('lit',on);t.setAttribute('aria-pressed',on);l.textContent=on?'Lights on':'Flip the switch';}
+t.addEventListener('click',function(){set(t.getAttribute('aria-pressed')!=='true')});
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){set(true)}else{setTimeout(function(){set(true)},700)}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent='Demo only. On the live site this would send your request to A & H.';});
+</script>
+</body></html>

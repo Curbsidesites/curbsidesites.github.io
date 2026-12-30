@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Xpress Construction | Roofing &amp; Siding in Ridgewood, NJ (Concept Preview)</title>
+<meta name="description" content="Concept preview for Xpress Construction, a family-run roofing, siding and home improvement contractor in Ridgewood, Bergen County, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#232b35;--slate2:#34404d;--copper:#c2652a;--sky:#dfe9ef;--paper:#f7f6f3;--muted:#5b6672;--line:rgba(35,43,53,.14);--ok:#2f7d4f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Onest,system-ui,sans-serif;color:var(--slate);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Kanit,system-ui,sans-serif;line-height:1;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#12171d;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:Kanit;font-weight:800;font-size:22px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand span{color:var(--copper)}
+.call{background:var(--slate);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;font-size:15px}
+/* HERO: roof gets shingled on load */
+.hero{background:var(--sky);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center;padding-top:48px;padding-bottom:56px}
+.hero h1{font-size:clamp(52px,9.5vw,112px);font-weight:800;text-transform:uppercase;max-width:9ch}
+.hero h1 span{color:var(--copper)}
+.hero p{font-size:19px;max-width:500px;margin:18px 0 26px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.cop{background:var(--copper);color:#fff}.btn.sl{background:var(--slate);color:#fff}.btn.line{border:2px solid var(--slate)}
+.rating{margin-top:24px;font-weight:700}.rating span{color:var(--copper);letter-spacing:2px}
+.house{width:100%;max-width:460px;justify-self:center}
+.sh{opacity:0;transform:translateY(-18px);animation:lay .35s ease-out forwards}
+@keyframes lay{to{opacity:1;transform:none}}
+section{padding:80px 0}
+h2{font-size:clamp(38px,6vw,64px);font-weight:800;max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* CHECKLIST */
+.check{background:var(--slate);color:#fff}
+.check .lead{color:rgba(255,255,255,.72)}
+.cl{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;margin-top:38px;align-items:start}
+.items{display:grid;gap:10px}
+.items label{display:flex;gap:14px;align-items:flex-start;background:var(--slate2);border:2px solid transparent;border-radius:10px;padding:14px 16px;cursor:pointer;font-weight:500}
+.items input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--copper)}
+.items label:has(input:checked){border-color:var(--copper)}
+.items small{display:block;color:rgba(255,255,255,.62);font-size:14px;font-weight:400}
+.meter{background:#fff;color:var(--slate);border-radius:14px;padding:24px;position:sticky;top:20px}
+.meter small{text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:12px;color:var(--muted)}
+.meter h3{font-size:34px;margin:8px 0}
+.bar{height:12px;background:#e6e9ec;border-radius:999px;overflow:hidden;margin:12px 0 14px}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .4s ease,background .4s ease}
+.meter p{color:var(--muted);font-size:15px;margin-bottom:16px}
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.svc h3{font-size:24px;font-weight:600;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+.also{margin-top:20px;color:var(--muted)}
+/* REVIEWS */
+.quotes{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Kanit;font-weight:600;font-size:clamp(24px,2.8vw,32px);line-height:1.12;border-left:6px solid var(--copper);padding-left:18px}
+.quotes cite{display:block;font-family:Onest;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:10px}
+/* FORM */
+.quote{background:var(--copper);color:#fff}
+.quote .lead{color:rgba(255,255,255,.88)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;color:var(--slate);border-radius:14px;padding:26px;display:grid;gap:12px}
+label.f{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd5db;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+.demo-msg{font-weight:700;font-size:15px;color:var(--copper)}
+.contact{margin-top:22px;line-height:1.9;font-weight:500}
+.hours{margin-top:18px;font-size:16px}
+footer{padding:32px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:820px){
+.hero .wrap,.cl,.quote .grid,.quotes,.svc{grid-template-columns:1fr}.meter{position:static}
+.house{max-width:340px}section{padding:60px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}
+body{padding-bottom:76px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){.sh{animation:none;opacity:1;transform:none}.bar i{transition:none}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Xpress Construction by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav aria-label="Main"><a class="brand" href="#">Xpress <span>Construction</span></a><a class="call" href="tel:+12018179773">(201) 817-9773</a></nav>
+
+<header class="hero"><div class="wrap">
+<div><h1>A roof you <span>stop</span> thinking about.</h1>
+<p>Roofing, siding and home improvement from a family-run team in Ridgewood, serving Bergen County and beyond.</p>
+<div class="btns"><a class="btn cop" href="#quote">Get an estimate</a><a class="btn line" href="#storm">Check storm damage</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 stars from 19 reviews on Yelp</div></div>
+<svg class="house" viewBox="0 0 400 300" role="img" aria-label="Illustration of a house getting a new roof">
+<rect x="70" y="150" width="260" height="140" fill="#fff"/>
+<g fill="#cfd8df"><rect x="70" y="170" width="260" height="6"/><rect x="70" y="190" width="260" height="6"/><rect x="70" y="210" width="260" height="6"/><rect x="70" y="230" width="260" height="6"/><rect x="70" y="250" width="260" height="6"/><rect x="70" y="270" width="260" height="6"/></g>
+<rect x="175" y="205" width="50" height="85" fill="#232b35"/><rect x="95" y="180" width="50" height="45" fill="#9fb8c8"/><rect x="255" y="180" width="50" height="45" fill="#9fb8c8"/>
+<polygon points="40,160 200,40 360,160" fill="#8b98a5"/>
+<clipPath id="roofclip"><polygon points="40,160 200,40 360,160"/></clipPath><g id="shingles" clip-path="url(#roofclip)"></g>
+<rect x="270" y="58" width="30" height="60" fill="#7a4a2a"/>
+<rect x="0" y="288" width="400" height="12" fill="#6f8f5a"/>
+</svg>
+</div></header>
+
+<section class="check" id="storm"><div class="wrap">
+<h2>Did that storm hurt your roof?</h2>
+<p class="lead">Walk around the house and tick what you see. It takes two minutes and helps you describe the problem when you call.</p>
+<div class="cl">
+<div class="items" id="items">
+<label><input type="checkbox" data-w="3"><span>Missing or lifted shingles<small>Look for bare patches or edges flapping in the wind.</small></span></label>
+<label><input type="checkbox" data-w="3"><span>Water stain on a ceiling or wall<small>Brown rings upstairs or in the attic.</small></span></label>
+<label><input type="checkbox" data-w="2"><span>Shingle grit piling up in gutters<small>Dark granules near downspouts.</small></span></label>
+<label><input type="checkbox" data-w="2"><span>Dented or loose gutters<small>Pulling away from the fascia, or sagging.</small></span></label>
+<label><input type="checkbox" data-w="2"><span>Cracked or loose siding<small>Pieces knocked off or buckled after wind.</small></span></label>
+<label><input type="checkbox" data-w="3"><span>Branches on the roof<small>Even small limbs can crack shingles.</small></span></label>
+</div>
+<div class="meter" aria-live="polite"><small>What your checklist says</small>
+<h3 id="mTitle">Nothing checked yet</h3>
+<div class="bar"><i id="mBar"></i></div>
+<p id="mText">Tick anything you notice. This is a guide to help you describe what you see, not an inspection.</p>
+<a class="btn cop" href="#quote" id="mBtn">Ask for an inspection</a></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>Outside and in</h2>
+<p class="lead">Three brothers and an office team, handling projects from the roofline down.</p>
+<div class="svc">
+<div><h3>Roofing</h3><p>Roof repairs and full replacements.</p></div>
+<div><h3>Siding</h3><p>Siding installs and repairs.</p></div>
+<div><h3>Masonry</h3><p>Masonry projects around the house.</p></div>
+<div><h3>Windows &amp; doors</h3><p>Window and door installs.</p></div>
+<div><h3>Decks</h3><p>New decks for the backyard.</p></div>
+<div><h3>Interiors</h3><p>Kitchen remodeling, finished basements and renovations.</p></div>
+</div>
+<p class="also">Also: trim work, framing, additions and landscaping.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>What neighbors say</h2>
+<p class="lead">Short excerpts from public Google reviews.</p>
+<div class="quotes">
+<blockquote>“They came right away and fixed our roof”<cite>Daniella A., Google</cite></blockquote>
+<blockquote>“They literally changed the appearance of our house”<cite>K. R., Google</cite></blockquote>
+<blockquote>“They were very fair financially”<cite>Jonathan C., Google</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+<div><h2>Get an estimate</h2><p class="lead">Tell us what's going on. We'll call to set up a time to look.</p>
+<p class="contact">Call <a href="tel:+12018179773">(201) 817-9773</a><br>Email <a href="mailto:xpress2nj@gmail.com">xpress2nj@gmail.com</a><br>Ridgewood, NJ</p>
+<p class="hours">Mon–Sat 8 AM – 7:30 PM<br>Sunday 1 PM – 6 PM</p></div>
+<form id="qForm">
+<label class="f">Name<input autocomplete="name"></label>
+<label class="f">Phone<input type="tel" autocomplete="tel"></label>
+<label class="f">Town<input autocomplete="address-level2"></label>
+<label class="f">Project<select><option>Roof repair</option><option>Roof replacement</option><option>Siding</option><option>Masonry</option><option>Windows / doors</option><option>Deck</option><option>Interior renovation</option><option>Something else</option></select></label>
+<label class="f">Details<textarea id="fNotes" rows="3" placeholder="What did you notice, and where?"></textarea></label>
+<button class="btn cop" type="submit">Request my estimate</button>
+<p class="demo-msg" id="demoMsg" role="status"></p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Xpress Construction</b> · Ridgewood, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn sl" href="tel:+12018179773">Call</a><a class="btn cop" href="#quote">Get an estimate</a></div>
+<script>
+// shingle rows laid on load (clipped to the roof shape)
+const g=document.getElementById('shingles'),ns='http://www.w3.org/2000/svg';let d=0.3;
+for(let r=0;r<7;r++){const y=142-r*17;
+ for(let x=30+(r%2?13:0);x<370;x+=26){const s=document.createElementNS(ns,'rect');
+  s.setAttribute('x',x);s.setAttribute('y',y);s.setAttribute('width',24);s.setAttribute('height',18);s.setAttribute('rx',2);
+  s.setAttribute('fill',r%2?'#2f3a46':'#3a4654');s.setAttribute('class','sh');s.style.animationDelay=d.toFixed(3)+'s';d+=0.018;g.appendChild(s);}}
+// checklist
+const boxes=[...document.querySelectorAll('#items input')];
+function upd(){const sc=boxes.reduce((a,b)=>a+(b.checked?+b.dataset.w:0),0),n=boxes.filter(b=>b.checked).length;
+ const bar=document.getElementById('mBar');bar.style.width=Math.min(100,sc/15*100)+'%';
+ let t,x,c;
+ if(n===0){t='Nothing checked yet';x='Tick anything you notice. This is a guide to help you describe what you see, not an inspection.';c='#2f7d4f'}
+ else if(sc<=3){t='Worth a closer look';x='One sign on its own can be minor. Keep an eye on it, or ask for a look before the next storm.';c='#c9a227'}
+ else{t='Call for an inspection';x='Several signs together usually mean the roof should be checked soon, before water gets in.';c='#c2652a'}
+ bar.style.background=c;document.getElementById('mTitle').textContent=t;document.getElementById('mText').textContent=x;
+ document.getElementById('fNotes').value=n?('Storm checklist: '+boxes.filter(b=>b.checked).map(b=>b.nextElementSibling.firstChild.textContent.trim()).join(', ')+'.'):'';}
+boxes.forEach(b=>b.addEventListener('change',upd));
+document.getElementById('qForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('demoMsg').textContent='Demo only: nothing was sent. On the live site this would reach Xpress Construction.';});
+</script>
+</body></html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NJ Local Moving | Movers in East Hanover, NJ (Concept Preview)</title>
+<meta name="description" content="Concept preview for NJ Local Moving, an East Hanover, NJ moving company for local and in-state moves, packing, and short-notice jobs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14233d;--kraft:#c99a5e;--kraft2:#b5844a;--tape:#f2c230;--paper:#f6f1e8;--muted:#5d6472;--line:rgba(20,35,61,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Schibsted Grotesk',system-ui,sans-serif;color:var(--navy);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2{font-family:'Saira Stencil One',Impact,sans-serif;font-weight:400;line-height:1;letter-spacing:.005em}
+h3{font-weight:800;line-height:1.15}
+a{color:inherit}:focus-visible{outline:3px solid var(--tape);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#0b1426;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.call{background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:8px;font-size:15px}
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:end;padding-top:56px;padding-bottom:0}
+.hero h1{font-size:clamp(54px,10vw,120px);max-width:9ch}
+.hero h1 span{color:var(--tape)}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 26px;color:rgba(255,255,255,.82)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.tape{background:var(--tape);color:var(--navy)}.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}.btn.navy{background:var(--navy);color:#fff}
+.rating{margin:26px 0 56px;font-weight:700}.rating span{color:var(--tape);letter-spacing:2px}
+/* hero stack: boxes drop in */
+.stack{display:flex;flex-wrap:wrap-reverse;gap:8px;justify-content:center;align-content:flex-start;max-width:360px;margin:0 auto;padding-bottom:0}
+.box{width:100px;height:78px;background:var(--kraft);border-radius:4px;position:relative;box-shadow:inset 0 -10px 0 var(--kraft2);opacity:0;transform:translateY(-140px);animation:drop .55s cubic-bezier(.3,1.4,.5,1) forwards}
+.box::before{content:"";position:absolute;left:50%;top:0;width:18px;height:100%;margin-left:-9px;background:rgba(242,194,48,.85)}
+.box::after{content:attr(data-l);position:absolute;left:8px;bottom:14px;font-size:11px;font-weight:800;color:rgba(20,35,61,.7);text-transform:uppercase;letter-spacing:.06em}
+@keyframes drop{to{opacity:1;transform:none}}
+.ground{height:14px;background:#0b1426;margin-top:8px}
+section{padding:80px 0}
+h2{font-size:clamp(38px,6vw,66px);max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* ESTIMATOR */
+.est{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;margin-top:40px;align-items:start}
+.sizes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sizes button{background:#fff;border:2px solid var(--line);border-radius:10px;padding:14px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer;text-align:left}
+.sizes button[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.opts{margin-top:16px;display:grid;gap:10px}
+.opts label{display:flex;gap:10px;align-items:center;font-weight:500}
+.opts input{width:20px;height:20px;accent-color:var(--navy)}
+.out{background:#fff;border:2px solid var(--navy);border-radius:14px;padding:24px}
+.out small{text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:12px;color:var(--muted)}
+.big{font-family:'Saira Stencil One';font-size:clamp(48px,8vw,72px);line-height:1;margin:6px 0}
+.mini{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0;min-height:60px}
+.mini i{width:26px;height:20px;background:var(--kraft);border-radius:2px;box-shadow:inset 0 -4px 0 var(--kraft2);animation:pop .3s ease both}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.out ul{margin:10px 0 0 18px;color:var(--muted);font-size:15px}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px;margin-top:36px}
+.svc div{border-top:3px solid var(--navy);padding:20px 0 26px}
+.svc h3{font-size:21px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+/* REVIEWS */
+.rev{background:var(--kraft);}
+.rev .lead{color:rgba(20,35,61,.78)}
+.quotes{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.quotes blockquote{background:var(--paper);border-radius:6px;padding:28px;font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1.2;position:relative}
+.quotes blockquote::before{content:"";position:absolute;top:-10px;left:28px;width:70px;height:20px;background:rgba(242,194,48,.9)}
+.quotes cite{display:block;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+/* FORM */
+.quote{background:var(--navy);color:#fff}
+.quote .lead{color:rgba(255,255,255,.78)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;color:var(--navy);border-radius:14px;padding:26px;display:grid;gap:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd3da;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+.demo-msg{font-weight:700;font-size:15px;color:#9a3412}
+.contact{margin-top:22px;line-height:1.9}.contact a{color:var(--tape)}
+footer{padding:32px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:820px){
+.hero .wrap,.est,.quote .grid,.quotes{grid-template-columns:1fr}.svc{grid-template-columns:1fr}
+.stack{max-width:330px}.box{width:96px;height:64px}
+section{padding:60px 0}.rating{margin-bottom:30px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1;text-align:center}
+body{padding-bottom:76px}nav .call{display:none}}
+@media (prefers-reduced-motion:reduce){.box{animation:none;opacity:1;transform:none}.mini i{animation:none}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for NJ Local Moving by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav aria-label="Main"><a class="brand" href="#">NJ Local Moving</a><a class="call" href="tel:+19084428866">(908) 442-8866</a></nav>
+
+<header class="hero"><div class="wrap">
+<div><h1>Moving soon? <span>Even short notice.</span></h1>
+<p>Local and in-state moves, packing and unpacking, and office moves, from East Hanover across New Jersey.</p>
+<div class="btns"><a class="btn tape" href="#quote">Get a quote</a><a class="btn line" href="tel:+19084428866">Call (908) 442-8866</a></div>
+<div class="rating"><span>★★★★★</span> 4.7 stars from 115 reviews on Yelp</div></div>
+<div aria-hidden="true"><div class="stack" id="heroStack"></div><div class="ground"></div></div>
+</div></header>
+
+<section id="plan"><div class="wrap">
+<h2>How many boxes will you need?</h2>
+<p class="lead">Pick your home size to get a rough packing list. Then send it with your quote request so the crew knows what to expect.</p>
+<div class="est">
+<div>
+<div class="sizes" role="group" aria-label="Home size">
+<button data-k="studio" aria-pressed="false">Studio</button>
+<button data-k="1" aria-pressed="true">1 bedroom</button>
+<button data-k="2" aria-pressed="false">2 bedrooms</button>
+<button data-k="3" aria-pressed="false">3 bedrooms</button>
+<button data-k="4" aria-pressed="false">4+ bedrooms</button>
+<button data-k="office" aria-pressed="false">Office</button>
+</div>
+<div class="opts">
+<label><input type="checkbox" id="optStairs"> Stairs or a walk-up</label>
+<label><input type="checkbox" id="optKitchen"> Full kitchen to pack</label>
+<label><input type="checkbox" id="optPack"> I'd like the crew to pack for me</label>
+</div>
+</div>
+<div class="out" aria-live="polite">
+<small>Rough box count</small>
+<div class="big" id="bigNum">20–30</div>
+<div class="mini" id="mini" aria-hidden="true"></div>
+<ul id="tips"></ul>
+<p class="note">A general rule of thumb for planning, not a quote. Your final price comes from NJ Local Moving after they review your move.</p>
+<a class="btn navy" href="#quote" style="margin-top:14px" id="useBtn">Use this in my quote</a>
+</div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>What the crew handles</h2>
+<div class="svc">
+<div><h3>Local &amp; in-state moves</h3><p>Any size of move, locally or across New Jersey.</p></div>
+<div><h3>Packing &amp; unpacking</h3><p>Let the crew box it up, or just help on the other end.</p></div>
+<div><h3>Short-notice moves</h3><p>Moving on a tight timeline? Call and ask about availability.</p></div>
+<div><h3>Office &amp; commercial</h3><p>Commercial and office moves.</p></div>
+<div><h3>Moving labor</h3><p>Extra hands to load and unload.</p></div>
+<div><h3>Delivery service</h3><p>Residential and commercial deliveries, in New Jersey and beyond.</p></div>
+</div>
+<p class="note">Items over 400 pounds aren't moved. Ask the office if you're not sure.</p>
+</div></section>
+
+<section class="rev"><div class="wrap">
+<h2>Heard after the truck pulled away</h2>
+<p class="lead">Short excerpts from public Google reviews.</p>
+<div class="quotes">
+<blockquote>“They were friendly, efficient, helpful, and fairly priced.”<cite>Jodi S., Google</cite></blockquote>
+<blockquote>“The entire team was professional, punctual, careful, and very well organized.”<cite>Ihor B., Google</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+<div><h2>Get a quote</h2><p class="lead">Tell the office about your move. They'll follow up to confirm details and pricing.</p>
+<p class="contact">Call <a href="tel:+19084428866">(908) 442-8866</a><br>Email <a href="mailto:info@njlocalmoving.com">info@njlocalmoving.com</a><br>11 Melanie Ln #17A, East Hanover, NJ 07936<br>US DOT 2871486</p></div>
+<form id="qForm">
+<label>Name<input autocomplete="name"></label>
+<div class="row"><label>Phone<input type="tel" autocomplete="tel"></label><label>Move date<input type="date"></label></div>
+<div class="row"><label>Moving from (town)<input></label><label>Moving to (town)<input></label></div>
+<div class="row"><label>Home size<select id="fSize"><option value="studio">Studio</option><option value="1" selected>1 bedroom</option><option value="2">2 bedrooms</option><option value="3">3 bedrooms</option><option value="4">4+ bedrooms</option><option value="office">Office</option></select></label>
+<label>Elevator?<select><option>No</option><option>Yes</option></select></label></div>
+<label>Notes<textarea id="fNotes" rows="3" placeholder="Stairs, heavy items, packing help…"></textarea></label>
+<button class="btn tape" type="submit">Request my quote</button>
+<p class="demo-msg" id="demoMsg" role="status"></p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>NJ Local Moving</b> · East Hanover, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn navy" href="tel:+19084428866">Call</a><a class="btn tape" href="#quote">Get a quote</a></div>
+<script>
+const labels=['Kitchen','Books','Closet','Linens','Office','Fragile'];
+const hs=document.getElementById('heroStack');
+labels.forEach((l,i)=>{const b=document.createElement('div');b.className='box';b.dataset.l=l;b.style.animationDelay=(0.25+i*0.18)+'s';hs.appendChild(b);});
+const D={studio:[10,20,'Studio'],1:[20,30,'1 bedroom'],2:[30,45,'2 bedrooms'],3:[45,65,'3 bedrooms'],4:[65,90,'4+ bedrooms'],office:[20,40,'Office']};
+let cur='1';
+function render(){
+ let [lo,hi]=D[cur];const k=document.getElementById('optKitchen').checked;if(k){lo+=5;hi+=10}
+ document.getElementById('bigNum').textContent=lo+'–'+hi;
+ const m=document.getElementById('mini');m.innerHTML='';const n=Math.round(hi/3);
+ for(let i=0;i<n;i++){const e=document.createElement('i');e.style.animationDelay=(i*0.02)+'s';m.appendChild(e)}
+ const t=[];t.push('Label every box with the room it goes to.');
+ if(k)t.push('Use small boxes for dishes and wrap each plate.');
+ if(document.getElementById('optStairs').checked)t.push('Mention the stairs in your quote so the right crew size is sent.');
+ if(document.getElementById('optPack').checked)t.push('Ask for packing service and the crew brings the boxes.');
+ document.getElementById('tips').innerHTML=t.map(x=>'<li>'+x+'</li>').join('');
+}
+document.querySelectorAll('.sizes button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.k;document.querySelectorAll('.sizes button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();}));
+['optStairs','optKitchen','optPack'].forEach(id=>document.getElementById(id).addEventListener('change',render));
+document.getElementById('useBtn').addEventListener('click',()=>{
+ document.getElementById('fSize').value=cur;
+ const n=[];if(document.getElementById('optStairs').checked)n.push('Stairs or walk-up');if(document.getElementById('optKitchen').checked)n.push('Full kitchen');if(document.getElementById('optPack').checked)n.push('Would like packing service');
+ n.push('About '+document.getElementById('bigNum').textContent+' boxes');
+ document.getElementById('fNotes').value=n.join('. ')+'.';
+});
+document.getElementById('qForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('demoMsg').textContent='Demo only: nothing was sent. On the live site this would reach NJ Local Moving.';});
+render();
+</script>
+</body></html>

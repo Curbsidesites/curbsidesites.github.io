@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jones Automotive LLC, Edison NJ — Concept Preview</title>
+<meta name="description" content="Concept preview for Jones Automotive LLC, an auto repair shop at 1158 Amboy Ave in Edison, NJ focused on Honda, Acura, Toyota and Lexus.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter+Tight:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15171c;--steel:#2a2e37;--red:#e1372b;--paper:#f3f1ec;--muted:#5d6270;--line:rgba(21,23,28,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif;line-height:1;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid #ffb800;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Chakra Petch';font-weight:700;font-size:20px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand b{color:var(--red)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;font-size:15px}
+.hero{background:var(--ink);color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:28px solid rgba(225,55,43,.18)}
+.hero .tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ff8a80;margin-bottom:18px}
+.hero h1{font-size:clamp(48px,10vw,116px);max-width:10ch;position:relative;z-index:1}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{font-size:19px;max-width:540px;margin:20px 0 28px;color:rgba(255,255,255,.8);position:relative;z-index:1}
+.makes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;position:relative;z-index:1}
+.makes span{border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:6px 12px;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.btns{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.rating{margin-top:28px;font-weight:700;position:relative;z-index:1}.rating span{color:#ffb800;letter-spacing:2px}
+section{padding:84px 0}
+h2{font-size:clamp(34px,6vw,60px);max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+/* SIGNATURE: symptom picker */
+.noise{background:var(--steel);color:#fff}
+.noise h2{color:#fff}.noise .lead{color:rgba(255,255,255,.72)}
+.picker{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;margin-top:40px;align-items:start}
+.sym{display:grid;gap:10px}
+.sym button{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:rgba(255,255,255,.06);color:#fff;border:2px solid rgba(255,255,255,.12);border-radius:10px;padding:14px 16px;font:inherit;font-size:16px;font-weight:500;cursor:pointer;transition:border-color .2s,background .2s}
+.sym button:hover{border-color:rgba(255,255,255,.4)}
+.sym button[aria-pressed=true]{border-color:var(--red);background:rgba(225,55,43,.16)}
+.sym .ico{flex:none;width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:18px}
+.result{background:#fff;color:var(--ink);border-radius:14px;padding:28px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;position:sticky;top:20px}
+.result .k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.result h3{font-size:clamp(30px,5vw,44px);margin:8px 0 12px;color:var(--red)}
+.result p{color:var(--muted)}
+.wave{display:flex;gap:4px;align-items:center;height:36px;margin:6px 0 18px}
+.wave i{width:6px;border-radius:3px;background:var(--red);height:20%;opacity:.85}
+.result.on .wave i{animation:bar .9s ease-in-out infinite alternate}
+.wave i:nth-child(2n){animation-delay:.15s}.wave i:nth-child(3n){animation-delay:.3s}.wave i:nth-child(5n){animation-delay:.45s}
+@keyframes bar{from{height:15%}to{height:100%}}
+.result.pop h3{animation:pop .35s ease-out}
+@keyframes pop{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+/* services */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.svc div{padding:22px 18px 22px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:22px;margin-bottom:6px}.svc p{color:var(--muted);font-size:15.5px}
+.svc .n{font-family:'Chakra Petch';color:var(--red);font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about p{font-size:18px;color:var(--muted);margin-top:14px}
+.hours{background:#fff;border-radius:14px;padding:26px;border:1px solid var(--line)}
+.hours dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin-top:12px}
+.hours dt{font-weight:700}.hours dd{color:var(--muted)}
+.hours h3{font-size:24px}
+/* quote */
+.quote{background:var(--red);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote h2{color:#fff}.quote .lead{color:rgba(255,255,255,.88)}
+form{background:#fff;color:var(--ink);border-radius:14px;padding:26px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4d4d4;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:90px}
+.btn.dark{background:var(--ink);color:#fff}
+.msg{font-size:15px;font-weight:700;color:var(--red);min-height:1.2em}
+.contact{margin-top:22px;font-weight:600;line-height:1.9}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.picker,.about,.quote .grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}section{padding:64px 0}.result{position:static;min-height:0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media(max-width:420px){.svc{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Jones Automotive LLC by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav aria-label="Main"><a class="brand" href="#">Jones <b>Automotive</b></a><a class="call" href="tel:+18482007233">848-200-7233</a></nav>
+
+<header class="hero"><div class="wrap">
+<span class="tag">Auto repair · Edison, NJ</span>
+<h1>Japanese cars, <em>fixed right.</em></h1>
+<p>Jones Automotive on Amboy Ave focuses on Honda, Acura, Toyota and Lexus, and works on most other makes too. Co-founded by Donell and Cordell Jones.</p>
+<div class="makes" aria-label="Makes we focus on"><span>Honda</span><span>Acura</span><span>Toyota</span><span>Lexus</span></div>
+<div class="btns"><a class="btn red" href="#noise">What's that noise?</a><a class="btn ghost" href="tel:+18482007233">Call 848-200-7233</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 stars on Google</div>
+</div></header>
+
+<section class="noise" id="noise"><div class="wrap">
+<h2>What's your car telling you?</h2>
+<p class="lead">Pick what you're hearing or seeing. We'll point you to the right service and you can book a look in one tap.</p>
+<div class="picker">
+<div class="sym" role="group" aria-label="Symptoms">
+<button type="button" aria-pressed="false" data-svc="Brakes" data-t="Squealing or grinding when you stop usually means it's time to check pads and rotors."><span class="ico" aria-hidden="true">🛑</span>Squeal or grind when I brake</button>
+<button type="button" aria-pressed="false" data-svc="Diagnostics" data-t="A check engine light can mean a lot of things. A diagnostic scan tells us which one."><span class="ico" aria-hidden="true">⚠️</span>Check engine light is on</button>
+<button type="button" aria-pressed="false" data-svc="Suspension" data-t="Clunks over bumps or a bouncy ride point to shocks, struts or other suspension parts."><span class="ico" aria-hidden="true">🛞</span>Clunk over bumps</button>
+<button type="button" aria-pressed="false" data-svc="Transmission" data-t="Slipping, hard shifts or a delay going into gear are worth looking at early."><span class="ico" aria-hidden="true">⚙️</span>Slipping or rough shifting</button>
+<button type="button" aria-pressed="false" data-svc="Electrical" data-t="Clicking with no start, dim lights or a dead battery usually start with an electrical check."><span class="ico" aria-hidden="true">🔋</span>Clicks but won't start</button>
+<button type="button" aria-pressed="false" data-svc="Timing Belt" data-t="Timing belts wear out on a schedule. Replacing one on time helps prevent engine damage."><span class="ico" aria-hidden="true">⏱️</span>High miles, belt never changed</button>
+<button type="button" aria-pressed="false" data-svc="Oil Change" data-t="No strange noises? A regular oil change keeps the engine healthy."><span class="ico" aria-hidden="true">🛢️</span>No noise, just due for service</button>
+</div>
+<div class="result" id="result" aria-live="polite">
+<div><span class="k">Sounds like</span><h3 id="rsvc">Pick a symptom</h3>
+<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p id="rtxt">Tap the one that matches what's going on with your car.</p></div>
+<a class="btn red" id="rbook" href="#quote" style="margin-top:22px;text-align:center">Book a look</a>
+</div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>What we work on</h2>
+<p class="lead">Everyday maintenance through bigger repairs.</p>
+<div class="svc">
+<div><span class="n">01</span><h3>Oil change</h3><p>Fast oil changes to keep the engine healthy.</p></div>
+<div><span class="n">02</span><h3>Brakes</h3><p>Inspections, repairs and replacements.</p></div>
+<div><span class="n">03</span><h3>Diagnostics</h3><p>Engine diagnostics to find the problem quickly.</p></div>
+<div><span class="n">04</span><h3>Suspension</h3><p>Checks and repairs for a smoother ride.</p></div>
+<div><span class="n">05</span><h3>Timing belts</h3><p>Replacements on time to protect the engine.</p></div>
+<div><span class="n">06</span><h3>Engine repair</h3><p>From tune-ups to bigger engine work.</p></div>
+<div><span class="n">07</span><h3>Transmission</h3><p>Manual and automatic service and repair.</p></div>
+<div><span class="n">08</span><h3>Electrical</h3><p>Troubleshooting and repairs for electrical issues.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap about">
+<div><h2>A family shop on Amboy Ave</h2><p>Jones Automotive was co-founded by Donell and Cordell Jones. The shop focuses on Honda, Acura, Toyota and Lexus, and the team works on most other makes and models too.</p></div>
+<div class="hours"><h3>Shop hours</h3><dl>
+<dt>Mon, Tue</dt><dd>8:00 AM – 5:00 PM</dd><dt>Wed</dt><dd>8:00 AM – 6:00 PM</dd><dt>Thu, Fri</dt><dd>8:00 AM – 5:00 PM</dd><dt>Sat</dt><dd>7:30 AM – 2:00 PM</dd><dt>Sun</dt><dd>Closed</dd></dl>
+<p style="margin-top:14px;color:var(--muted)">1158 Amboy Ave, Edison, NJ 08837</p></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Book a look</h2><p class="lead">Tell us about the car and what's going on. We'll call you back to set up a time.</p>
+<p class="contact">📞 <a href="tel:+18482007233">848-200-7233</a><br>✉️ <a href="mailto:JonesAutomotivellc@yahoo.com">JonesAutomotivellc@yahoo.com</a><br>📍 1158 Amboy Ave, Edison, NJ 08837</p></div>
+<form id="f" novalidate>
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Car (year, make, model)<input placeholder="e.g. 2016 Honda Accord"></label>
+<label>Service<select id="fsvc"><option>Not sure yet</option><option>Oil Change</option><option>Brakes</option><option>Diagnostics</option><option>Suspension</option><option>Timing Belt</option><option>Engine Repair</option><option>Transmission</option><option>Electrical</option></select></label>
+<label>What's going on?<textarea id="fnote" placeholder="Noises, warning lights, when it happens…"></textarea></label>
+<button class="btn dark" type="submit">Request appointment</button><p class="msg" id="msg" role="status"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>Jones Automotive LLC</b> · 1158 Amboy Ave, Edison, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn red" href="tel:+18482007233">Call</a><a class="btn dark" href="#quote">Book a look</a></div>
+<script>
+var btns=document.querySelectorAll('.sym button'),res=document.getElementById('result');
+btns.forEach(function(b){b.addEventListener('click',function(){
+ btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ document.getElementById('rsvc').textContent=b.dataset.svc;
+ document.getElementById('rtxt').textContent=b.dataset.t;
+ res.classList.remove('pop');void res.offsetWidth;res.classList.add('pop','on');
+ document.getElementById('rbook').textContent='Book '+b.dataset.svc.toLowerCase();
+ var s=document.getElementById('fsvc');for(var i=0;i<s.options.length;i++){if(s.options[i].text===b.dataset.svc){s.selectedIndex=i}}
+ document.getElementById('fnote').value=b.textContent.trim();
+});});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent='Demo only. On the live site this would send your request to the shop.';});
+</script>
+</body></html>
