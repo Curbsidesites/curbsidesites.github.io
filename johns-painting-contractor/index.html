@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>John's Painting Contractor LLC | Interior &amp; Exterior Painters, Basking Ridge NJ — Concept Preview</title>
+<meta name="description" content="Interior and exterior painting, deck staining, color consulting and light carpentry from Basking Ridge, NJ. Serving Somerset, Morris, Essex, Bergen and Union counties. Call 908-604-8759.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3a32;--forest2:#2b4c42;--cream:#f6f1e7;--terra:#c4643f;--terra2:#e08a63;--ink:#1c2621;--muted:#5d6862;--line:rgba(28,38,33,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:800;line-height:1;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--terra2);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:800;color:var(--terra)}
+.demo-bar{background:#121c18;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{font-family:Fraunces,serif;font-weight:800;font-size:21px;text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:Manrope;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.call{background:var(--forest);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--forest);color:#fff;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:center;padding:56px 22px 64px;max-width:1140px;margin:0 auto}
+.hero h1{font-size:clamp(50px,8.6vw,112px)}
+.hero h1 em{font-style:italic;color:var(--terra2)}
+.hero p{font-size:19px;max-width:480px;margin:20px 0 28px;color:rgba(255,255,255,.85)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--terra);color:#fff}.btn.solid:hover{background:#ad5434}
+.btn.line{border:2px solid rgba(255,255,255,.8);color:#fff}
+.rating{margin-top:26px;font-weight:700;font-size:15px}.rating span{color:#ffc548;letter-spacing:2px}
+.housecard{position:relative}
+#heroHouse{width:100%;height:auto;display:block}
+#heroHouse .fresh{clip-path:inset(0 100% 0 0);animation:paint 1.8s cubic-bezier(.7,0,.2,1) .4s forwards}
+#heroHouse .roller{animation:roll 1.8s cubic-bezier(.7,0,.2,1) .4s forwards}
+@keyframes paint{to{clip-path:inset(0 0 0 0)}}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(360px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#heroHouse .fresh{animation:none;clip-path:none}#heroHouse .roller{display:none}html{scroll-behavior:auto}#pick *{transition:none!important}}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.4vw,62px);max-width:15ch;margin-top:10px}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.svc div{padding:24px 0;border-top:3px solid var(--forest)}
+.svc h3{font-size:25px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+.also{margin-top:26px;color:var(--muted);font-size:16px}
+/* COLOR PICKER */
+.pick{background:#ebe3d3}
+.pick-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;margin-top:40px}
+.pick-house{background:linear-gradient(180deg,#cfe0e8,#eef2ef);border-radius:18px;overflow:hidden}
+#pick{display:block;width:100%;height:auto}
+#pick .siding,#pick .trim,#pick .door{transition:fill .5s ease}
+.group{margin-bottom:22px}
+.group h3{font-family:Manrope;font-size:15px;text-transform:uppercase;letter-spacing:.12em;font-weight:800;margin-bottom:10px}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+.sw{width:54px;height:54px;border-radius:12px;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;position:relative}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px var(--ink)}
+.sw span{position:absolute;left:-9999px}
+.chosen{background:#fff;border-radius:12px;padding:16px 18px;font-size:16px;margin-top:6px}
+.chosen b{font-family:Fraunces,serif;font-size:22px;display:block}
+.fine{font-size:13px;color:var(--muted);margin-top:12px}
+/* REVIEWS */
+.quotes{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Fraunces,serif;font-size:clamp(23px,2.5vw,31px);font-weight:600;line-height:1.18;border-top:6px solid var(--terra);padding-top:18px}
+.quotes cite{display:block;font-family:Manrope;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+.score{display:inline-block;margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:15px}
+.score b{font-family:Fraunces,serif;font-size:28px;display:block;line-height:1}
+/* AREA */
+.area{background:var(--forest);color:#fff}.area h2{color:#fff}.area .lead{color:rgba(255,255,255,.8)}
+.towns{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px}
+.towns li{list-style:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:700}
+/* QUOTE */
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{background:#fff;border-radius:16px;padding:28px;display:grid;gap:13px;box-shadow:0 30px 60px -34px rgba(0,0,0,.4);border:1px solid var(--line)}
+label{font-size:14px;font-weight:800}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4cfc4;border-radius:10px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.sent{display:none;background:#eef5ef;border:1.5px solid #5f9a6c;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:700}
+.contact{margin-top:24px;font-weight:700;line-height:1.9}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.hero .grid,.pick-grid,.quote .grid{grid-template-columns:1fr}.svc,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+.hero .grid{padding:36px 22px 44px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:76px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for John's Painting Contractor LLC by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">John's Painting<small>Basking Ridge, New Jersey</small></a><a class="call" href="tel:+19086048759">908-604-8759</a></nav>
+
+<header class="hero"><div class="grid">
+<div><p class="eyebrow" style="color:var(--terra2)">Interior · Exterior · Decks</p>
+<h1>Your neighbor, <em>your painter.</em></h1>
+<p>Family owned and operated. Interior and exterior painting, deck staining, color consulting and light carpentry for homes and businesses across North Jersey.</p>
+<div class="btns"><a class="btn solid" href="#estimate">Get a free estimate</a><a class="btn line" href="#colors">Try a color</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 on Angi (82 reviews)</div></div>
+<div class="housecard">
+<svg id="heroHouse" viewBox="0 0 420 330" role="img" aria-label="A house getting a fresh coat of paint">
+ <rect x="0" y="300" width="420" height="30" fill="#5d7f55"/>
+ <polygon points="40,140 210,30 380,140" fill="#3b2f2a"/>
+ <rect x="60" y="140" width="300" height="160" fill="#b9ad97"/>
+ <g stroke="#a59882" stroke-width="2"><line x1="60" y1="164" x2="360" y2="164"/><line x1="60" y1="188" x2="360" y2="188"/><line x1="60" y1="212" x2="360" y2="212"/><line x1="60" y1="236" x2="360" y2="236"/><line x1="60" y1="260" x2="360" y2="260"/><line x1="60" y1="284" x2="360" y2="284"/></g>
+ <g class="fresh"><rect x="60" y="140" width="300" height="160" fill="#e8dcc4"/>
+ <g stroke="#d6c8ac" stroke-width="2"><line x1="60" y1="164" x2="360" y2="164"/><line x1="60" y1="188" x2="360" y2="188"/><line x1="60" y1="212" x2="360" y2="212"/><line x1="60" y1="236" x2="360" y2="236"/><line x1="60" y1="260" x2="360" y2="260"/><line x1="60" y1="284" x2="360" y2="284"/></g></g>
+ <rect x="56" y="136" width="308" height="8" fill="#fff"/>
+ <rect x="92" y="180" width="62" height="70" fill="#fff"/><rect x="98" y="186" width="50" height="58" fill="#7ea3b8"/>
+ <rect x="266" y="180" width="62" height="70" fill="#fff"/><rect x="272" y="186" width="50" height="58" fill="#7ea3b8"/>
+ <rect x="186" y="212" width="48" height="88" fill="#c4643f"/><circle cx="224" cy="258" r="3" fill="#f4d58d"/>
+ <g class="roller"><rect x="56" y="150" width="14" height="140" rx="6" fill="#fff" opacity=".95"/><rect x="66" y="214" width="30" height="5" fill="#ddd"/><rect x="94" y="214" width="5" height="70" fill="#8a6b4a"/></g>
+</svg></div>
+</div></header>
+
+<section><div class="wrap"><p class="eyebrow">What we do</p><h2>Inside, outside, and the deck out back.</h2><p class="lead">One local crew for the whole job, from picking the color to the last coat.</p>
+<div class="svc">
+<div><h3>Interior painting</h3><p>Walls, ceilings, trim and cabinets, with plaster and wall repairs done first.</p></div>
+<div><h3>Exterior painting</h3><p>Siding, trim, porches and fences, with power washing and wood replacement as needed.</p></div>
+<div><h3>Color consulting</h3><p>Help choosing colors that suit the house, the light and the neighborhood.</p></div>
+<div><h3>Deck staining &amp; repair</h3><p>Deck staining and repair, plus fences, sheds and outbuildings.</p></div>
+<div><h3>Light carpentry</h3><p>Small carpentry and wood repairs so the paint goes on a sound surface.</p></div>
+<div><h3>Business &amp; commercial</h3><p>Painting for offices, shops and other commercial spaces.</p></div>
+</div>
+<p class="also">Also: wallcovering installation and removal, stucco repair, cabinet painting and power washing.</p>
+</div></section>
+
+<section class="pick" id="colors"><div class="wrap"><p class="eyebrow">Try it on</p><h2>Pick a color for this house.</h2><p class="lead">Tap a siding, trim and door color and see them together. On a real job, John's color consulting helps you choose for your own home.</p>
+<div class="pick-grid">
+<div class="pick-house">
+<svg id="pick" viewBox="0 0 520 380" role="img" aria-labelledby="pickT"><title id="pickT">House showing the colors you picked</title>
+ <circle cx="440" cy="70" r="34" fill="#f6d77c" opacity=".8"/>
+ <rect x="0" y="340" width="520" height="40" fill="#6c8f5e"/>
+ <polygon points="40,160 260,40 480,160" fill="#3a3330"/>
+ <rect class="siding" x="70" y="160" width="380" height="180" fill="#e8dcc4"/>
+ <g stroke="rgba(0,0,0,.08)" stroke-width="2"><line x1="70" y1="186" x2="450" y2="186"/><line x1="70" y1="212" x2="450" y2="212"/><line x1="70" y1="238" x2="450" y2="238"/><line x1="70" y1="264" x2="450" y2="264"/><line x1="70" y1="290" x2="450" y2="290"/><line x1="70" y1="316" x2="450" y2="316"/></g>
+ <rect class="trim" x="62" y="154" width="396" height="10" fill="#ffffff"/>
+ <rect class="trim" x="66" y="160" width="10" height="180" fill="#ffffff"/><rect class="trim" x="444" y="160" width="10" height="180" fill="#ffffff"/>
+ <rect class="trim" x="108" y="200" width="78" height="86" fill="#ffffff"/><rect x="116" y="208" width="62" height="70" fill="#8eb2c4"/><line x1="147" y1="208" x2="147" y2="278" stroke="#fff" stroke-width="3"/>
+ <rect class="trim" x="334" y="200" width="78" height="86" fill="#ffffff"/><rect x="342" y="208" width="62" height="70" fill="#8eb2c4"/><line x1="373" y1="208" x2="373" y2="278" stroke="#fff" stroke-width="3"/>
+ <rect class="trim" x="222" y="232" width="76" height="110" fill="#ffffff"/>
+ <rect class="door" x="230" y="240" width="60" height="102" fill="#c4643f"/><circle cx="280" cy="294" r="4" fill="#f4d58d"/>
+ <rect x="212" y="340" width="96" height="8" fill="#9b9488"/>
+</svg></div>
+<div>
+<div class="group"><h3 id="g1">Siding</h3><div class="swatches" role="group" aria-labelledby="g1" data-part="siding"></div></div>
+<div class="group"><h3 id="g2">Trim</h3><div class="swatches" role="group" aria-labelledby="g2" data-part="trim"></div></div>
+<div class="group"><h3 id="g3">Front door</h3><div class="swatches" role="group" aria-labelledby="g3" data-part="door"></div></div>
+<div class="chosen" aria-live="polite" id="chosen"><b>Warm Cream, White, Terracotta</b>A classic combination. Like it? Ask about it with your free estimate.</div>
+<p class="fine">Colors on screen are approximate. Always test real samples on your house.</p>
+</div></div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><p class="lead">Short excerpts from customer reviews on Angi. The live site could show your newest reviews right here.</p>
+<div class="quotes">
+<blockquote>“Great service, great work, and great value!”<cite>Michael C., Angi</cite></blockquote>
+<blockquote>“Excellent! John and his team did a terrific job.”<cite>Stephen W., Angi</cite></blockquote>
+<blockquote>“He came out and did everything I asked.”<cite>Jerome S., Angi</cite></blockquote>
+</div>
+<div class="score"><b>4.8★</b>Angi · 82 reviews</div>
+</div></section>
+
+<section class="area"><div class="wrap"><p class="eyebrow" style="color:var(--terra2)">Service area</p><h2>Based in Basking Ridge. Painting across North Jersey.</h2><p class="lead">Homes and businesses in five counties, including Montclair and the surrounding towns.</p>
+<ul class="towns"><li>Somerset County</li><li>Morris County</li><li>Essex County</li><li>Bergen County</li><li>Union County</li><li>Basking Ridge</li><li>Montclair</li><li>Allendale</li><li>Wyckoff</li></ul>
+</div></section>
+
+<section class="quote" id="estimate"><div class="wrap grid"><div><p class="eyebrow">Free, no-obligation estimates</p><h2>Tell us about the job.</h2><p class="lead">Send a few details and we'll call you back to set up a time to come look.</p>
+<p class="contact">Phone: <a href="tel:+19086048759">908-604-8759</a><br>Email: office@johnspaintingnj.com<br>Basking Ridge, NJ</p></div>
+<form id="qf">
+<label>Name<input autocomplete="name" required></label><label>Phone<input type="tel" autocomplete="tel" required></label>
+<label>Town<input autocomplete="address-level2" placeholder="e.g. Montclair"></label>
+<label>What needs painting?<select><option>Interior rooms</option><option>House exterior</option><option>Deck or fence staining</option><option>Cabinets</option><option>Business or commercial space</option><option>Not sure yet, need color help</option></select></label>
+<label>Details<textarea placeholder="Rooms, size, timing…"></textarea></label>
+<button class="btn solid" type="submit">Request my free estimate</button>
+<p class="sent" id="sent" role="status">Demo only, nothing was sent. On the live site this would go straight to John's Painting.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>John's Painting Contractor LLC</b> · Basking Ridge, NJ · © <span id="yr">2026</span></span><span><a href="https://curbsidesites.github.io/">Concept by Curbside Sites</a>. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19086048759">Call now</a><a class="btn" style="background:var(--forest);color:#fff" href="#estimate">Free estimate</a></div>
+<script>
+const C={siding:[['Warm Cream','#e8dcc4'],['Sage','#a9b89a'],['Harbor Gray','#8f979a'],['Navy','#2f4258'],['Barn Red','#8c3b30']],
+trim:[['White','#ffffff'],['Ivory','#f1e9d6'],['Charcoal','#3a3d3f'],['Forest','#1f3a32']],
+door:[['Terracotta','#c4643f'],['Black','#1d1d1d'],['Yellow','#e3b23c'],['Teal','#2c7a7b'],['Red','#b3282d']]};
+const pick={siding:0,trim:0,door:0},svg=document.getElementById('pick'),out=document.getElementById('chosen');
+document.querySelectorAll('.swatches').forEach(g=>{const part=g.dataset.part;C[part].forEach(([n,c],i)=>{const b=document.createElement('button');b.type='button';b.className='sw';b.style.background=c;b.setAttribute('aria-pressed',i===0);b.innerHTML='<span>'+n+'</span>';b.title=n;b.addEventListener('click',()=>{pick[part]=i;g.querySelectorAll('.sw').forEach((s,j)=>s.setAttribute('aria-pressed',j===i));paint()});g.appendChild(b)})});
+function paint(){svg.querySelectorAll('.siding').forEach(e=>e.setAttribute('fill',C.siding[pick.siding][1]));svg.querySelectorAll('.trim').forEach(e=>e.setAttribute('fill',C.trim[pick.trim][1]));svg.querySelectorAll('.door').forEach(e=>e.setAttribute('fill',C.door[pick.door][1]));
+out.innerHTML='<b>'+C.siding[pick.siding][0]+', '+C.trim[pick.trim][0]+', '+C.door[pick.door][0]+'</b>Like it? Ask about it with your free estimate.'}
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').style.display='block'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body></html>
