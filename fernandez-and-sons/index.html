@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fernandez &amp; Sons Masonry &amp; Landscaping — Concept Preview</title>
+<meta name="description" content="Concept preview: masonry, patios, walkways, retaining walls and landscaping in Morristown and Morris &amp; Somerset County, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Public+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2326;--stone:#3f4b52;--sand:#d9c4a0;--sand2:#c8ae84;--moss:#4f6b3a;--paper:#f5f1ea;--muted:#5c6468;--accent:#e8b04a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1140px;margin:0 auto;gap:12px}
+.brand{font-family:'DM Serif Display',Georgia,serif;font-size:22px;text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:'Public Sans',system-ui,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--stone);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--sand)}
+.hero h1{font-size:clamp(48px,8vw,100px);margin:14px 0 18px;max-width:10ch}
+.hero p{font-size:19px;max-width:500px;color:rgba(255,255,255,.86)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--accent);color:#1d2326}
+.btn.line{border:2px solid rgba(255,255,255,.8);color:#fff}
+.rating{margin-top:26px;font-weight:700;font-size:15px}.rating span{color:var(--accent);letter-spacing:2px}
+/* PATIO (signature) */
+.patio-card{background:#2f383d;border-radius:18px;padding:18px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.patio{width:100%;display:block;border-radius:10px;background:#7c8a5d}
+.patio .pv{transform-box:fill-box;transform-origin:center;opacity:0;animation:lay .45s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes lay{from{opacity:0;transform:translateY(-14px) scale(1.12)}to{opacity:1;transform:none}}
+.pick{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pick button{flex:1 1 0;min-width:0;background:rgba(255,255,255,.07);color:#fff;border:2px solid transparent;border-radius:8px;padding:10px 12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--accent);background:rgba(232,176,74,.14)}
+.pick-note{font-size:13px;color:rgba(255,255,255,.6);margin-top:10px}
+@media (prefers-reduced-motion:reduce){.patio .pv{animation:none;opacity:1}html{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(36px,5.2vw,60px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
+.svc div{padding:22px 0;border-top:2px solid var(--ink)}
+.svc h3{font-size:26px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+/* SEASONS */
+.band{background:var(--moss);color:#fff}
+.band h2{color:#fff}.band .lead{color:rgba(255,255,255,.8)}
+.seasons{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.seasons div{background:rgba(255,255,255,.08);border-radius:14px;padding:24px}
+.seasons b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin-bottom:8px}
+.seasons h3{font-size:28px;margin-bottom:8px}.seasons p{color:rgba(255,255,255,.82);font-size:16px}
+/* REVIEWS */
+.score{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:36px}
+.score .big{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(80px,12vw,140px);line-height:1}
+.score .stars{color:#c48a1c;font-size:28px;letter-spacing:4px}
+.score p{color:var(--muted);max-width:420px}
+/* TOWNS */
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;list-style:none}
+.towns li{background:#fff;border:1.5px solid #ddd3c3;border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+/* QUOTE */
+.quote{background:var(--ink);color:#fff}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.quote h2{color:#fff}.quote .lead{color:rgba(255,255,255,.75)}
+.contact{margin-top:24px;line-height:2;font-weight:600}.contact a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfc8bc;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.demo-note{font-size:13px;color:var(--muted)}
+#formMsg{font-weight:700;color:var(--moss)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:880px){.hero .wrap,.quote .grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.seasons{grid-template-columns:1fr}section{padding:64px 0}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}.pick button{padding:10px 4px;font-size:13px}.hero .wrap{padding-top:40px}}
+</style>
+</head><body>
+<div class="demo-bar">Concept preview made for Fernandez &amp; Sons Masonry &amp; Landscaping by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Fernandez &amp; Sons<small>Masonry &amp; Landscaping</small></a><a class="call" href="tel:+19732670666">(973) 267-0666</a></nav>
+
+<header class="hero"><div class="wrap">
+<div><div class="eyebrow">Morris &amp; Somerset County, NJ</div>
+<h1>Stone that's set to last.</h1>
+<p>Patios, walkways, retaining walls, pool decks and outdoor kitchens, plus the landscaping and maintenance that keep it all looking sharp. Family-owned and operated in Morristown.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free quote</a><a class="btn line" href="tel:+19732670666">Call (973) 267-0666</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 on Google</div></div>
+
+<div class="patio-card">
+<svg class="patio" id="patio" viewBox="0 0 480 360" role="img" aria-label="Illustration of a paver patio being laid in the selected pattern"></svg>
+<div class="pick" role="group" aria-label="Paver pattern">
+<button type="button" data-p="herring" aria-pressed="true">Herringbone</button>
+<button type="button" data-p="running" aria-pressed="false">Running bond</button>
+<button type="button" data-p="basket" aria-pressed="false">Basketweave</button>
+</div>
+<p class="pick-note">Tap a pattern and watch it get laid. We'll help you choose the stone and layout on site.</p>
+</div>
+</div></header>
+
+<section id="services"><div class="wrap"><h2>Hardscape and landscape, one crew.</h2><p class="lead">From the first sketch to the last joint of polymeric sand, and the lawn around it.</p>
+<div class="svc">
+<div><h3>Patios &amp; walkways</h3><p>Paver and natural stone patios, front walks and steps.</p></div>
+<div><h3>Retaining walls</h3><p>Walls and steps that hold a slope and look good doing it.</p></div>
+<div><h3>Outdoor living</h3><p>Outdoor kitchens and grills, fire pits and fireplaces.</p></div>
+<div><h3>Pool decks</h3><p>Pool deck installation that's comfortable underfoot.</p></div>
+<div><h3>Stone veneers</h3><p>Veneer facing for walls, foundations and fireplaces.</p></div>
+<div><h3>Landscape design</h3><p>Planting plans and garden design that suit the property.</p></div>
+<div><h3>Maintenance</h3><p>Ongoing lawn and landscape care for homes and businesses.</p></div>
+<div><h3>Driveways</h3><p>Driveway work to match the rest of your hardscape.</p></div>
+<div><h3>Commercial</h3><p>Grounds care and masonry for commercial properties.</p></div>
+</div></div></section>
+
+<section class="band"><div class="wrap"><h2>Busy all year round.</h2><p class="lead">The same team that builds your patio can look after the property through every season.</p>
+<div class="seasons">
+<div><b>Spring &amp; summer</b><h3>Build</h3><p>Masonry, patios, walls and planting while the ground's workable.</p></div>
+<div><b>Every week</b><h3>Maintain</h3><p>Lawn and landscape maintenance for residential and commercial clients.</p></div>
+<div><b>Winter</b><h3>Plow</h3><p>Snow plowing and removal, so the driveway and walks stay clear.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><h2>What neighbors say</h2>
+<div class="score"><div class="big">4.8</div><div><div class="stars" aria-label="4.8 out of 5 stars">★★★★★</div><p>Average rating on Google. On the live site, this section would pull in your newest Google reviews automatically, so visitors see them right away.</p></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Where we work</h2><p class="lead">Based in Morristown and serving Morris County, Somerset County and surrounding communities, including:</p>
+<ul class="towns"><li>Morristown</li><li>Mendham</li><li>Randolph</li><li>Madison</li><li>Harding</li><li>Chatham</li><li>Parsippany</li><li>Denville</li><li>Boonton</li><li>Basking Ridge</li><li>Bedminster</li><li>Far Hills</li></ul>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free quote</h2><p class="lead">Tell us what you have in mind. We'll call you back to set up a visit and talk through options.</p>
+<p class="contact">Mobile: <a href="tel:+19732670666">(973) 267-0666</a><br>Office: <a href="tel:+19732672300">(973) 267-2300</a><br>Email: <a href="mailto:fslandmason@gmail.com">fslandmason@gmail.com</a><br>18 Green St., Suite C, Morristown, NJ 07960</p></div>
+<form id="qf">
+<label>Name<input autocomplete="name" required></label><label>Phone<input type="tel" autocomplete="tel" required></label>
+<label>Town<input autocomplete="address-level2" placeholder="e.g. Mendham"></label>
+<label>Project<select id="proj"><option>Patio or walkway</option><option>Retaining wall or steps</option><option>Outdoor kitchen or fire pit</option><option>Pool deck</option><option>Landscape design</option><option>Lawn &amp; landscape maintenance</option><option>Snow plowing</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="Size, timing, photos you can text later…"></textarea></label>
+<button class="btn solid" type="submit">Request my quote</button>
+<p class="demo-note" id="formMsg" role="status" aria-live="polite">Demo only. This form doesn't send anything.</p></form></div></section>
+
+<footer><div class="wrap"><span><b>Fernandez &amp; Sons Masonry &amp; Landscaping</b> · Morristown, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19732670666">Call</a><a class="btn" style="background:var(--ink);color:#fff" href="#quote">Free quote</a></div>
+<script>
+(function(){
+const svg=document.getElementById('patio'),NS='http://www.w3.org/2000/svg';
+const tones=['#d9c4a0','#cdb48c','#c3a77c','#e2d0b0','#bfa078','#d3bb93'];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rect(x,y,w,h,i){const r=document.createElementNS(NS,'rect');r.setAttribute('x',x+1.5);r.setAttribute('y',y+1.5);r.setAttribute('width',w-3);r.setAttribute('height',h-3);r.setAttribute('rx',2.5);r.setAttribute('fill',tones[(i*7+Math.floor(x/13)+Math.floor(y/17))%tones.length]);r.setAttribute('class','pv');return r}
+function build(p){
+ while(svg.firstChild)svg.removeChild(svg.firstChild);
+ const bg=document.createElementNS(NS,'rect');bg.setAttribute('width',480);bg.setAttribute('height',360);bg.setAttribute('fill','#8f8676');svg.appendChild(bg);
+ const g=document.createElementNS(NS,'g');svg.appendChild(g);
+ const list=[];const W=480,H=360,u=30;
+ if(p==='running'){for(let y=0,row=0;y<H;y+=u,row++){for(let x=(row%2?-u:0);x<W;x+=2*u)list.push([x,y,2*u,u])}}
+ else if(p==='basket'){for(let by=0;by<H;by+=2*u)for(let bx=0;bx<W;bx+=2*u){if(((bx+by)/(2*u))%2===0){list.push([bx,by,2*u,u],[bx,by+u,2*u,u])}else{list.push([bx,by,u,2*u],[bx+u,by,u,2*u])}}}
+ else{ // herringbone (90°)
+  for(let k=-30;k<30;k++)for(let j=-30;j<30;j++){const x=(k+2*j)*u, y=(k-2*j)*u;
+   list.push([x,y,2*u,u]);list.push([x,y+u,u,2*u]);}
+ }
+ const vis=list.filter(r=>r[0]<W&&r[1]<H&&r[0]+r[2]>0&&r[1]+r[3]>0);
+ vis.sort((a,b)=>(a[1]+a[0]*.35)-(b[1]+b[0]*.35));
+ vis.forEach((r,i)=>{const el=rect(r[0],r[1],r[2],r[3],i);if(!reduce)el.style.animationDelay=(i*(1500/vis.length))+'ms';g.appendChild(el)});
+ // border course
+ const b=document.createElementNS(NS,'rect');b.setAttribute('x',6);b.setAttribute('y',6);b.setAttribute('width',468);b.setAttribute('height',348);b.setAttribute('fill','none');b.setAttribute('stroke','#5b544a');b.setAttribute('stroke-width',12);b.setAttribute('rx',6);svg.appendChild(b);
+}
+build('herring');
+document.querySelectorAll('.pick button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.pick button').forEach(x=>x.setAttribute('aria-pressed',x===btn));build(btn.dataset.p)}));
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMsg').textContent='Demo only: on the live site this would send your request straight to Fernandez & Sons.'});
+})();
+</script>
+</body></html>
