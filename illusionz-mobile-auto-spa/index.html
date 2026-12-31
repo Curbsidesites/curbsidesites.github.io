@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Illusionz Mobile Auto Spa, Montclair NJ — Concept Preview</title>
+<meta name="description" content="Concept preview for Illusionz Mobile Auto Spa, mobile car detailing within 25 miles of Montclair, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b0d14;--night2:#141826;--chrome:#e9edf5;--teal:#3ff2d0;--violet:#8b6cff;--muted:#9aa3b8;--line:rgba(233,237,245,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--night);color:var(--chrome);line-height:1.6;font-size:17px;padding-bottom:72px}
+h1,h2,h3{font-family:'Syne',system-ui,sans-serif;line-height:.95;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#fff;color:#111;font-size:13px;text-align:center;padding:8px 12px;font-weight:500}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Syne';font-weight:800;font-size:20px;text-decoration:none;letter-spacing:.04em}
+.brand{white-space:nowrap}.navcall{white-space:nowrap}@media(max-width:520px){.navcall{display:none}}
+.brand span{background:linear-gradient(90deg,var(--teal),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn-glow{background:linear-gradient(90deg,var(--teal),var(--violet));color:#0b0d14}
+.btn-ghost{border:1px solid var(--line);color:var(--chrome);background:transparent}
+.hero{padding:56px 0 40px}
+.tag{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.hero h1{font-size:clamp(52px,11vw,128px);margin:16px 0 18px;max-width:11ch}
+.shine{background:linear-gradient(100deg,#fff 0%,#fff 40%,var(--teal) 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 3.2s ease-out .4s 1 both}
+@keyframes sweep{from{background-position:100% 0}to{background-position:0 0}}
+.hero p{font-size:19px;color:var(--muted);max-width:560px;margin-bottom:26px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:28px;display:flex;align-items:center;gap:12px;font-size:15px;color:var(--muted)}
+.rating b{font-family:'Syne';font-size:34px;color:#fff}
+.stars{color:#ffd166;letter-spacing:2px}
+/* signature: gloss slider */
+.gloss{margin:34px 0 0}
+.slider{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/9;max-height:520px;width:100%;user-select:none;touch-action:none;background:#222}
+.slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slider .before{filter:grayscale(.75) brightness(.62) contrast(.8) sepia(.35) blur(.6px)}
+.slider .after-wrap{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+.slider .after{filter:saturate(1.25) contrast(1.1) brightness(1.05)}
+.handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 18px var(--teal)}
+.handle button{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--teal),var(--violet));color:#0b0d14;font-weight:800;font-size:18px;cursor:ew-resize}
+.lbl{position:absolute;top:14px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,.55)}
+.lbl.l{left:14px}.lbl.r{right:14px;color:var(--teal)}
+.cap{font-size:14px;color:var(--muted);margin-top:10px}
+section{padding:70px 0}
+h2{font-size:clamp(36px,6vw,64px);margin-bottom:14px}
+.lead{color:var(--muted);max-width:600px;margin-bottom:28px}
+/* size picker */
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.sizes button{font-family:inherit;font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--chrome);cursor:pointer}
+.sizes button[aria-pressed="true"]{background:var(--chrome);color:var(--night)}
+.pk{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--night2);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.card h3{font-size:24px;margin-bottom:6px}
+.card .price{font-family:'Syne';font-size:44px;font-weight:800;margin:10px 0 2px}
+.card .price small{font-family:'Manrope';font-size:14px;font-weight:500;color:var(--muted)}
+.card .dur{font-size:14px;color:var(--muted);margin-bottom:14px}
+.card ul{list-style:none;font-size:15px;color:#cfd5e3;margin-bottom:18px;flex:1}
+.card li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.card.hot{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset}
+.owner{display:grid;gap:30px;grid-template-columns:1fr;align-items:center}
+.owner blockquote{font-family:'Syne';font-size:clamp(26px,4vw,40px);line-height:1.1}
+.owner p{color:var(--muted)}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.towns span{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:#cfd5e3}
+form{display:grid;gap:12px;max-width:560px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--night2);color:var(--chrome)}
+.note{font-size:14px;color:var(--teal);min-height:20px}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(--muted)}
+.mbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(11,13,20,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:10}
+.mbar a{flex:1;text-align:center}
+@media(min-width:760px){.mbar{display:none}body{padding-bottom:0}.owner{grid-template-columns:1.2fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.shine{background:none;color:#fff}}
+</style></head>
+<body>
+<div class="demo-bar" role="note">Concept preview made for Illusionz Mobile Auto Spa by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#top">ILLUSIONZ <span>AUTO SPA</span></a><a class="btn btn-ghost navcall" href="tel:+12013559120">(201) 355-9120</a></nav>
+<main id="top">
+<header class="hero"><div class="wrap">
+<div class="tag">Mobile detailing · We come to you</div>
+<h1><span class="shine">Where detailing meets perfection.</span></h1>
+<p>Brandon brings the full detail to your driveway, anywhere within 25 miles of Montclair. Interior, exterior and full packages, booked online.</p>
+<div class="ctas"><a class="btn btn-glow" href="#packages">See my price</a><a class="btn btn-ghost" href="tel:+12013559120">Call (201) 355-9120</a></div>
+<div class="rating"><b>4.9</b><div><div class="stars" aria-hidden="true">★★★★★</div>73 reviews on Yelp</div></div>
+<div class="gloss">
+<div class="slider" id="slider" aria-label="Before and after comparison">
+<img class="before" src="https://static.wixstatic.com/media/9b5b86_170ccd111d98437e9677a0c24014a971~mv2.jpg/v1/fill/w_1400,h_790,al_c,q_85/car.jpg" alt="Car before detailing, dull finish">
+<div class="after-wrap" id="afterWrap"><img class="after" src="https://static.wixstatic.com/media/9b5b86_170ccd111d98437e9677a0c24014a971~mv2.jpg/v1/fill/w_1400,h_790,al_c,q_85/car.jpg" alt="Same car after detailing, glossy finish"></div>
+<span class="lbl l">Before</span><span class="lbl r">After</span>
+<div class="handle" id="handle"><button type="button" id="knob" role="slider" aria-label="Drag to compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">⇆</button></div>
+</div>
+<p class="cap">Drag the handle (or use your arrow keys) to see dull vs. detailed. Illustration only, using a photo from your current site.</p>
+</div>
+</div></header>
+
+<section id="packages"><div class="wrap">
+<h2>Pick your ride.<br>See your price.</h2>
+<p class="lead">Starting prices from the current Illusionz menu. Final price depends on the car's condition.</p>
+<div class="sizes" role="group" aria-label="Vehicle size">
+<button type="button" data-i="0" aria-pressed="false">2-4 seat coupe</button>
+<button type="button" data-i="1" aria-pressed="false">Compact sedan</button>
+<button type="button" data-i="2" aria-pressed="true">Sedan / crossover</button>
+<button type="button" data-i="3" aria-pressed="false">SUV</button>
+<button type="button" data-i="4" aria-pressed="false">3-row SUV / minivan / pickup</button>
+<button type="button" data-i="5" aria-pressed="false">XL SUV</button>
+</div>
+<div class="pk">
+<div class="card"><h3>Luxury Interior</h3><div class="price"><small>from </small>$<span data-p="225,250,275,300,325,350">275</span></div><div class="dur">3-4 hours</div>
+<ul><li>Vacuum &amp; crevice blowout</li><li>Carpet shampoo &amp; hot water extraction</li><li>Steam cleaning &amp; odor removal</li><li>Leather conditioning, windows</li></ul><a class="btn btn-ghost" href="#book">Book interior</a></div>
+<div class="card"><h3>Eco-Interior</h3><div class="price"><small>from </small>$<span data-p="250,275,300,325,350,375">300</span></div><div class="dur">3-4 hours · eco-friendly products</div>
+<ul><li>Vacuum, trunk &amp; carpet extraction</li><li>Headliner &amp; sun visor cleaning</li><li>Steam cleaning &amp; odor removal</li><li>Eco leather &amp; vinyl protection</li></ul><a class="btn btn-ghost" href="#book">Book eco</a></div>
+<div class="card hot"><h3>Premium Full</h3><div class="price"><small>from </small>$<span data-p="275,300,325,350,375,400">325</span></div><div class="dur">5-6 hours · inside and out</div>
+<ul><li>Full interior detail</li><li>Hand wash &amp; mild clay bar</li><li>Wax &amp; sealant, wheels &amp; tires</li><li>Lasts about 6 months garage kept</li></ul><a class="btn btn-glow" href="#book">Book premium</a></div>
+<div class="card"><h3>0-2-100 Full</h3><div class="price"><small>from </small>$<span data-p="400,425,450,475,500,550">450</span></div><div class="dur">6-7 hours · the works</div>
+<ul><li>Everything in Premium Full</li><li>Full clay bar treatment</li><li>Longer-lasting protection</li><li>About 1 year garage kept</li></ul><a class="btn btn-ghost" href="#book">Book 0-2-100</a></div>
+</div>
+<p class="cap" id="sizeNote">Prices match the starting prices listed on the current Illusionz site.</p>
+</div></section>
+
+<section style="background:var(--night2)"><div class="wrap owner">
+<blockquote>"Every visit is handled by me personally, not a rotating crew."</blockquote>
+<div><p>Brandon Cox, also known as WashBae, owns and runs Illusionz. He trained at the Rupes Training Facility in Colorado and keeps studying paint correction, interior restoration and steam cleaning.</p>
+<p style="margin-top:14px">Want it to stay clean? Ask about the DriveClean subscription: weekly, bi-weekly, monthly or quarterly.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Driveway coverage.</h2>
+<p class="lead">Up to 25 miles from Montclair. Travel fees may apply farther out.</p>
+<div class="towns"><span>Montclair</span><span>Bloomfield</span><span>Nutley</span><span>Verona</span><span>Glen Ridge</span><span>Cedar Grove</span><span>West Orange</span><span>South Orange</span><span>Maplewood</span><span>Livingston</span><span>West Caldwell</span><span>Clifton</span><span>Wayne</span><span>Little Falls</span><span>Totowa</span><span>Lyndhurst</span><span>Hackensack</span><span>Teaneck</span><span>Parsippany</span><span>Montville</span><span>Morristown</span><span>Summit</span></div>
+</div></section>
+
+<section id="book" style="background:var(--night2)"><div class="wrap">
+<h2>Get on the schedule.</h2>
+<p class="lead">Mon-Fri 8am-8pm · Sat-Sun 8am-6pm · <a href="mailto:illusionzauto@hotmail.com">illusionzauto@hotmail.com</a></p>
+<form id="quote" novalidate>
+<div><label for="n">Name</label><input id="n" autocomplete="name"></div>
+<div><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div>
+<div><label for="t">Town</label><input id="t"></div>
+<div><label for="s">Package</label><select id="s"><option>Premium Full</option><option>0-2-100 Full</option><option>Luxury Interior</option><option>Eco-Interior</option><option>DriveClean subscription</option></select></div>
+<div><label for="m">Anything I should know?</label><textarea id="m" rows="3"></textarea></div>
+<button class="btn btn-glow" type="submit">Request my detail</button>
+<p class="note" id="note" aria-live="polite"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">Illusionz Mobile Auto Spa · Montclair, NJ · <a href="tel:+12013559120">(201) 355-9120</a><br>Concept preview by Curbside Sites. Not the official website.</div></footer>
+<div class="mbar"><a class="btn btn-ghost" href="tel:+12013559120">Call</a><a class="btn btn-glow" href="#book">Book a detail</a></div>
+<script>
+(function(){
+var s=document.getElementById('slider'),w=document.getElementById('afterWrap'),h=document.getElementById('handle'),k=document.getElementById('knob'),v=50,drag=false;
+function set(p){v=Math.max(0,Math.min(100,p));w.style.clipPath='inset(0 0 0 '+v+'%)';h.style.left=v+'%';k.setAttribute('aria-valuenow',Math.round(v));}
+function fromEvt(e){var r=s.getBoundingClientRect();set((e.clientX-r.left)/r.width*100);}
+s.addEventListener('pointerdown',function(e){drag=true;s.setPointerCapture(e.pointerId);fromEvt(e);});
+s.addEventListener('pointermove',function(e){if(drag)fromEvt(e);});
+s.addEventListener('pointerup',function(){drag=false;});
+k.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){set(v-5);e.preventDefault();}if(e.key==='ArrowRight'){set(v+5);e.preventDefault();}});
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){var t=0,a=setInterval(function(){t++;set(50+Math.sin(t/8)*28);if(t>50){clearInterval(a);set(50);}},30);s.addEventListener('pointerdown',function(){clearInterval(a);},{once:true});}
+var bs=document.querySelectorAll('.sizes button');
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');var i=+b.dataset.i;document.querySelectorAll('[data-p]').forEach(function(el){el.textContent=el.dataset.p.split(',')[i];});});});
+document.getElementById('quote').addEventListener('submit',function(e){e.preventDefault();document.getElementById('note').textContent='Demo only: this form does not send anything.';});
+})();
+</script>
+</body></html>
