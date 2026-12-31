@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jim's Roofing Repair — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b232c;--slate:#2c3742;--shingle:#4a5663;--copper:#d0702f;--sky:#e8eef3;--paper:#fbfaf7;--muted:#5a6570}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Big Shoulders Display',Impact,sans-serif;line-height:.95;letter-spacing:.005em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Big Shoulders Display';font-weight:900;font-size:26px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand span{color:var(--copper)}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px;white-space:nowrap}
+/* HERO: shingles go on row by row */
+.hero{background:var(--sky);position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center;padding:56px 22px 70px;max-width:1120px;margin:0 auto}
+.hero h1{font-size:clamp(58px,10vw,128px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.hero p{font-size:19px;max-width:480px;margin:18px 0 26px;color:var(--slate)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--ink);color:#fff}.btn.cop{background:var(--copper);color:#fff}
+.btn.line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.rating{margin-top:24px;font-weight:700;font-size:15px}.rating b{color:#b7791f;letter-spacing:2px}
+.roof svg{width:100%;height:auto;display:block}
+.row{opacity:0;transform:translateY(-18px);animation:lay .45s cubic-bezier(.2,.8,.2,1) forwards}
+.row:nth-of-type(1){animation-delay:.25s}.row:nth-of-type(2){animation-delay:.45s}.row:nth-of-type(3){animation-delay:.65s}.row:nth-of-type(4){animation-delay:.85s}.row:nth-of-type(5){animation-delay:1.05s}.row:nth-of-type(6){animation-delay:1.25s}
+.ridge{opacity:0;animation:lay .4s ease 1.5s forwards}
+@keyframes lay{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.row,.ridge{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+section{padding:84px 0}
+h2{font-size:clamp(42px,6vw,72px);font-weight:900;max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:560px;margin-top:14px}
+/* services */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
+.svc div{padding:22px 0;border-top:3px solid var(--ink)}
+.svc h3{font-size:30px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+/* storm checklist */
+.storm{background:var(--slate);color:#fff}
+.storm h2{color:#fff}.storm .lead{color:rgba(255,255,255,.75)}
+.check-wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin-top:40px;align-items:start}
+.checks{display:grid;gap:10px}
+.ck{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border:2px solid transparent;border-radius:10px;padding:14px 16px;cursor:pointer;font:inherit;color:#fff;text-align:left;width:100%}
+.ck .box{flex:none;width:26px;height:26px;border-radius:5px;border:2px solid rgba(255,255,255,.6);display:grid;place-items:center;font-weight:900;color:var(--ink);margin-top:2px}
+.ck[aria-pressed=true]{border-color:var(--copper);background:rgba(208,112,47,.14)}
+.ck[aria-pressed=true] .box{background:var(--copper);border-color:var(--copper);color:#fff}
+.ck strong{display:block;font-size:17px}.ck small{color:rgba(255,255,255,.7);font-size:14px}
+.verdict{background:var(--paper);color:var(--ink);border-radius:14px;padding:26px;position:sticky;top:20px}
+.meter{height:12px;background:#dde3e8;border-radius:99px;overflow:hidden;margin:14px 0 18px}
+.meter i{display:block;height:100%;width:0;background:var(--copper);transition:width .4s ease}
+.verdict h3{font-size:36px}.verdict p{color:var(--muted);margin:8px 0 18px;font-size:16px}
+.note{font-size:13px;color:rgba(255,255,255,.6);margin-top:14px}
+/* reviews */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.quotes blockquote{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:24px;font-size:20px;font-weight:500;line-height:1.35;box-shadow:6px 6px 0 var(--copper)}
+.quotes cite{display:block;font-size:14px;font-style:normal;color:var(--muted);margin-top:12px;font-weight:700}
+/* form */
+.quote{background:var(--sky)}
+.quote .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+.contact{margin-top:24px;font-weight:600;display:grid;gap:6px}.contact a{text-decoration:none;border-bottom:2px solid var(--copper)}
+form{background:#fff;border-radius:14px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -34px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd6dc;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:96px}
+.demo-msg{font-size:14px;color:#8a4a17;font-weight:700;min-height:1.2em}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .hero .grid,.check-wrap,.quote .grid{grid-template-columns:1fr}
+ .svc,.quotes{grid-template-columns:1fr}
+ .hero .grid{padding:34px 22px 48px}.roof{order:-1;max-width:420px}
+ section{padding:62px 0}.verdict{position:static}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1}
+ body{padding-bottom:74px}nav .call{display:none}
+}
+</style>
+</head><body>
+<div class="demo-bar">Concept preview made for Jim's Roofing Repair by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Jim's <span>Roofing</span> Repair</a><a class="call" href="tel:+12014451501">Call 201-445-1501</a></nav>
+
+<header class="hero"><div class="grid">
+<div><h1>Leak today? <em>Dry</em> tonight.</h1>
+<p>Roof repairs, replacements and gutters for homes in Bergenfield, Oradell, Lodi and Paramus. When you call, you deal directly with the owner, who supervises every job.</p>
+<div class="btns"><a class="btn cop" href="#estimate">Get a free estimate</a><a class="btn line" href="#storm">Check storm damage</a></div>
+<div class="rating"><b>★★★★½</b> 4.5 on Google · 29 reviews</div></div>
+<div class="roof" aria-hidden="true">
+<svg viewBox="0 0 400 300">
+<defs><pattern id="sh" width="40" height="30" patternUnits="userSpaceOnUse"><rect width="40" height="30" fill="#4a5663"/><rect x="0" y="0" width="39" height="28" rx="2" fill="#56626f"/><line x1="20" y1="0" x2="20" y2="28" stroke="#3d4853" stroke-width="2"/></pattern>
+<clipPath id="roofclip"><polygon points="200,30 380,190 20,190"/></clipPath></defs>
+<rect x="70" y="180" width="260" height="110" fill="#f3eee4"/><rect x="100" y="210" width="50" height="50" fill="#9fb6c8" stroke="#fff" stroke-width="5"/><rect x="250" y="210" width="50" height="80" fill="#8a4a2a"/>
+<rect x="275" y="60" width="34" height="70" fill="#9a5a3c"/><rect x="270" y="54" width="44" height="10" fill="#7a432b"/>
+<g clip-path="url(#roofclip)">
+<rect class="row" x="0" y="160" width="400" height="30" fill="url(#sh)"/>
+<rect class="row" x="0" y="133" width="400" height="30" fill="url(#sh)" transform="translate(0,0)"/>
+<rect class="row" x="0" y="106" width="400" height="30" fill="url(#sh)"/>
+<rect class="row" x="0" y="79" width="400" height="30" fill="url(#sh)"/>
+<rect class="row" x="0" y="52" width="400" height="30" fill="url(#sh)"/>
+<rect class="row" x="0" y="25" width="400" height="30" fill="url(#sh)"/>
+</g>
+<polygon class="ridge" points="200,24 388,192 376,196 200,40 24,196 12,192" fill="#d0702f"/>
+<rect x="10" y="190" width="380" height="7" fill="#1b232c"/>
+</svg></div>
+</div></header>
+
+<section><div class="wrap"><h2>Roofs, gutters &amp; the flashing between</h2><p class="lead">Repairs or a whole new roof, handled by a small local crew with the owner on every job.</p>
+<div class="svc">
+<div><h3>Roof repairs</h3><p>Missing shingles, leaks and worn spots, fixed before they spread.</p></div>
+<div><h3>Emergency repair</h3><p>Storm or sudden leak? Call and we'll get the roof covered and fixed.</p></div>
+<div><h3>Roof replacement</h3><p>Tear-off and new roof installation when a repair won't last.</p></div>
+<div><h3>Gutters</h3><p>New gutter installation, replacements and repairs.</p></div>
+<div><h3>Chimney &amp; flashing</h3><p>Chimney repair and re-flashing where leaks usually start.</p></div>
+<div><h3>Roof snow removal</h3><p>Heavy snow cleared off the roof before it causes trouble.</p></div>
+</div></div></section>
+
+<section class="storm" id="storm"><div class="wrap"><h2>After the storm: what do you see?</h2><p class="lead">Tap everything you've noticed. We'll tell you how urgent it sounds and add it to your estimate request.</p>
+<div class="check-wrap">
+<div class="checks" role="group" aria-label="Storm damage signs">
+<button class="ck" data-w="3" data-t="Water stain on a ceiling" aria-pressed="false"><span class="box">✓</span><span><strong>Water stain on a ceiling or wall</strong><small>Brown rings, bubbling paint, a drip in the attic</small></span></button>
+<button class="ck" data-w="3" data-t="Shingles missing or blown off" aria-pressed="false"><span class="box">✓</span><span><strong>Shingles missing or in the yard</strong><small>Bare patches or pieces on the lawn after wind</small></span></button>
+<button class="ck" data-w="2" data-t="Leak around the chimney" aria-pressed="false"><span class="box">✓</span><span><strong>Leak near the chimney or a vent</strong><small>Usually flashing that has lifted or cracked</small></span></button>
+<button class="ck" data-w="2" data-t="Gutters sagging or overflowing" aria-pressed="false"><span class="box">✓</span><span><strong>Gutters sagging or overflowing</strong><small>Pulled away from the house, or water spilling over</small></span></button>
+<button class="ck" data-w="1" data-t="Granules in the downspouts" aria-pressed="false"><span class="box">✓</span><span><strong>Shingle grit in the downspouts</strong><small>Sandy granules washing out of the gutters</small></span></button>
+<button class="ck" data-w="1" data-t="Curling or cracked shingles" aria-pressed="false"><span class="box">✓</span><span><strong>Curling or cracked shingles</strong><small>Edges lifting, or visible cracks from the street</small></span></button>
+</div>
+<div class="verdict" aria-live="polite"><span style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">How urgent?</span>
+<div class="meter"><i id="bar"></i></div>
+<h3 id="vh">Nothing checked yet</h3><p id="vp">Tap the signs you've noticed on the left.</p>
+<a class="btn cop" id="vbtn" href="#estimate" style="width:100%">Request an estimate</a></div>
+</div>
+<p class="note">This is a quick guide, not an inspection. Only a look at the roof can tell for sure.</p>
+</div></section>
+
+<section><div class="wrap"><h2>What neighbors say</h2><p class="lead">Short excerpts from public Google reviews. The live site would pull in the latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Excellent quality work, clear communication, great follow-up”<cite>Google review</cite></blockquote>
+<blockquote>“…true talented &amp; skilled professionals that are hard to find in this industry”<cite>Google review</cite></blockquote>
+<blockquote>“I was very pleased with the work done by Jim's Roofing…”<cite>Google review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="estimate"><div class="wrap grid"><div><h2>Free roof &amp; gutter estimate</h2><p class="lead">Tell us what's going on. We'll call you back at the time that suits you.</p>
+<div class="contact"><span>Call: <a href="tel:+12014451501">201-445-1501</a></span><span>Text: <a href="sms:+12016389404">201-638-9404</a></span><span>Email: <a href="mailto:info@jimsroofingrepair.com">info@jimsroofingrepair.com</a></span><span>Bergenfield, NJ · Mon–Fri 7–5, Sat 7–3</span></div></div>
+<form id="f">
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Town<select><option>Bergenfield</option><option>Oradell</option><option>Lodi</option><option>Paramus</option><option>Somewhere else nearby</option></select></label>
+<label>Best time to call<select><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+<label>What's going on?<textarea id="details" placeholder="Leak over the kitchen, a few shingles missing…"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button><p class="demo-msg" id="dm" aria-live="polite"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>Jim's Roofing Repair</b> · Bergenfield, NJ · 201-445-1501</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn cop" href="tel:+12014451501">Call</a><a class="btn solid" href="#estimate">Free estimate</a></div>
+<script>
+const cks=[...document.querySelectorAll('.ck')],bar=document.getElementById('bar'),vh=document.getElementById('vh'),vp=document.getElementById('vp');
+function update(){const on=cks.filter(c=>c.getAttribute('aria-pressed')==='true');const s=on.reduce((a,c)=>a+ +c.dataset.w,0);
+bar.style.width=Math.min(100,s/8*100)+'%';
+if(!on.length){vh.textContent='Nothing checked yet';vp.textContent="Tap the signs you've noticed on the left."}
+else if(s>=5){vh.textContent='Call today';vp.textContent='Active leaks and missing shingles get worse with every rain. Call and we\'ll get it covered and fixed.'}
+else if(s>=3){vh.textContent='Get it looked at soon';vp.textContent='This usually means a repair is needed. A quick visit now can keep it from turning into a leak.'}
+else{vh.textContent='Worth a check-up';vp.textContent='Not urgent yet, but these are early signs. Ask for an estimate the next time you\'re thinking about it.'}
+document.getElementById('details').value=on.length?'Noticed after the storm: '+on.map(c=>c.dataset.t).join(', ')+'.':'';}
+cks.forEach(c=>c.addEventListener('click',()=>{c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');update();}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('dm').textContent='Demo only: on the live site this would send your request to Jim\'s Roofing Repair.';});
+</script>
+</body></html>

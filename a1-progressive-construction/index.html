@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A1 Progressive Construction — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f3b2f;--brick:#a8442a;--cream:#f6f1e7;--sand:#e9dfcc;--muted:#5d6a62;--gold:#e7b24a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}[hidden]{display:none!important}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'DM Serif Display';font-size:24px;text-decoration:none}
+.brand b{color:var(--brick);font-weight:400}
+.call{background:var(--brick);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.brick{background:var(--brick);color:#fff}.btn.ink{background:var(--ink);color:#fff}.btn.line{border:2px solid var(--ink);color:var(--ink)}
+/* HERO: bricks stack up */
+.hero{padding:40px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(52px,9.5vw,124px);max-width:11ch}
+.hero h1 i{color:var(--brick)}
+.hero p{font-size:19px;max-width:540px;margin:20px 0 26px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:22px;font-weight:800;font-size:15px}.rating span{color:#c58a12;letter-spacing:2px}
+.wall{margin-top:48px;display:grid;gap:6px}
+.course{display:flex;gap:6px}
+.course:nth-child(even){margin-left:-40px}
+.course span{flex:0 0 120px;height:38px;background:var(--brick);border-radius:3px;opacity:0;transform:translateY(-30px);animation:drop .45s cubic-bezier(.3,1.4,.5,1) forwards;box-shadow:inset 0 -6px 0 rgba(0,0,0,.14)}
+.course span:nth-child(3n){background:#b65335}.course span:nth-child(4n){background:#963b24}
+@keyframes drop{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.course span{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+section{padding:86px 0}
+h2{font-size:clamp(38px,5.5vw,64px);max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* HOUSE PICKER */
+.pick{background:var(--ink);color:#fff}
+.pick h2{color:#fff}.pick .lead{color:rgba(255,255,255,.75)}
+.pick-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;margin-top:40px;align-items:center}
+.house{width:100%;height:auto;background:#2a4c3d;border-radius:18px}
+.hot{cursor:pointer;transition:filter .2s}
+.hot:hover,.hot:focus-visible{filter:brightness(1.25)}
+.hot:focus{outline:none}
+.hot:focus-visible{outline:none;stroke:var(--gold);stroke-width:6}
+.hot.on{stroke:var(--gold);stroke-width:6}
+.panel{background:var(--cream);color:var(--ink);border-radius:16px;padding:26px}
+.panel .tag{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brick)}
+.panel h3{font-size:36px;margin:6px 0 8px}.panel p{color:var(--muted);font-size:16px}
+.list{margin-top:18px;padding-top:16px;border-top:1px solid rgba(0,0,0,.12);font-size:15px}
+.list ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.list li{background:var(--sand);padding:6px 12px;border-radius:999px;font-weight:600}
+.add{margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+/* services */
+.svc{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svc div{padding:22px 0;border-top:1px solid rgba(0,0,0,.15);display:grid;grid-template-columns:56px 1fr;gap:14px}
+.svc .n{font-family:'DM Serif Display';font-size:34px;color:var(--brick);line-height:1}
+.svc h3{font-size:26px;margin-bottom:2px}.svc p{color:var(--muted);font-size:16px}
+/* trust */
+.trust{background:var(--sand)}
+.big{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-top:24px}
+.big strong{font-family:'DM Serif Display';font-size:clamp(80px,14vw,150px);line-height:.9;color:var(--brick)}
+.big span{font-size:20px;font-weight:600;max-width:24ch}
+.towns{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
+.towns span{border:1.5px solid var(--ink);padding:8px 16px;border-radius:999px;font-weight:700}
+/* form */
+.quote .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+.contact{margin-top:24px;font-weight:600;display:grid;gap:6px}.contact a{text-decoration:none;border-bottom:2px solid var(--brick)}
+form{background:#fff;border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -34px rgba(31,59,47,.5)}
+label{font-size:14px;font-weight:800}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d5cfc2;border-radius:10px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:96px}
+.demo-msg{font-size:14px;color:var(--brick);font-weight:800;min-height:1.2em}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .pick-grid,.quote .grid,.svc{grid-template-columns:1fr}
+ section{padding:62px 0}.course span{flex-basis:84px;height:30px}.course:nth-child(even){margin-left:-28px}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1}
+ body{padding-bottom:74px}nav .call{display:none}
+}
+</style>
+</head><body>
+<div class="demo-bar">Concept preview made for A1 Progressive Construction by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><b>A1</b> Progressive</a><a class="call" href="tel:+12019822232">(201) 982-2232</a></nav>
+
+<header class="hero"><div class="wrap">
+<h1>The whole outside of your house, <i>handled.</i></h1>
+<p>Roofing, siding, masonry, chimneys, gutters and windows for homes and businesses across North Jersey. One family-owned crew from Fair Lawn for every part of the exterior.</p>
+<div class="btns"><a class="btn brick" href="#estimate">Get a free estimate</a><a class="btn line" href="#house">Tap your house</a></div>
+<div class="rating"><span>★★★★½</span> 4.5 on Yelp · 73 reviews</div>
+</div>
+<div class="wall" aria-hidden="true" id="wall"></div>
+</header>
+
+<section class="pick" id="house"><div class="wrap"><h2>Where does your house need help?</h2><p class="lead">Tap a part of the house to see what we do there, then add it to your estimate request.</p>
+<div class="pick-grid">
+<svg class="house" viewBox="0 0 500 380" role="group" aria-label="House illustration with clickable parts">
+<rect x="0" y="330" width="500" height="50" fill="#244536"/>
+<g class="hot" id="h-siding" tabindex="0" role="button" aria-label="Siding" data-k="siding"><rect x="80" y="170" width="340" height="160" fill="#d9cdb4"/>
+<g stroke="#c4b697" stroke-width="2"><line x1="80" y1="190" x2="420" y2="190"/><line x1="80" y1="210" x2="420" y2="210"/><line x1="80" y1="230" x2="420" y2="230"/><line x1="80" y1="250" x2="420" y2="250"/><line x1="80" y1="270" x2="420" y2="270"/><line x1="80" y1="290" x2="420" y2="290"/><line x1="80" y1="310" x2="420" y2="310"/></g></g>
+<g class="hot" id="h-roof" tabindex="0" role="button" aria-label="Roof" data-k="roof"><polygon points="250,50 450,175 50,175" fill="#4b4f55"/></g>
+<g class="hot" id="h-chimney" tabindex="0" role="button" aria-label="Chimney" data-k="chimney"><rect x="330" y="70" width="40" height="80" fill="#a8442a"/><rect x="324" y="62" width="52" height="12" fill="#7f321f"/></g>
+<g class="hot" id="h-gutter" tabindex="0" role="button" aria-label="Gutters" data-k="gutters"><rect x="44" y="172" width="412" height="12" rx="3" fill="#e7b24a"/><rect x="430" y="180" width="10" height="150" fill="#e7b24a"/></g>
+<g class="hot" id="h-window" tabindex="0" role="button" aria-label="Windows" data-k="windows"><rect x="120" y="205" width="70" height="60" fill="#a9c6d4" stroke="#fff" stroke-width="6"/><rect x="310" y="205" width="70" height="60" fill="#a9c6d4" stroke="#fff" stroke-width="6"/></g>
+<g class="hot" id="h-masonry" tabindex="0" role="button" aria-label="Masonry steps" data-k="masonry"><rect x="215" y="300" width="70" height="12" fill="#9b8f80"/><rect x="205" y="312" width="90" height="10" fill="#8d8173"/><rect x="195" y="322" width="110" height="10" fill="#7f7466"/><rect x="225" y="230" width="50" height="70" fill="#1f3b2f"/></g>
+</svg>
+<div>
+<div class="panel" aria-live="polite"><span class="tag" id="ptag">Start here</span><h3 id="ph">Tap the roof, chimney, gutters…</h3><p id="pp">Each part of the house shows what A1 Progressive can do for it.</p>
+<button class="btn ink add" id="addbtn" type="button" hidden>Add to my estimate</button>
+<div class="list"><b>Your estimate list</b><ul id="mylist"><li>Nothing yet</li></ul><a class="btn brick" href="#estimate">Request estimate</a></div></div>
+<div class="chips" role="group" aria-label="Or pick a part">
+<button class="chip" data-k="roof" aria-pressed="false">Roof</button><button class="chip" data-k="siding" aria-pressed="false">Siding</button><button class="chip" data-k="chimney" aria-pressed="false">Chimney</button><button class="chip" data-k="gutters" aria-pressed="false">Gutters</button><button class="chip" data-k="windows" aria-pressed="false">Windows</button><button class="chip" data-k="masonry" aria-pressed="false">Masonry</button></div>
+</div></div></div></section>
+
+<section><div class="wrap"><h2>Everything outside, one crew</h2><p class="lead">For houses and commercial buildings alike.</p>
+<div class="svc">
+<div><span class="n">01</span><span><h3>Roofing</h3><p>Repairs, leaks and full roof replacements.</p></span></div>
+<div><span class="n">02</span><span><h3>Siding</h3><p>New siding installation to refresh and protect the house.</p></span></div>
+<div><span class="n">03</span><span><h3>Chimney</h3><p>Chimney cleaning and chimney repair.</p></span></div>
+<div><span class="n">04</span><span><h3>Masonry</h3><p>Brick repair, stonework, steps and retaining walls.</p></span></div>
+<div><span class="n">05</span><span><h3>Seamless gutters</h3><p>Gutter installation that keeps water away from the house.</p></span></div>
+<div><span class="n">06</span><span><h3>Windows</h3><p>Window replacement, plus the flashing around them.</p></span></div>
+<div><span class="n">07</span><span><h3>Commercial exteriors</h3><p>Exterior construction work for commercial buildings.</p></span></div>
+</div></div></section>
+
+<section class="trust"><div class="wrap"><h2>What customers say</h2>
+<div class="big"><strong>4.5★</strong><span>average rating from 73 reviews on Yelp</span></div>
+<p class="lead">The live site would show your latest Google and Yelp reviews here automatically.</p>
+<div class="towns"><span>Fair Lawn</span><span>Paramus</span><span>Teaneck</span><span>Fort Lee</span><span>Wyckoff</span><span>Paterson</span><span>Newark</span></div>
+</div></section>
+
+<section class="quote" id="estimate"><div class="wrap grid"><div><h2>Get a free estimate</h2><p class="lead">Tell us what you need. We'll call you back to set up a visit.</p>
+<div class="contact"><span>Call: <a href="tel:+12019822232">(201) 982-2232</a></span><span>Or: <a href="tel:+12014215953">(201) 421-5953</a></span><span>Email: <a href="mailto:a1progressiveconstruction@gmail.com">a1progressiveconstruction@gmail.com</a></span><span>Fair Lawn, NJ · Serving North Jersey</span></div></div>
+<form id="f">
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Town<input autocomplete="address-level2" placeholder="e.g. Paramus"></label>
+<label>What do you need?<textarea id="details" placeholder="Roof leak over the porch, chimney needs repointing…"></textarea></label>
+<button class="btn ink" type="submit">Request my estimate</button><p class="demo-msg" id="dm" aria-live="polite"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>A1 Progressive Construction</b> · Fair Lawn, NJ · (201) 982-2232</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn brick" href="tel:+12019822232">Call</a><a class="btn ink" href="#estimate">Free estimate</a></div>
+<script>
+// brick wall build
+(function(){const w=document.getElementById('wall');let d=0;for(let r=0;r<3;r++){const c=document.createElement('div');c.className='course';for(let i=0;i<16;i++){const s=document.createElement('span');s.style.animationDelay=(0.2+(2-r)*0.35+i*0.03)+'s';c.appendChild(s)}w.appendChild(c)}})();
+const info={
+roof:['Roofing','Roof leaks, worn shingles or a full roof replacement.'],
+siding:['Siding','New siding installation to freshen up the house and keep weather out.'],
+chimney:['Chimney','Chimney cleaning and repair, from cracked crowns to loose brick.'],
+gutters:['Seamless gutters','Seamless gutter installation sized to move water off the roof and away from the foundation.'],
+windows:['Windows','Window replacement, including the flashing around each opening.'],
+masonry:['Masonry','Steps, brick, stonework and retaining walls, repaired or rebuilt.']};
+const picked=new Set();let cur=null;
+const ph=document.getElementById('ph'),pp=document.getElementById('pp'),pt=document.getElementById('ptag'),ab=document.getElementById('addbtn'),ml=document.getElementById('mylist');
+function show(k){cur=k;pt.textContent='Exterior service';ph.textContent=info[k][0];pp.textContent=info[k][1];ab.hidden=false;ab.textContent=picked.has(k)?'Remove from my estimate':'Add to my estimate';
+document.querySelectorAll('.hot').forEach(h=>h.classList.toggle('on',h.dataset.k===k));}
+function render(){ml.innerHTML=picked.size?[...picked].map(k=>'<li>'+info[k][0]+'</li>').join(''):'<li>Nothing yet</li>';
+document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',picked.has(c.dataset.k)));
+document.getElementById('details').value=picked.size?'Interested in: '+[...picked].map(k=>info[k][0]).join(', ')+'.':'';}
+document.querySelectorAll('.hot').forEach(h=>{h.addEventListener('click',()=>show(h.dataset.k));h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(h.dataset.k)}})});
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{const k=c.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);show(k);render();}));
+ab.addEventListener('click',()=>{if(!cur)return;picked.has(cur)?picked.delete(cur):picked.add(cur);show(cur);render();});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('dm').textContent='Demo only: on the live site this would send your request to A1 Progressive Construction.';});
+</script>
+</body></html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Westfield Barbershop &amp; Shave Parlor — Concept Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1a17;--blood:#7a1f26;--cream:#f4ecdc;--brass:#c79a45;--muted:#5f574c;--line:rgba(28,26,23,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.005em}
+a{color:inherit}:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#f4ecdc;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Alfa Slab One';font-size:19px;text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:'Work Sans';font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.blood{background:var(--blood);color:#fff}.btn.brass{background:var(--brass);color:var(--ink)}
+.btn.ghost{border:2px solid var(--cream);color:var(--cream)}
+/* HERO */
+.hero{background:var(--ink);color:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero h1{font-size:clamp(44px,8.4vw,104px);max-width:10ch}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p{font-size:19px;max-width:500px;margin:20px 0 26px;opacity:.86}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:26px;font-weight:700}.rating span{color:var(--brass);letter-spacing:2px}
+/* barber pole */
+.pole{width:92px;display:flex;flex-direction:column;align-items:center}
+.cap{width:70px;height:26px;background:linear-gradient(90deg,#8d7440,#e4c27a 45%,#8d7440);border-radius:14px 14px 4px 4px}
+.cap.b{border-radius:4px 4px 14px 14px}
+.glass{width:60px;height:330px;border-radius:6px;overflow:hidden;position:relative;box-shadow:inset 0 0 0 3px rgba(255,255,255,.15)}
+.glass::before{content:"";position:absolute;left:0;right:0;top:-120px;bottom:0;background:repeating-linear-gradient(-45deg,#f4ecdc 0 20px,var(--blood) 20px 40px,#f4ecdc 40px 60px,#2b4a7a 60px 80px);animation:spin 2.4s linear infinite}
+.glass::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.28) 35%,rgba(0,0,0,.25))}
+@keyframes spin{to{transform:translateY(113px)}}
+.hero .copy{animation:rise .8s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.glass::before,.hero .copy{animation:none}}
+section{padding:84px 0}
+h2{font-size:clamp(34px,5.4vw,58px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* MENU BUILDER */
+.builder{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;margin-top:40px;align-items:start}
+fieldset{border:0}legend{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--blood);margin:26px 0 8px}
+fieldset:first-child legend{margin-top:0}
+.svc{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:start;padding:14px 4px;border-top:1px solid var(--line);cursor:pointer}
+.svc input{margin-top:6px;width:18px;height:18px;accent-color:var(--blood)}
+.svc b{display:block;font-size:17px}.svc small{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
+.svc .p{font-family:'Alfa Slab One';font-size:19px;white-space:nowrap}
+.svc:has(input:checked){background:rgba(122,31,38,.06)}
+.ticket{position:sticky;top:20px;background:#fffaf0;border:2px dashed var(--ink);border-radius:10px;padding:24px}
+.ticket h3{font-size:24px;margin-bottom:12px}
+.ticket ul{list-style:none;min-height:54px}.ticket li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dotted var(--line);font-size:16px}
+.ticket .empty{color:var(--muted);font-size:15px}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 6px;font-weight:700}
+.total strong{font-family:'Alfa Slab One';font-size:36px;font-weight:400}
+.disc{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--muted);margin:12px 0 18px}
+.disc input{margin-top:4px;width:18px;height:18px;accent-color:var(--blood);flex:none}
+.ticket .btn{width:100%}
+.fine{font-size:13px;color:var(--muted);margin-top:10px}
+/* REVIEWS */
+.reviews{background:var(--blood);color:var(--cream)}
+.reviews h2{color:#fff}.reviews .lead{color:rgba(244,236,220,.78)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.quotes blockquote{font-family:'Alfa Slab One';font-size:clamp(22px,2.6vw,30px);line-height:1.15;border-top:4px solid var(--brass);padding-top:16px}
+.quotes cite{display:block;font-family:'Work Sans';font-style:normal;font-size:14px;margin-top:10px;opacity:.8}
+/* VISIT + FORM */
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{margin-top:24px;border-top:1px solid var(--line)}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+form{background:#fff;border-radius:12px;padding:26px;display:grid;gap:12px;box-shadow:0 24px 50px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input[type=text],input[type=tel],select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d4ccbd;border-radius:8px;font:inherit;font-size:16px;background:#fff}
+textarea{min-height:84px}
+.demo-msg{font-size:14px;color:var(--blood);font-weight:700;min-height:1.2em}
+footer{padding:30px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:1fr;padding-top:36px}
+ .pole{flex-direction:row;width:auto;justify-content:flex-start;order:-1}
+ .pole .cap{width:18px;height:46px;border-radius:10px 4px 4px 10px}.pole .cap.b{border-radius:4px 10px 10px 4px}
+ .glass{height:38px;width:100%;max-width:300px}
+ .builder,.visit .grid,.quotes{grid-template-columns:1fr}
+ .ticket{position:static}
+ section{padding:60px 0}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--cream);box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}.callbar a{flex:1}
+ body{padding-bottom:74px}nav .btn{display:none}
+}
+@media(max-width:860px) and (prefers-reduced-motion:no-preference){.glass::before{animation:spinx 2.4s linear infinite;top:0;left:-120px}}
+@keyframes spinx{to{transform:translateX(113px)}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Westfield Barbershop &amp; Shave Parlor by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Westfield Barbershop<small>&amp; Shave Parlor</small></a><a class="btn blood" href="tel:+19083426070">(908) 342-6070</a></nav>
+
+<header class="hero"><div class="wrap">
+<div class="copy"><h1>Hot towel. Sharp lines. <em>Elm Street.</em></h1>
+<p>Old-school shaves, modern fades and kids' cuts in downtown Westfield. Every service comes with a hot towel and a complimentary drink.</p>
+<div class="btns"><a class="btn brass" href="#menu">Build your visit</a><a class="btn ghost" href="tel:+19083426070">Call (908) 342-6070</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 on Google · 176 reviews</div></div>
+<div class="pole" aria-hidden="true"><div class="cap"></div><div class="glass"></div><div class="cap b"></div></div>
+</div></header>
+
+<section id="menu"><div class="wrap"><h2>Pick your chair time</h2><p class="lead">Tap the services you want. Your ticket adds it up, so you know the price before you sit down.</p>
+<div class="builder">
+<div id="choices">
+<fieldset><legend>Haircuts</legend>
+<label class="svc"><input type="checkbox" data-n="Old School Haircut" data-p="35"><span><b>Old School Haircut</b><small>Clippers and scissors, hot towel and styling.</small></span><span class="p">$35</span></label>
+<label class="svc"><input type="checkbox" data-n="New School Haircut" data-p="40"><span><b>New School Haircut</b><small>Fades, tapers, undercuts, pompadours.</small></span><span class="p">$40</span></label>
+<label class="svc"><input type="checkbox" data-n="Scissor Haircut" data-p="40"><span><b>Scissor Haircut</b><small>A textured cut done with scissors only.</small></span><span class="p">$40</span></label>
+<label class="svc"><input type="checkbox" data-n="Youngster (17 &amp; under)" data-p="30"><span><b>Youngster</b><small>17 and under. Fades, tapers or all-scissor cuts are $5 more.</small></span><span class="p">$30</span></label>
+</fieldset>
+<fieldset><legend>Shaves</legend>
+<label class="svc"><input type="checkbox" data-n="Old School Shave" data-p="35"><span><b>Old School Shave</b><small>Hot lather, hot towels, steamer and post-shave treatment.</small></span><span class="p">$35</span></label>
+<label class="svc"><input type="checkbox" data-n="New School Shave" data-p="20"><span><b>New School Shave</b><small>Skin prep and hot towel, electric razor.</small></span><span class="p">$20</span></label>
+<label class="svc"><input type="checkbox" data-n="The Baldy Head Shave" data-p="35"><span><b>The Baldy Head Shave</b><small>Hot lather head shave with hot towels.</small></span><span class="p">$35</span></label>
+<label class="svc"><input type="checkbox" data-n="Beard Trim w/ Shave" data-p="25"><span><b>Beard Trim w/ Shave</b><small>Beard sculpting and hot lather neck shave.</small></span><span class="p">$25</span></label>
+</fieldset>
+<fieldset><legend>Combos</legend>
+<label class="svc"><input type="checkbox" data-n="Cut &amp; Beard" data-p="50"><span><b>Cut &amp; Beard</b><small>Any haircut with beard trim and neck shave.</small></span><span class="p">$50</span></label>
+<label class="svc"><input type="checkbox" data-n="Cut &amp; Old School Shave" data-p="65"><span><b>Cut &amp; Old School Shave</b><small>Any haircut with the classic shave.</small></span><span class="p">$65</span></label>
+<label class="svc"><input type="checkbox" data-n="The Baldy &amp; Beard" data-p="50"><span><b>The Baldy &amp; Beard</b><small>Head shave with a beard trim.</small></span><span class="p">$50</span></label>
+<label class="svc"><input type="checkbox" data-n="The Works" data-p="70"><span><b>The Works</b><small>Any haircut, old school shave and a facial.</small></span><span class="p">$70</span></label>
+</fieldset>
+</div>
+<aside class="ticket" aria-live="polite"><h3>Your ticket</h3><ul id="lines"><li class="empty">Nothing picked yet.</li></ul>
+<label class="disc"><input type="checkbox" id="disc"><span>I'm a teacher, first responder, town employee, military member or senior ($5 off)</span></label>
+<div class="total"><span>Estimated total</span><strong id="sum">$0</strong></div>
+<a class="btn blood" href="#visit">Book this visit</a>
+<p class="fine">Wedding party? Ask about "Boys Night": $70 per person, before or after hours.</p></aside>
+</div></div></section>
+
+<section class="reviews"><div class="wrap"><h2>What Westfield says</h2><p class="lead">Short excerpts from public Google reviews. The live site would pull in your newest reviews automatically.</p>
+<div class="quotes"><blockquote>“Fantastic barbershop. Family oriented spot with great service.”<cite>Google review</cite></blockquote><blockquote>“Very respectful around children”<cite>Google review</cite></blockquote><blockquote>“He is unique, talented, and genuinely one of a kind.”<cite>Google review</cite></blockquote></div></div></section>
+
+<section class="visit" id="visit"><div class="wrap grid"><div><h2>Grab a seat</h2><p class="lead">Book online, call the shop, or leave your number and we'll call you back.</p>
+<div class="hours"><div><span>Mon – Tue</span><span>9 AM – 7 PM</span></div><div><span>Wed – Fri</span><span>9 AM – 8 PM</span></div><div><span>Saturday</span><span>9 AM – 5 PM</span></div><div><span>Sunday</span><span>10 AM – 3 PM</span></div></div>
+<p style="margin-top:20px;font-weight:600">23 Elm St, Westfield, NJ 07090<br><a href="tel:+19083426070">(908) 342-6070</a></p></div>
+<form onsubmit="event.preventDefault();this.querySelector('.demo-msg').textContent='Demo only: on the live site this would send your request to the shop.';">
+<label>Name<input type="text" autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select><option>Haircut</option><option>Shave</option><option>Cut &amp; Beard</option><option>The Works</option><option>Kids' cut</option><option>Wedding party / Boys Night</option></select></label>
+<label>Preferred day and time<textarea placeholder="e.g. Saturday morning"></textarea></label>
+<button class="btn blood" type="submit">Request a time</button><p class="demo-msg" aria-live="polite"></p></form></div></section>
+
+<footer><div class="wrap"><span><b>Westfield Barbershop &amp; Shave Parlor</b> · 23 Elm St, Westfield, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn blood" href="tel:+19083426070">Call</a><a class="btn brass" href="#menu">Build your visit</a></div>
+<script>
+const boxes=[...document.querySelectorAll('#choices input')],disc=document.getElementById('disc'),lines=document.getElementById('lines'),sum=document.getElementById('sum');
+function update(){const on=boxes.filter(b=>b.checked);let t=on.reduce((a,b)=>a+ +b.dataset.p,0);
+lines.innerHTML=on.length?on.map(b=>`<li><span>${b.dataset.n}</span><span>$${b.dataset.p}</span></li>`).join(''):'<li class="empty">Nothing picked yet.</li>';
+if(on.length&&disc.checked){t=Math.max(0,t-5);lines.innerHTML+='<li><span>Discount</span><span>−$5</span></li>'}
+sum.textContent='$'+t}
+boxes.concat(disc).forEach(b=>b.addEventListener('change',update));
+</script>
+</body></html>

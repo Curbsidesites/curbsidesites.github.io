@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cardinal Landscaping, Madison NJ (Concept Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#1d3a2c;--pine2:#2a5340;--red:#b3261e;--cream:#f5efe3;--stone:#56626a;--ink:#16211b;--sun:#e9b949}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.02;letter-spacing:-.015em}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#0f1f17;color:#f5efe3;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:800;font-size:21px;text-decoration:none;color:var(--pine)}
+.brand svg{width:30px;height:30px}
+.call{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--pine);color:var(--cream);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:700;color:#cfe0cf}
+.hero h1{font-size:clamp(46px,8vw,96px);font-weight:800;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:#ff8a7a}
+.hero p.sub{font-size:19px;max-width:520px;color:#e4ddd0}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.red{background:var(--red);color:#fff}.btn.line{border:2px solid var(--cream);color:var(--cream)}
+.stars{margin-top:26px;font-weight:700}.stars span{color:var(--sun);letter-spacing:2px}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block}
+.hedge{transform-origin:bottom;transform-box:fill-box;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}
+.hedge.h2{animation-delay:.15s}.hedge.h3{animation-delay:.3s}.hedge.h4{animation-delay:.45s}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.bird{animation:land 1.3s cubic-bezier(.2,.8,.2,1) .8s both}
+@keyframes land{from{transform:translate(160px,-120px) rotate(-14deg);opacity:0}to{transform:none;opacity:1}}
+section{padding:88px 0}
+h2{font-size:clamp(34px,5vw,58px);font-weight:800;max-width:17ch;color:var(--pine)}
+.lead{color:var(--stone);font-size:19px;max-width:580px;margin-top:14px}
+/* SEASONS */
+.seasons{background:#ebe3d3}
+.yard-wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center;margin-top:40px}
+.yard{border-radius:20px;overflow:hidden;background:#cfe6f2;box-shadow:0 30px 60px -36px rgba(0,0,0,.45)}
+.yard svg{display:block;width:100%;height:auto}
+.yard svg *{transition:fill .7s ease,opacity .7s ease}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tab{font:inherit;font-weight:700;font-size:15px;padding:12px 6px;border-radius:12px;border:2px solid var(--pine);background:transparent;color:var(--pine);cursor:pointer}
+.tab[aria-selected=true]{background:var(--pine);color:var(--cream)}
+.panel{margin-top:22px;background:#fff;border-radius:16px;padding:22px}
+.panel h3{font-size:28px;color:var(--pine)}
+.panel ul{margin:12px 0 0 18px;color:var(--stone)}
+.panel li{margin:4px 0}
+.leaf{opacity:0}
+.show-fall .leaf{opacity:1;animation:fall 4s linear infinite}
+.show-fall .leaf:nth-of-type(2){animation-delay:1.2s}.show-fall .leaf:nth-of-type(3){animation-delay:2.1s}.show-fall .leaf:nth-of-type(4){animation-delay:.6s}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(-40px,190px) rotate(260deg)}}
+.rain{opacity:0}.show-storm .rain{opacity:.8}
+.puddle{opacity:0}.show-storm .puddle{opacity:1}
+.drain{opacity:0}.show-storm .drain{opacity:1}
+.flowers{opacity:0}.show-spring .flowers,.show-summer .flowers{opacity:1}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border-radius:18px;padding:26px;border-top:6px solid var(--pine2)}
+.card:nth-child(2){border-color:var(--red)}.card:nth-child(4){border-color:var(--sun)}.card:nth-child(5){border-color:var(--stone)}
+.card h3{font-size:24px;margin-bottom:8px;color:var(--pine)}.card p{color:var(--stone);font-size:16px}
+/* TOWNS */
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.towns span{background:#fff;border:1.5px solid #d8cfbd;padding:8px 14px;border-radius:999px;font-weight:500}
+/* REVIEWS */
+.rev{background:var(--pine);color:var(--cream)}
+.rev h2{color:var(--cream)}.rev .lead{color:#cfd8cf}
+.big{display:flex;align-items:baseline;gap:14px;margin-top:30px}
+.big b{font-family:Fraunces,serif;font-size:88px;line-height:1;color:#fff}
+.big span{color:var(--sun);font-size:24px;letter-spacing:3px}
+.quotes{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.quotes blockquote{font-family:Fraunces,serif;font-size:clamp(24px,3vw,34px);font-weight:600;line-height:1.18;border-left:6px solid var(--red);padding-left:20px}
+.quotes cite{display:block;font-family:Karla,sans-serif;font-size:15px;font-style:normal;color:#cfd8cf;margin-top:10px}
+/* QUOTE */
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{background:#fff;border-radius:20px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -34px rgba(0,0,0,.35)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #d2cabb;border-radius:10px;font:inherit;font-size:16px;background:#fffdf9}
+textarea{min-height:96px}
+.msg{font-size:14px;color:var(--red);font-weight:700;min-height:1.2em}
+.contact{margin-top:24px;font-weight:600;line-height:2}.contact a{text-decoration:none;color:var(--red)}
+.owner{margin-top:18px;color:var(--stone)}
+footer{padding:34px 0;font-size:14px;color:var(--stone);border-top:1px solid #dcd3c2}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .hero .wrap,.yard-wrap,.quote .grid,.quotes{grid-template-columns:1fr}
+ .svc{grid-template-columns:1fr}
+ section{padding:64px 0}.hero .wrap{padding-top:40px;padding-bottom:48px}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}
+ .callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}
+ .big b{font-size:68px}
+ .tabs{grid-template-columns:repeat(2,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo-bar">Concept preview made for Cardinal Landscaping by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 26c3-9 10-14 19-13l6-6 1 8c2 2 2 6 0 9-4 6-13 8-20 5l-8 4 2-7z" fill="#b3261e"/><circle cx="27" cy="16" r="1.6" fill="#16211b"/><path d="M33 14l5 1-5 2z" fill="#e9b949"/></svg>Cardinal Landscaping</a><a class="call" href="tel:+18622049428">(862) 204-9428</a></nav>
+
+<header class="hero"><div class="wrap">
+<div><p class="eyebrow">Madison, NJ · Morris County</p>
+<h1>Yards that look <em>cared&nbsp;for</em>, every season.</h1>
+<p class="sub">Landscape design, stone patios and walls, weekly lawn care, hedge planting and yard drainage across Madison, Chatham, Florham Park and nearby towns.</p>
+<div class="btns"><a class="btn red" href="#quote">Get a free estimate</a><a class="btn line" href="tel:+18622049428">Call (862) 204-9428</a></div>
+<p class="stars"><span>★★★★★</span> 4.7 on Google · 40 reviews</p></div>
+<div class="hero-art"><svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a trimmed hedge row and a cardinal landing on it">
+<rect width="520" height="380" fill="#2a5340" rx="22"/>
+<circle cx="420" cy="80" r="38" fill="#e9b949" opacity=".9"/>
+<rect x="0" y="300" width="520" height="80" fill="#6f9a52"/>
+<rect x="0" y="300" width="520" height="10" fill="#5f8a45"/>
+<g fill="#1d3a2c"><rect class="hedge" x="40" y="170" width="92" height="132" rx="40"/><rect class="hedge h2" x="150" y="150" width="96" height="152" rx="42"/><rect class="hedge h3" x="264" y="168" width="96" height="134" rx="40"/><rect class="hedge h4" x="378" y="186" width="96" height="116" rx="38"/></g>
+<g fill="#23473a" opacity=".7"><circle cx="80" cy="220" r="14"/><circle cx="200" cy="200" r="16"/><circle cx="310" cy="230" r="13"/><circle cx="420" cy="240" r="12"/></g>
+<path d="M120 340h300" stroke="#cdbfa5" stroke-width="22" stroke-linecap="round"/>
+<g class="bird"><path d="M214 152c4-18 20-28 38-25l10-12 3 15c5 4 5 11 1 17-8 12-27 15-41 9l-15 6 4-10z" fill="#b3261e"/><circle cx="252" cy="133" r="2.6" fill="#111"/><path d="M265 128l12 3-12 4z" fill="#e9b949"/><path d="M247 127l8 4-8 3z" fill="#16211b"/></g>
+</svg></div>
+</div></header>
+
+<section class="seasons" id="seasons"><div class="wrap">
+<h2>Your yard, all year long</h2>
+<p class="lead">Tap a season to see what the yard needs and what Cardinal takes care of.</p>
+<div class="yard-wrap">
+<div class="yard" id="yard"><svg viewBox="0 0 600 380" role="img" aria-label="Illustration of a house and yard that changes with the season">
+<rect id="sky" width="600" height="380" fill="#cfe6f2"/>
+<circle id="sunc" cx="510" cy="70" r="34" fill="#f2c94c"/>
+<g class="rain" stroke="#7d93a3" stroke-width="3" stroke-linecap="round"><line x1="60" y1="20" x2="50" y2="50"/><line x1="140" y1="40" x2="130" y2="70"/><line x1="230" y1="15" x2="220" y2="45"/><line x1="320" y1="35" x2="310" y2="65"/><line x1="420" y1="20" x2="410" y2="50"/><line x1="520" y1="40" x2="510" y2="70"/><line x1="100" y1="95" x2="90" y2="125"/><line x1="470" y1="100" x2="460" y2="130"/></g>
+<rect x="200" y="140" width="200" height="140" fill="#efe6d4"/><path d="M185 145l115-70 115 70z" fill="#56626a"/><rect x="282" y="210" width="38" height="70" fill="#7a4b33"/><rect x="220" y="175" width="40" height="34" fill="#cfe6f2" stroke="#fff" stroke-width="4"/><rect x="340" y="175" width="40" height="34" fill="#cfe6f2" stroke="#fff" stroke-width="4"/>
+<rect id="lawn" x="0" y="278" width="600" height="102" fill="#6fa64f"/>
+<path d="M276 380l14-100h24l14 100z" fill="#cdbfa5"/>
+<rect id="tree-trunk" x="88" y="170" width="16" height="112" fill="#6b4a33"/>
+<circle id="crown1" cx="96" cy="160" r="58" fill="#3f7d3a"/><circle id="crown2" cx="66" cy="190" r="34" fill="#3f7d3a"/><circle id="crown3" cx="128" cy="188" r="36" fill="#3f7d3a"/>
+<g id="hedges" fill="#2f6b3a"><rect x="420" y="230" width="44" height="52" rx="18"/><rect x="470" y="222" width="44" height="60" rx="18"/><rect x="520" y="230" width="44" height="52" rx="18"/><rect x="140" y="246" width="46" height="36" rx="15"/></g>
+<g class="flowers"><circle cx="210" cy="290" r="6" fill="#e5566b"/><circle cx="226" cy="294" r="6" fill="#f2c94c"/><circle cx="242" cy="290" r="6" fill="#e5566b"/><circle cx="360" cy="292" r="6" fill="#f2c94c"/><circle cx="376" cy="290" r="6" fill="#e5566b"/><circle cx="392" cy="294" r="6" fill="#f2c94c"/></g>
+<g class="leaf" fill="#c8641f"><ellipse cx="80" cy="150" rx="6" ry="3"/><ellipse cx="120" cy="140" rx="6" ry="3"/><ellipse cx="60" cy="175" rx="6" ry="3"/><ellipse cx="140" cy="165" rx="6" ry="3"/></g>
+<g id="leafpile" fill="#c8641f" opacity="0"><ellipse cx="460" cy="330" rx="30" ry="9"/><ellipse cx="150" cy="320" rx="26" ry="8"/></g>
+<ellipse class="puddle" cx="430" cy="330" rx="70" ry="14" fill="#8fb0c4"/>
+<g class="drain"><rect x="250" y="352" width="120" height="10" rx="5" fill="#7b868c"/><g fill="#4a5459"><rect x="262" y="354" width="6" height="6"/><rect x="280" y="354" width="6" height="6"/><rect x="298" y="354" width="6" height="6"/><rect x="316" y="354" width="6" height="6"/><rect x="334" y="354" width="6" height="6"/><rect x="352" y="354" width="6" height="6"/></g></g>
+</svg></div>
+<div>
+<div class="tabs" role="tablist" aria-label="Seasons">
+<button class="tab" role="tab" aria-selected="true" aria-controls="panel" data-s="spring">Spring</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="panel" data-s="summer">Summer</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="panel" data-s="fall">Fall</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="panel" data-s="storm">After rain</button>
+</div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"><h3></h3><ul></ul></div>
+</div></div></div></section>
+
+<section><div class="wrap">
+<h2>Design, stonework and the weekly care in between</h2>
+<p class="lead">One local crew for the big projects and the routine upkeep.</p>
+<div class="svc">
+<div class="card"><h3>Landscape design</h3><p>Plans for new beds, plantings and outdoor spaces that fit how you use your yard.</p></div>
+<div class="card"><h3>Masonry &amp; hardscaping</h3><p>Natural stone walls, paver and bluestone patios, walkways, front steps, sidewalks and paver driveways.</p></div>
+<div class="card"><h3>Lawn care &amp; maintenance</h3><p>Weekly mowing, spring and fall cleanups, organic lawn treatments, mulching and bed prep.</p></div>
+<div class="card"><h3>Hedges &amp; trees</h3><p>Selection and planting, including Green Giant Arborvitae and Skip Laurels, plus hedge trimming and pruning.</p></div>
+<div class="card"><h3>Yard drainage</h3><p>French drains, catch basins and grading for yards that stay wet after every storm.</p></div>
+<div class="card"><h3>Leaf services</h3><p>Autumn leaf cleanup so the lawn goes into winter clear and healthy.</p></div>
+</div>
+<h3 style="margin-top:56px;font-size:28px;color:var(--pine)">Towns we serve</h3>
+<div class="towns"><span>Madison</span><span>Chatham</span><span>Florham Park</span><span>Convent Station</span><span>Green Village</span><span>Harding</span><span>Hanover</span><span>Mendham</span><span>Morris Plains</span><span>Morris Township</span><span>Morristown</span><span>New Vernon</span></div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+<h2>Neighbors keep calling back</h2>
+<p class="lead">Short excerpts from public Google reviews. The live site would show your newest reviews automatically.</p>
+<div class="big"><b>4.7</b><span>★★★★★</span></div><p style="color:#cfd8cf">40 Google reviews</p>
+<div class="quotes">
+<blockquote>“Cardinal Landscaping did a spectacular job.”<cite>Google review</cite></blockquote>
+<blockquote>“They did an outstanding job putting in drains.”<cite>Google review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+<div><h2>Get a free estimate</h2><p class="lead">Tell us what the yard needs. John will get back to you to set up a visit.</p>
+<p class="contact">Call <a href="tel:+18622049428">(862) 204-9428</a><br>Email <a href="mailto:CardinalLandscapingNJ@gmail.com">CardinalLandscapingNJ@gmail.com</a><br>Based in Madison, NJ</p>
+<p class="owner">Owned and run by John Pignataro.</p></div>
+<form id="f" novalidate>
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Town<input autocomplete="address-level2" placeholder="Madison, Chatham…"></label>
+<label>What do you need?<select><option>Landscape design</option><option>Masonry &amp; hardscaping</option><option>Lawn care &amp; maintenance</option><option>Hedge &amp; tree planting</option><option>Yard drainage</option><option>Something else</option></select></label>
+<label>Details<textarea placeholder="Size of the yard, what's bothering you, timing…"></textarea></label>
+<button class="btn red" type="submit">Request my estimate</button>
+<p class="msg" id="m" role="status"></p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Cardinal Landscaping</b> · Madison, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn red" href="tel:+18622049428">Call</a><a class="btn" style="background:var(--pine);color:#fff" href="#quote">Free estimate</a></div>
+<script>
+const S={
+ spring:{t:'Spring: wake the yard up',l:['Spring cleanup of beds and lawn','Fresh mulch and bed preparation','Hedge, tree and shrub planting','Seeding and organic lawn treatments'],sky:'#cfe6f2',lawn:'#7cb35a',crown:'#5c9a45',hedge:'#3c7d45',sun:1},
+ summer:{t:'Summer: keep it sharp',l:['Weekly mowing and edging','Hedge trimming and pruning','Patios, walls and walkways built for outdoor season','Organic lawn treatments'],sky:'#bfe0f5',lawn:'#5f9c42',crown:'#2f6b30',hedge:'#2a5e33',sun:1},
+ fall:{t:'Fall: clear it before winter',l:['Autumn leaf cleanup','Fall cleanup of beds','A good time to plant new trees and hedges','Plan next year\u2019s patio or wall'],sky:'#e8dccb',lawn:'#8ea24f',crown:'#c8641f',hedge:'#5a6b33',sun:.6},
+ storm:{t:'After rain: no more swampy yard',l:['French drains to carry water away','Catch basins for low spots','Grading so water runs off, not in','A fix for storm-rutted lawn'],sky:'#a9b6bf',lawn:'#5d8a47',crown:'#356a35',hedge:'#2a5a33',sun:0}
+};
+const yard=document.getElementById('yard'),panel=document.getElementById('panel');
+function set(k){const s=S[k];
+ yard.className='yard show-'+k;
+ document.getElementById('sky').setAttribute('fill',s.sky);
+ document.getElementById('lawn').setAttribute('fill',s.lawn);
+ ['crown1','crown2','crown3'].forEach(i=>document.getElementById(i).setAttribute('fill',s.crown));
+ document.querySelectorAll('#hedges rect').forEach(r=>r.setAttribute('fill',s.hedge));
+ document.getElementById('sunc').setAttribute('opacity',s.sun);
+ document.getElementById('leafpile').setAttribute('opacity',k==='fall'?1:0);
+ panel.querySelector('h3').textContent=s.t;
+ panel.querySelector('ul').innerHTML=s.l.map(x=>'<li>'+x+'</li>').join('');
+ document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.s===k));
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>set(b.dataset.s)));
+document.querySelector('.tabs').addEventListener('keydown',e=>{const t=[...document.querySelectorAll('.tab')];let i=t.indexOf(document.activeElement);if(i<0)return;if(e.key==='ArrowRight')i=(i+1)%t.length;else if(e.key==='ArrowLeft')i=(i+t.length-1)%t.length;else return;t[i].focus();set(t[i].dataset.s);});
+set('spring');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('m').textContent='Demo only: on the live site this would send your request to Cardinal Landscaping.';});
+</script>
+</body></html>
