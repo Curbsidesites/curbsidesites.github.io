@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>D &amp; L Automotive, Nutley NJ — Concept Preview</title>
+<meta name="description" content="Concept preview: family-owned auto repair in Nutley, NJ. Diagnostics, front-end, tires and brakes, classic cars, and NJ inspection and emission repair.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4ecdc;--paper:#fffaf0;--ink:#15213b;--red:#9b1c1c;--mustard:#e3a72f;--muted:#5a6275;--line:#e2d6bf}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px;padding-bottom:74px}
+h1,h2,h3{font-family:Ultra,Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#111;color:#fff;font-size:13px;text-align:center;padding:9px 14px;line-height:1.4}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;max-width:1120px;margin:0 auto}
+.brand{font-family:Ultra;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.badge{width:42px;height:42px;border-radius:50%;background:var(--red);color:var(--paper);display:grid;place-items:center;font-size:15px;border:3px solid var(--mustard)}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.hero{padding:34px 0 60px;position:relative;overflow:hidden}
+.stripes{height:14px;background:repeating-linear-gradient(90deg,var(--red) 0 60px,var(--mustard) 60px 90px,var(--ink) 90px 150px);margin-bottom:34px}
+.eyebrow{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:12.5px;color:var(--red)}
+.hero h1{font-size:clamp(46px,9vw,112px);margin:12px 0 18px;max-width:14ch}
+.hero h1 span{color:var(--red)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--red);color:#fff}.btn.line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.stars{margin-top:24px;font-weight:800}.stars b{color:var(--mustard);letter-spacing:2px;font-size:20px}
+.stars small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+section{padding:64px 0}
+h2{font-size:clamp(34px,5.5vw,58px);margin-bottom:12px}
+.sub{color:var(--muted);max-width:620px;font-size:18px;margin-bottom:28px}
+/* SIGNATURE: what's that noise */
+.noise{background:var(--ink);color:var(--paper)}
+.noise .sub{color:#c6cbe0}
+.sym{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:22px}
+.sym button{font-family:inherit;font-size:16px;font-weight:600;text-align:left;padding:16px;border-radius:14px;border:2px solid #34416b;background:#1c2a4b;color:var(--paper);cursor:pointer;transition:transform .15s,border-color .15s}
+.sym button .ico{display:block;font-size:26px;margin-bottom:6px}
+.sym button:hover{transform:translateY(-2px);border-color:var(--mustard)}
+.sym button[aria-pressed="true"]{border-color:var(--mustard);background:#2a3762}
+.answer{background:var(--paper);color:var(--ink);border-radius:18px;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;min-height:140px}
+.gauge{width:96px;height:96px}
+.gauge .needle{transform-origin:50px 52px;transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+.answer h3{font-size:26px;margin-bottom:6px}.answer p{color:var(--muted)}
+.answer .btn{margin-top:12px;padding:12px 20px;font-size:15px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:22px;margin-bottom:6px}.card p{color:var(--muted);font-size:15.5px}
+.card .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.classic{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.plate{background:var(--mustard);border-radius:16px;padding:28px;border:6px solid var(--ink);text-align:center;font-family:Ultra;font-size:clamp(28px,5vw,48px);box-shadow:8px 8px 0 var(--red)}
+.plate small{display:block;font-family:'Libre Franklin';font-weight:800;font-size:13px;letter-spacing:.2em}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+blockquote{background:var(--paper);border-left:6px solid var(--red);border-radius:12px;padding:22px;font-size:19px;font-weight:600}
+blockquote cite{display:block;font-style:normal;font-weight:400;font-size:14px;color:var(--muted);margin-top:10px}
+.book{background:var(--paper);border-top:1px solid var(--line)}
+.book .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px}
+.info p{margin-bottom:10px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 14px;border-radius:10px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+textarea{min-height:90px}
+footer{padding:30px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 12px;background:rgba(244,236,220,.96);border-top:1px solid var(--line);z-index:9}
+.callbar .btn{flex:1;text-align:center;padding:14px}
+@media(min-width:861px){.callbar{display:none}body{padding-bottom:0}}
+@media(max-width:860px){.classic,.book .grid{grid-template-columns:1fr}.answer{grid-template-columns:1fr}.gauge{width:72px;height:72px}nav .call{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<div class="demo-bar">Concept preview made for D &amp; L Automotive by Curbside Sites. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><span class="badge">D&amp;L</span>D &amp; L Automotive</a><a class="call" href="tel:+19736674688">(973) 667-4688</a></nav>
+
+<header class="hero"><div class="stripes" aria-hidden="true"></div><div class="wrap">
+<div class="eyebrow">Family owned · Nutley, NJ</div>
+<h1>Honest repairs. <span>Straight answers.</span></h1>
+<p class="lead">Foreign, domestic and classic cars. ASE-certified technicians who find the problem, explain it in plain English, and fix it at a fair price.</p>
+<div class="btns"><a class="btn solid" href="#book">Book a repair</a><a class="btn line" href="tel:+19736674688">Call (973) 667-4688</a></div>
+<div class="stars"><b>★★★★★</b> 4.9 stars from 100+ customer reviews<small>251 Washington Avenue, Nutley · Mon–Fri 8–5 · Saturday by appointment</small></div>
+</div></header>
+
+<section class="noise" id="noise"><div class="wrap">
+<h2>What's your car doing?</h2>
+<p class="sub">Tap what you're hearing or feeling. We'll point you to the right service, and you can book it in one step.</p>
+<div class="sym" role="group" aria-label="Pick a symptom">
+<button data-k="squeal" aria-pressed="false"><span class="ico">🔊</span>Squealing when I brake</button>
+<button data-k="clunk" aria-pressed="false"><span class="ico">🛞</span>Clunk over bumps</button>
+<button data-k="light" aria-pressed="false"><span class="ico">⚠️</span>Check engine light is on</button>
+<button data-k="pull" aria-pressed="false"><span class="ico">↗️</span>Pulls to one side</button>
+<button data-k="hot" aria-pressed="false"><span class="ico">🌡️</span>Running hot</button>
+<button data-k="sticker" aria-pressed="false"><span class="ico">📋</span>Failed NJ inspection</button>
+</div>
+<div class="answer" aria-live="polite">
+<svg class="gauge" viewBox="0 0 100 60" aria-hidden="true"><path d="M10 52 A40 40 0 0 1 90 52" fill="none" stroke="#e2d6bf" stroke-width="9" stroke-linecap="round"/><path d="M10 52 A40 40 0 0 1 50 12" fill="none" stroke="#e3a72f" stroke-width="9" stroke-linecap="round"/><path d="M50 12 A40 40 0 0 1 90 52" fill="none" stroke="#9b1c1c" stroke-width="9" stroke-linecap="round"/><g class="needle" id="needle" style="transform:rotate(-80deg)"><line x1="50" y1="52" x2="50" y2="18" stroke="#15213b" stroke-width="4" stroke-linecap="round"/></g><circle cx="50" cy="52" r="6" fill="#15213b"/></svg>
+<div><h3 id="ans-t">Pick a symptom above</h3><p id="ans-p">We'll tell you which service it usually points to. A technician always confirms with a proper diagnostic first.</p><a class="btn solid" id="ans-b" href="#book" hidden>Book this</a></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>What we fix</h2>
+<p class="sub">Foreign and domestic repairs, with diagnostics as our specialty.</p>
+<div class="svc">
+<div class="card"><span class="tag">Specialty</span><h3>Diagnostics</h3><p>Check engine lights, electrical gremlins and hard-to-find problems, with a clear report before any work starts.</p></div>
+<div class="card"><span class="tag">Front-end</span><h3>Suspension &amp; alignment</h3><p>Shocks, CV axles, alignment, belts, radiators, headlights and electrical work.</p></div>
+<div class="card"><span class="tag">Stop &amp; go</span><h3>Tires &amp; brakes</h3><p>Brake service and tires, done right so you can stop worrying.</p></div>
+<div class="card"><span class="tag">State</span><h3>NJ inspection &amp; emissions</h3><p>State inspection and emission repair, so you get your sticker and get back on the road.</p></div>
+</div></div></section>
+
+<section><div class="wrap classic">
+<div><h2>Classics welcome.</h2><p class="sub">Older cars need a shop that knows them. Bring in your classic for the same careful, family-run service.</p><a class="btn line" href="#book">Ask about your classic</a></div>
+<div class="plate" aria-hidden="true"><small>GARDEN STATE</small>CLASSIC<small>NUTLEY · NJ</small></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Why Nutley keeps coming back</h2>
+<p class="sub">Short excerpts from public customer reviews. The live site could show your newest Google reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Honest, competent, reasonable and accommodating - what more could you ask for?”<cite>Steve · Facebook review</cite></blockquote>
+<blockquote>“My family has been taking our cars to D &amp; L for decades.”<cite>Steve · Facebook review</cite></blockquote>
+<blockquote>“Best around! Wouldn't go anywhere else.”<cite>Sharon · Facebook review</cite></blockquote>
+</div></div></section>
+
+<section class="book" id="book"><div class="wrap grid">
+<div class="info"><h2>Book a repair</h2><p class="sub">Tell us what's going on. We'll call you back to set a time.</p>
+<p>📞 <a href="tel:+19736674688">(973) 667-4688</a></p>
+<p>📍 251 Washington Avenue, Nutley, NJ 07110</p>
+<p>🕗 Mon–Fri 8:00–5:00 · Saturday by appointment · Sunday closed</p></div>
+<form id="f" onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send your request to the shop';">
+<label>Name<input autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Car (year, make, model)<input placeholder="e.g. 2015 Honda Accord"></label>
+<label>Service<select id="svc"><option>Not sure, need a diagnostic</option><option>Brakes</option><option>Suspension / front-end</option><option>Check engine light</option><option>Alignment</option><option>Cooling system / running hot</option><option>NJ inspection &amp; emission repair</option><option>Tires</option><option>Classic car work</option></select></label>
+<label>What's happening?<textarea id="msg"></textarea></label>
+<button class="btn solid" type="submit">Request my appointment</button>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>D &amp; L Automotive</b> · 251 Washington Avenue, Nutley, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19736674688">Call</a><a class="btn" style="background:var(--ink);color:#fff" href="#book">Book a repair</a></div>
+<script>
+const map={
+ squeal:{t:'Sounds like brakes',p:'Squealing or grinding usually means worn pads or rotors. Worth checking soon.',s:'Brakes',a:60},
+ clunk:{t:'Likely front-end or suspension',p:'Clunks over bumps often point to shocks, struts, or worn front-end parts.',s:'Suspension / front-end',a:20},
+ light:{t:'Start with a diagnostic',p:'A check engine light can mean many things. Our diagnostic finds the real cause first.',s:'Check engine light',a:0},
+ pull:{t:'Probably an alignment',p:'Pulling to one side is often alignment or tire wear. Quick to check.',s:'Alignment',a:-30},
+ hot:{t:'Check the cooling system',p:'Running hot can be the radiator, a belt or a leak. Don\'t wait on this one.',s:'Cooling system / running hot',a:75},
+ sticker:{t:'Inspection & emission repair',p:'We handle NJ emission repairs, so you can pass and get your sticker.',s:'NJ inspection & emission repair',a:-55}
+};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.sym button').forEach(b=>b.addEventListener('click',()=>{
+ const m=map[b.dataset.k];
+ document.querySelectorAll('.sym button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.getElementById('ans-t').textContent=m.t;
+ document.getElementById('ans-p').textContent=m.p;
+ const bt=document.getElementById('ans-b');bt.hidden=false;bt.textContent='Book: '+m.s;
+ bt.onclick=()=>{document.getElementById('svc').value=m.s;document.getElementById('msg').value=b.textContent.trim();};
+ document.getElementById('needle').style.transform='rotate('+m.a+'deg)';
+}));
+</script>
+</body></html>
