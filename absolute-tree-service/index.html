@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Absolute Tree Service, Inc — Concept Preview</title>
+<meta name="description" content="Concept preview for Absolute Tree Service, Inc, a Randolph, NJ tree care company led by a Board Certified Master Arborist.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3d2b;--leaf:#3f7a4f;--moss:#8fb07a;--bark:#5a3e2b;--bark2:#7a5639;--cream:#f5efe1;--paper:#fbf8f0;--ink:#1b1f1a;--muted:#5d6358;--sun:#e7b94c}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Bebas Neue','Arial Narrow','Roboto Condensed',sans-serif;font-weight:400;line-height:.95;letter-spacing:.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px;opacity:.94}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Bebas Neue';font-size:26px;text-decoration:none;color:var(--forest);letter-spacing:.03em}
+.brand small{font-family:Karla;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block;margin-top:-4px}
+.call{background:var(--forest);color:var(--cream);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--forest);color:var(--cream);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:end;padding-top:56px}
+.hero h1{font-size:clamp(64px,10vw,132px);color:var(--cream)}
+.hero h1 em{font-style:normal;color:var(--moss)}
+.hero p{font-size:19px;max-width:520px;margin:18px 0 26px;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--sun);color:var(--ink)}
+.btn.line{border:2px solid var(--cream);color:var(--cream)}
+.btn.dark{background:var(--forest);color:var(--cream)}
+.rating{margin:26px 0 56px;font-weight:700}
+.rating span{color:var(--sun);letter-spacing:2px}
+.grow{width:100%;max-width:420px;justify-self:center;display:block}
+.grow .trunk{transform-origin:200px 400px;transform:scaleY(0);animation:up .9s cubic-bezier(.3,.7,.2,1) .2s forwards}
+.grow .crown circle{transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .7s cubic-bezier(.3,1.5,.5,1) forwards}
+.grow .ground{fill:var(--bark)}
+@keyframes up{to{transform:scaleY(1)}}@keyframes pop{to{transform:scale(1)}}
+/* CREDS strip */
+.creds{background:var(--bark);color:var(--cream);font-size:15px}
+.creds ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 34px;padding:18px 22px;max-width:1120px;margin:0 auto}
+.creds li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--moss);margin-right:10px;vertical-align:2px}
+section{padding:88px 0}
+h2{font-size:clamp(46px,6.5vw,80px);color:var(--forest);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:12px}
+/* TREE CHECK */
+.check{background:var(--cream)}
+.check-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start;margin-top:36px}
+.tree-wrap{background:#e9f0dc;border-radius:22px;padding:14px;position:relative}
+.tree-wrap svg{width:100%;height:auto;display:block}
+.hot{cursor:pointer}
+.hot .ring{fill:var(--sun);stroke:var(--ink);stroke-width:3;transition:r .2s}
+.hot text{font-family:'Bebas Neue';font-size:22px;fill:var(--ink);text-anchor:middle;pointer-events:none}
+.hot .pulse{fill:none;stroke:var(--sun);stroke-width:3;opacity:.8;transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+.hot[aria-pressed=true] .ring{fill:var(--forest)}.hot[aria-pressed=true] text{fill:var(--cream)}
+.hot:focus{outline:none}.hot:focus-visible .ring{stroke:var(--sun);stroke-width:6}
+@keyframes pulse{from{transform:scale(1);opacity:.8}to{transform:scale(1.9);opacity:0}}
+.symptoms{display:grid;gap:10px}
+.sym{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:#fff;border:2px solid transparent;border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;cursor:pointer;color:var(--ink)}
+.sym b{font-family:'Bebas Neue';font-weight:400;font-size:22px;width:34px;height:34px;border-radius:50%;background:var(--sun);display:grid;place-items:center;flex:none;padding-top:2px}
+.sym[aria-pressed=true]{border-color:var(--forest)}.sym[aria-pressed=true] b{background:var(--forest);color:var(--cream)}
+.answer{margin-top:18px;background:var(--forest);color:var(--cream);border-radius:18px;padding:22px 24px;min-height:170px}
+.answer h3{font-size:36px;color:var(--moss)}
+.answer p{margin:6px 0 14px;opacity:.92}
+.answer .btn{padding:12px 20px;font-size:15px}
+.fine{font-size:14px;color:var(--muted);margin-top:12px}
+/* SERVICES */
+.svc{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svc div{padding:22px 0;border-top:2px solid var(--forest)}
+.svc h3{font-size:32px;color:var(--bark)}.svc p{color:var(--muted);font-size:16px}
+/* ARBORIST */
+.arb{background:var(--forest);color:var(--cream)}
+.arb h2{color:var(--cream)}.arb .lead{color:rgba(245,239,225,.82)}
+.arb-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.arb dl{display:grid;gap:14px;margin-top:8px}
+.arb dt{font-family:'Bebas Neue';font-size:28px;color:var(--moss);line-height:1}
+.arb dd{opacity:.85;font-size:16px}
+/* REVIEWS */
+.quotes{margin-top:34px;display:grid;gap:30px}
+.quotes blockquote{font-family:'Bebas Neue';font-size:clamp(36px,5vw,60px);line-height:1;color:var(--forest);max-width:22ch;border-left:10px solid var(--moss);padding-left:22px}
+.quotes cite{display:block;font-family:Karla;font-size:15px;font-style:normal;color:var(--muted);margin-top:10px;line-height:1.4}
+.score{display:inline-flex;align-items:baseline;gap:12px;margin-top:26px;background:var(--cream);border-radius:14px;padding:14px 20px}
+.score strong{font-family:'Bebas Neue';font-size:56px;color:var(--forest);line-height:1;font-weight:400}
+.score span{color:var(--muted)}
+/* TOWNS */
+.towns{background:var(--cream)}
+.town-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+.town-list li{background:#fff;border:1.5px solid rgba(31,61,43,.2);border-radius:999px;padding:8px 16px;font-weight:500}
+.town-list li.home{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+/* FORM */
+.quote{background:var(--bark)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote h2{color:var(--cream)}.quote .lead{color:rgba(245,239,225,.85)}
+form{background:var(--paper);border-radius:18px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfc8b6;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:96px}
+.form-note{font-size:14px;color:var(--muted);min-height:1.2em}
+.contact{margin-top:22px;color:var(--cream);line-height:1.9}
+.contact a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--sun)}
+.contact .k{opacity:.7;font-size:14px;text-transform:uppercase;letter-spacing:.08em;display:block;margin-top:10px;line-height:1.3}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .hero .wrap,.check-grid,.svc,.arb-grid,.quote .grid{grid-template-columns:1fr}
+ .hero .wrap{padding-top:36px;gap:0}.grow{max-width:260px;margin-top:-8px}.rating{margin-bottom:10px}
+ section{padding:64px 0}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--paper);box-shadow:0 -6px 20px rgba(0,0,0,.15);z-index:30}
+ .callbar a{flex:1;padding:14px 10px}
+ body{padding-bottom:76px}nav .call{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .grow .trunk,.grow .crown circle{animation:none;transform:none}
+ .hot .pulse{animation:none;opacity:0}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Absolute Tree Service, Inc by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Absolute Tree Service<small>Randolph, NJ</small></a><a class="call" href="tel:+19733619390">(973) 361-9390</a></nav>
+
+<header class="hero"><div class="wrap">
+<div><h1>Tree care, <em>arborist first.</em></h1>
+<p>Removal, pruning, cabling and storm work across Morris County, led by owner-operator Jason Trisuzzi, a Board Certified Master Arborist.</p>
+<div class="btns"><a class="btn solid" href="#quote">Request a consultation</a><a class="btn line" href="tel:+19733619390">Call (973) 361-9390</a></div>
+<div class="rating"><span aria-hidden="true">★★★★★</span> 5.0 stars on Yelp</div></div>
+<svg class="grow" viewBox="0 0 400 420" aria-hidden="true">
+<g class="trunk"><path d="M185 400 L190 250 Q170 210 130 190 L138 182 Q178 198 196 228 L200 150 L210 150 L212 222 Q236 186 272 172 L278 181 Q238 202 220 250 L225 400 Z" fill="#7a5639"/></g>
+<g class="crown">
+<circle cx="200" cy="120" r="82" fill="#3f7a4f" style="animation-delay:.8s"/>
+<circle cx="120" cy="170" r="58" fill="#4f8a5c" style="animation-delay:.95s"/>
+<circle cx="285" cy="160" r="62" fill="#4f8a5c" style="animation-delay:1.05s"/>
+<circle cx="160" cy="90" r="50" fill="#8fb07a" style="animation-delay:1.15s"/>
+<circle cx="250" cy="95" r="44" fill="#8fb07a" style="animation-delay:1.25s"/>
+</g>
+<rect class="ground" x="0" y="398" width="400" height="22" rx="4"/>
+</svg>
+</div></header>
+
+<div class="creds"><ul>
+<li>ISA Board Certified Master Arborist (BCMA #NJ-0890BT)</li>
+<li>ISA Certified Tree Worker / Climber Specialist</li>
+<li>TCIA Certified Treecare Safety Professional (CTSP #124)</li>
+</ul></div>
+
+<section class="check" id="check"><div class="wrap">
+<h2>What's your tree telling you?</h2>
+<p class="lead">Tap a trouble spot on the tree, or pick the sign you're seeing. We'll show you which service fits and start your request for you.</p>
+<div class="check-grid">
+<div class="tree-wrap">
+<svg viewBox="0 0 520 480" role="group" aria-label="Illustrated tree with six trouble spots you can select">
+<rect x="0" y="0" width="520" height="480" fill="#e9f0dc"/>
+<path d="M0 430 Q260 400 520 430 L520 480 L0 480 Z" fill="#b9cf9b"/>
+<!-- roots -->
+<path d="M230 432 Q200 445 160 448 M290 432 Q320 445 365 446 M255 436 L250 462" stroke="#5a3e2b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- trunk -->
+<path d="M228 436 L236 270 Q210 232 150 210 L158 198 Q214 214 246 250 L250 160 L268 160 L270 246 Q306 206 372 190 L378 202 Q320 222 286 272 L294 436 Z" fill="#7a5639"/>
+<!-- cavity -->
+<ellipse cx="262" cy="360" rx="12" ry="22" fill="#3a2719"/>
+<!-- split limb crack -->
+<path d="M262 250 l-6 14 l8 8 l-6 14" stroke="#2d1f14" stroke-width="3" fill="none"/>
+<!-- crown -->
+<circle cx="258" cy="128" r="96" fill="#3f7a4f"/>
+<circle cx="160" cy="186" r="62" fill="#4f8a5c"/>
+<circle cx="366" cy="176" r="66" fill="#4f8a5c"/>
+<circle cx="210" cy="92" r="58" fill="#5d9668"/>
+<circle cx="318" cy="96" r="52" fill="#5d9668"/>
+<!-- deadwood -->
+<path d="M330 60 l40 -36 M352 40 l16 4" stroke="#8a7866" stroke-width="6" stroke-linecap="round" fill="none"/>
+<!-- spotted leaves -->
+<g fill="#b9832f"><circle cx="140" cy="170" r="7"/><circle cx="158" cy="196" r="6"/><circle cx="124" cy="200" r="5"/><circle cx="176" cy="168" r="5"/></g>
+<!-- storm-broken limb -->
+<path d="M410 232 L470 262 L462 272 L404 244 Z" fill="#7a5639"/><path d="M470 262 l22 20 M462 272 l10 26" stroke="#5a3e2b" stroke-width="5" stroke-linecap="round"/>
+<g class="hot" tabindex="0" role="button" aria-pressed="false" data-k="prune" aria-label="1: dead branches up top"><circle class="pulse" cx="350" cy="46" r="18"/><circle class="ring" cx="350" cy="46" r="18"/><text x="350" y="54">1</text></g>
+<g class="hot" tabindex="0" role="button" aria-pressed="false" data-k="pest" aria-label="2: spotted or thinning leaves"><circle class="pulse" cx="150" cy="184" r="18"/><circle class="ring" cx="150" cy="184" r="18"/><text x="150" y="192">2</text></g>
+<g class="hot" tabindex="0" role="button" aria-pressed="false" data-k="cable" aria-label="3: split or weak fork"><circle class="pulse" cx="262" cy="262" r="18"/><circle class="ring" cx="262" cy="262" r="18"/><text x="262" y="270">3</text></g>
+<g class="hot" tabindex="0" role="button" aria-pressed="false" data-k="cavity" aria-label="4: hollow in the trunk"><circle class="pulse" cx="262" cy="360" r="18"/><circle class="ring" cx="262" cy="360" r="18"/><text x="262" y="368">4</text></g>
+<g class="hot" tabindex="0" role="button" aria-pressed="false" data-k="storm" aria-label="5: storm-broken limb"><circle class="pulse" cx="440" cy="250" r="18"/><circle class="ring" cx="440" cy="250" r="18"/><text x="440" y="258">5</text></g>
+<g class="hot" tabindex="0" role="button" aria-pressed="false" data-k="remove" aria-label="6: tree is failing near the house"><circle class="pulse" cx="96" cy="420" r="18"/><circle class="ring" cx="96" cy="420" r="18"/><text x="96" y="428">6</text></g>
+</svg>
+</div>
+<div>
+<div class="symptoms" role="group" aria-label="Signs you're seeing">
+<button class="sym" data-k="prune" aria-pressed="false"><b>1</b>Dead branches up top</button>
+<button class="sym" data-k="pest" aria-pressed="false"><b>2</b>Spotted or thinning leaves</button>
+<button class="sym" data-k="cable" aria-pressed="false"><b>3</b>A split or weak fork</button>
+<button class="sym" data-k="cavity" aria-pressed="false"><b>4</b>A hollow in the trunk</button>
+<button class="sym" data-k="storm" aria-pressed="false"><b>5</b>A limb came down in a storm</button>
+<button class="sym" data-k="remove" aria-pressed="false"><b>6</b>The whole tree worries me</button>
+</div>
+<div class="answer" id="answer" aria-live="polite"><h3>Pick a sign</h3><p>Choose a trouble spot and we'll match it to the right service.</p></div>
+<p class="fine">A quick guide only. Jason will look at the tree in person before recommending anything.</p>
+</div>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<h2>Tree services we provide</h2>
+<p class="lead">All aspects of tree care, with a consultative approach.</p>
+<div class="svc">
+<div><h3>Tree removal</h3><p>Safe removal of hazardous, dead or unwanted trees.</p></div>
+<div><h3>Pruning</h3><p>Pruning for the health, safety and structure of the tree.</p></div>
+<div><h3>Cabling &amp; bracing</h3><p>Support systems for weak forks and heavy limbs.</p></div>
+<div><h3>Pest &amp; disease diagnosis</h3><p>Diagnosis with clear recommendations for treatment.</p></div>
+<div><h3>Cavity work</h3><p>Cavity treatment using expanding foam.</p></div>
+<div><h3>Consulting &amp; expert witness</h3><p>Arborist consulting and expert witness testimony.</p></div>
+<div><h3>Storm damage &amp; emergencies</h3><p>Emergency line: <a href="tel:+18627810885">(862) 781-0885</a>.</p></div>
+</div></div></section>
+
+<section class="arb"><div class="wrap arb-grid">
+<div><h2>Owner-operated. Arborist-led.</h2><p class="lead">Absolute Tree Service, Inc is owned and operated by Jason Trisuzzi out of Randolph, New Jersey. The person who assesses your tree holds the highest credentials in the industry.</p></div>
+<dl>
+<div><dt>Board Certified Master Arborist</dt><dd>International Society of Arboriculture, BCMA #NJ-0890BT</dd></div>
+<div><dt>Certified Tree Worker / Climber Specialist</dt><dd>International Society of Arboriculture</dd></div>
+<div><dt>Certified Treecare Safety Professional</dt><dd>Tree Care Industry Association, CTSP #124</dd></div>
+</dl>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<h2>What clients say</h2>
+<div class="score"><strong>5.0</strong><span>★★★★★ on Yelp · 14 reviews</span></div>
+<div class="quotes"><blockquote>“THEY WERE KNOWLEDGEABLE AND THEIR PRICE WAS FAIR.”<cite>Angi review</cite></blockquote></div>
+<p class="lead">The live site would show your latest reviews here automatically.</p>
+</div></section>
+
+<section class="towns"><div class="wrap">
+<h2>Serving Morris County</h2>
+<p class="lead">Based in Randolph, with regular work in these towns and the rest of Morris County.</p>
+<ul class="town-list">
+<li class="home">Randolph</li><li>Mendham</li><li>Chester</li><li>Long Valley</li><li>Morristown</li><li>Morris Township</li><li>Morris Plains</li><li>Madison</li><li>Chatham</li><li>Summit</li><li>Short Hills</li><li>East Hanover</li><li>Florham Park</li><li>Parsippany</li><li>Fairfield</li><li>Roxbury</li>
+</ul>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+<div><h2>Request a consultation</h2><p class="lead">Tell us about the tree and what you're seeing. We'll call you back to set up a visit.</p>
+<p class="contact"><span class="k">Office</span><a href="tel:+19733619390">(973) 361-9390</a>
+<span class="k">Emergency</span><a href="tel:+18627810885">(862) 781-0885</a>
+<span class="k">Hours</span>Mon–Fri 8 AM – 5 PM · Sat &amp; Sun 8 AM – 3 PM
+<span class="k">Based in</span>Randolph, NJ</p></div>
+<form id="form" novalidate>
+<label>Name<input name="name" autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Town<input name="town" autocomplete="address-level2" placeholder="e.g. Randolph"></label>
+<label>What do you need?<select id="need" name="need">
+<option value="remove">Tree removal</option><option value="prune">Pruning</option><option value="cable">Cabling &amp; bracing</option><option value="pest">Pest &amp; disease diagnosis</option><option value="cavity">Cavity work</option><option value="consult">Consulting / expert witness</option><option value="storm">Storm damage / emergency</option>
+</select></label>
+<label>About the tree<textarea name="details" placeholder="Type of tree, where it is, what you've noticed…"></textarea></label>
+<button class="btn dark" type="submit">Send my request</button>
+<p class="form-note" id="formnote" aria-live="polite">Demo only - this form doesn't send.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Absolute Tree Service, Inc</b> · Randolph, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+19733619390">Call</a><a class="btn dark" href="#quote">Consultation</a></div>
+<script>
+const info={
+ prune:["Pruning","Dead or crossing branches up top can drop without warning. Proper pruning removes them and improves the tree's structure and health."],
+ pest:["Pest & disease diagnosis","Spotting, early leaf drop or a thinning crown can point to pests or disease. Get a diagnosis and clear recommendations."],
+ cable:["Cabling & bracing","A split or weak fork doesn't always mean removal. Cabling and bracing can support the tree and reduce the risk of failure."],
+ cavity:["Cavity work","A hollow in the trunk needs an arborist's look. Cavity work with expanding foam may be an option, depending on the tree."],
+ storm:["Storm damage & emergencies","Limb down or hanging after a storm? Call the emergency line at (862) 781-0885."],
+ remove:["Tree removal","If a tree is dead, leaning toward the house or past saving, it can be taken down safely."]
+};
+const ans=document.getElementById('answer'),need=document.getElementById('need');
+function pick(k){
+ document.querySelectorAll('[data-k]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.k===k));
+ const [t,d]=info[k];
+ ans.innerHTML='<h3></h3><p></p><a class="btn solid" href="#quote">Ask about this</a>';
+ ans.querySelector('h3').textContent=t;ans.querySelector('p').textContent=d;
+ need.value=k;
+}
+document.querySelectorAll('.sym').forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k)));
+document.querySelectorAll('.hot').forEach(g=>{
+ g.addEventListener('click',()=>pick(g.dataset.k));
+ g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g.dataset.k)}});
+});
+document.getElementById('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.getElementById('formnote').textContent='Demo only - this form doesn\'t send. On the live site, your request would go straight to Absolute Tree Service.';
+});
+</script>
+</body></html>

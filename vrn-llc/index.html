@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>VRN LLC — Power Washing in Linden, NJ — Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#1e2a35;--slate2:#2c3b48;--teal:#0fb5ae;--aqua:#7ff0e6;--mist:#eef7f7;--white:#fff;--muted:#5a6873;--grime:#8a7d5c}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--slate);background:var(--white);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Archivo Black',system-ui,sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--slate);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar a:focus-visible{outline-color:var(--aqua)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1140px;margin:0 auto;gap:12px}
+.brand{font-family:'Archivo Black';font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--teal);display:inline-block}
+.brand small{font-family:Inter;font-weight:600;font-size:13px;color:var(--muted);letter-spacing:.02em}
+.call{background:var(--slate);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--mist);padding:46px 0 72px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#087a75;margin-bottom:16px}
+.hero h1{font-size:clamp(44px,7.4vw,96px);max-width:10ch}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p.sub{font-size:19px;max-width:500px;margin:20px 0 28px;color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--teal);color:var(--slate)}
+.btn.dark{background:var(--slate);color:#fff}
+.btn.line{border:2px solid var(--slate);color:var(--slate);background:transparent}
+.rating{margin-top:26px;font-weight:600;font-size:15px}
+.rating b{color:#e8a500;letter-spacing:2px;font-size:17px}
+/* BEFORE / AFTER */
+.ba{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:6/5;box-shadow:0 30px 60px -30px rgba(30,42,53,.55);background:#cfe9ee;touch-action:pan-y;user-select:none}
+.ba svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ba .dirty{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:4px;margin-left:-2px;background:#fff;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6' fill='none' stroke='%231e2a35' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/26px no-repeat;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba:has(input:focus-visible){outline:3px solid var(--teal);outline-offset:4px}
+.tag{position:absolute;top:14px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
+.tag.a{left:14px;background:var(--teal);color:var(--slate)}.tag.b{right:14px;background:rgba(30,42,53,.82);color:#fff}
+.ba-note{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
+.ba.intro .dirty{animation:sweep 2.2s cubic-bezier(.6,0,.2,1) .4s both}
+.ba.intro .handle{animation:sweepH 2.2s cubic-bezier(.6,0,.2,1) .4s both}
+@keyframes sweep{0%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 50%)}}
+@keyframes sweepH{0%{left:0}100%{left:50%}}
+@media (prefers-reduced-motion:reduce){.ba.intro .dirty,.ba.intro .handle{animation:none}html{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(34px,5vw,58px);max-width:15ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.svc div{padding:24px 0;border-top:2px solid var(--slate)}
+.svc span{font-family:'Archivo Black';color:var(--teal);font-size:15px}
+.svc h3{font-size:24px;margin:6px 0 8px}.svc p{color:var(--muted);font-size:16px}
+/* AREAS */
+.areas{background:var(--slate);color:#fff}
+.areas h2{color:#fff}.areas .lead{color:rgba(255,255,255,.75)}
+.towns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;list-style:none}
+.towns li{font-family:'Archivo Black';font-size:clamp(22px,3vw,34px);padding:10px 22px;border:2px solid rgba(127,240,230,.45);border-radius:999px}
+.towns li:first-child{background:var(--teal);border-color:var(--teal);color:var(--slate)}
+.hours{margin-top:30px;color:rgba(255,255,255,.75)}
+/* REVIEWS */
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.quotes blockquote{font-family:'Archivo Black';font-size:clamp(22px,2.6vw,30px);line-height:1.15;border-top:8px solid var(--teal);padding-top:20px}
+.quotes cite{display:block;font-family:Inter;font-size:15px;font-weight:500;font-style:normal;color:var(--muted);margin-top:12px}
+/* FORM */
+.quote{background:var(--mist)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{background:#fff;border-radius:20px;padding:28px;display:grid;gap:14px;box-shadow:0 30px 60px -34px rgba(30,42,53,.5)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:6px;padding:13px;border:1.5px solid #cdd7dc;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--slate)}
+textarea{min-height:96px}
+.form-note{font-size:14px;color:var(--muted)}
+.form-msg{font-weight:700;color:#087a75;min-height:1.4em}
+.contact{margin-top:24px;font-weight:600;line-height:1.9}.contact a{text-decoration:none;border-bottom:2px solid var(--teal)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){
+ .hero .grid,.quote .grid{grid-template-columns:1fr}.hero{padding:30px 0 56px}.hero .grid{gap:34px}
+ .svc,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}
+ .callbar a{flex:1}body{padding-bottom:76px}nav .call{display:none}
+}
+@media(min-width:861px) and (max-width:1040px){.svc{grid-template-columns:1fr 1fr}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for VRN LLC by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><i aria-hidden="true"></i><span>VRN LLC<br><small>Power Washing &amp; Exterior Services</small></span></a><a class="call" href="tel:+19084000531">(908) 400-0531</a></nav>
+
+<header class="hero"><div class="wrap grid">
+<div><span class="eyebrow">Linden, NJ · Homes &amp; businesses</span>
+<h1>Years of grime, <em>washed</em> away.</h1>
+<p class="sub">Soft washing for siding and roofs, pressure washing for driveways, patios and walkways, plus gutter, deck and storefront cleaning across Linden and nearby towns.</p>
+<div class="btns"><a class="btn dark" href="#quote">Get a free quote</a><a class="btn line" href="tel:+19084000531">Call (908) 400-0531</a></div>
+<p class="rating"><b aria-hidden="true">★★★★★</b> 4.9 from 35 reviews on Thumbtack</p></div>
+
+<div><div class="ba intro" id="ba" style="--pos:50%">
+<svg viewBox="0 0 600 500" aria-hidden="true" class="clean">
+ <rect width="600" height="500" fill="#cdeef2"/><circle cx="510" cy="80" r="42" fill="#fff6cf"/>
+ <polygon points="90,200 300,70 510,200" fill="#3d5566"/>
+ <rect x="110" y="196" width="380" height="184" fill="#f4f8f8"/>
+ <g stroke="#dfe8ea" stroke-width="2">
+  <line x1="110" y1="216" x2="490" y2="216"/><line x1="110" y1="236" x2="490" y2="236"/><line x1="110" y1="256" x2="490" y2="256"/><line x1="110" y1="276" x2="490" y2="276"/><line x1="110" y1="296" x2="490" y2="296"/><line x1="110" y1="316" x2="490" y2="316"/><line x1="110" y1="336" x2="490" y2="336"/><line x1="110" y1="356" x2="490" y2="356"/></g>
+ <rect x="100" y="190" width="400" height="10" fill="#e9eef0"/>
+ <rect x="150" y="232" width="78" height="66" fill="#8fd3e0" stroke="#fff" stroke-width="6"/><rect x="372" y="232" width="78" height="66" fill="#8fd3e0" stroke="#fff" stroke-width="6"/>
+ <rect x="268" y="270" width="64" height="110" fill="#0fb5ae"/><circle cx="320" cy="328" r="4" fill="#1e2a35"/>
+ <rect x="0" y="380" width="600" height="120" fill="#7bb27a"/>
+ <polygon points="268,380 332,380 380,500 220,500" fill="#e9ecec"/>
+ <g stroke="#d6dbdb" stroke-width="2"><line x1="258" y1="410" x2="342" y2="410"/><line x1="246" y1="440" x2="354" y2="440"/><line x1="234" y1="470" x2="366" y2="470"/></g>
+ <ellipse cx="160" cy="382" rx="46" ry="22" fill="#4f8d55"/><ellipse cx="440" cy="382" rx="46" ry="22" fill="#4f8d55"/>
+ <path d="M150 246l20-10M380 246l20-10" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</svg>
+<svg viewBox="0 0 600 500" aria-hidden="true" class="dirty">
+ <rect width="600" height="500" fill="#c4d3d2"/><circle cx="510" cy="80" r="42" fill="#efe6c2"/>
+ <polygon points="90,200 300,70 510,200" fill="#34403f"/>
+ <g fill="#1f2624" opacity=".55"><path d="M150 180 l6 -30 l6 30z"/><path d="M220 160 l5 -40 l5 40z"/><path d="M300 110 l6 -30 l6 30z"/><path d="M370 160 l5 -38 l5 38z"/><path d="M440 185 l6 -26 l6 26z"/></g>
+ <rect x="110" y="196" width="380" height="184" fill="#cfc8ad"/>
+ <g stroke="#b6ae90" stroke-width="2">
+  <line x1="110" y1="216" x2="490" y2="216"/><line x1="110" y1="236" x2="490" y2="236"/><line x1="110" y1="256" x2="490" y2="256"/><line x1="110" y1="276" x2="490" y2="276"/><line x1="110" y1="296" x2="490" y2="296"/><line x1="110" y1="316" x2="490" y2="316"/><line x1="110" y1="336" x2="490" y2="336"/><line x1="110" y1="356" x2="490" y2="356"/></g>
+ <g fill="#5d7a4a" opacity=".55"><ellipse cx="130" cy="350" rx="40" ry="26"/><ellipse cx="470" cy="340" rx="36" ry="30"/><ellipse cx="420" cy="215" rx="50" ry="14"/><ellipse cx="190" cy="212" rx="40" ry="12"/></g>
+ <g stroke="#6f6a55" stroke-width="3" opacity=".5"><line x1="160" y1="300" x2="162" y2="350"/><line x1="200" y1="300" x2="203" y2="360"/><line x1="392" y1="300" x2="390" y2="345"/><line x1="430" y1="300" x2="432" y2="370"/></g>
+ <rect x="100" y="190" width="400" height="10" fill="#9a957e"/>
+ <rect x="150" y="232" width="78" height="66" fill="#8a9a9a" stroke="#d8d2bb" stroke-width="6"/><rect x="372" y="232" width="78" height="66" fill="#8a9a9a" stroke="#d8d2bb" stroke-width="6"/>
+ <rect x="268" y="270" width="64" height="110" fill="#4f7170"/><circle cx="320" cy="328" r="4" fill="#1e2a35"/>
+ <rect x="0" y="380" width="600" height="120" fill="#7a9460"/>
+ <polygon points="268,380 332,380 380,500 220,500" fill="#9a9384"/>
+ <g fill="#4b463b" opacity=".5"><ellipse cx="290" cy="420" rx="28" ry="9"/><ellipse cx="322" cy="462" rx="36" ry="11"/><ellipse cx="262" cy="478" rx="18" ry="6"/></g>
+ <g stroke="#6b6a4f" stroke-width="3"><line x1="258" y1="410" x2="342" y2="410"/><line x1="246" y1="440" x2="354" y2="440"/><line x1="234" y1="470" x2="366" y2="470"/></g>
+ <ellipse cx="160" cy="382" rx="46" ry="22" fill="#56703f"/><ellipse cx="440" cy="382" rx="46" ry="22" fill="#56703f"/>
+</svg>
+<span class="tag a">After</span><span class="tag b">Before</span>
+<div class="handle"></div>
+<input type="range" min="0" max="100" value="50" id="baRange" aria-label="Before and after comparison. Move left to see more of the dirty house, right to see more of the clean one.">
+</div>
+<p class="ba-note">Drag the slider to wash the house. This is an illustration, not a real job photo.</p></div>
+</div></header>
+
+<section id="services"><div class="wrap"><h2>Six ways we clean up the outside.</h2><p class="lead">For homes and commercial properties, from vinyl siding to parking lots.</p>
+<div class="svc">
+<div><span>01</span><h3>House washing</h3><p>Gentle soft washing that takes dirt, algae and mildew off vinyl, brick, stucco and siding.</p></div>
+<div><span>02</span><h3>Roof cleaning</h3><p>Non-pressure roof cleaning for black streaks, moss and lichen.</p></div>
+<div><span>03</span><h3>Surface cleaning</h3><p>High-powered pressure washing for concrete, pavers and asphalt, for driveways, walkways and patios.</p></div>
+<div><span>04</span><h3>Gutter cleaning</h3><p>Full debris removal, plus gutter whitening so they work and look better.</p></div>
+<div><span>05</span><h3>Deck &amp; fence cleaning</h3><p>Cleaning for wood and composite decks and fences, including prep before painting or staining.</p></div>
+<div><span>06</span><h3>Commercial washing</h3><p>Storefronts, sidewalks, signage and parking lots.</p></div>
+</div></div></section>
+
+<section class="areas"><div class="wrap"><h2>Based in Linden. Working nearby.</h2><p class="lead">The towns we serve most often. Not sure if you're in range? Just call and ask.</p>
+<ul class="towns"><li>Linden</li><li>Elizabeth</li><li>Rahway</li><li>Union</li><li>Woodbridge</li></ul>
+<p class="hours">Open Monday to Sunday, 8:00 am to 9:00 pm.</p></div></section>
+
+<section id="reviews"><div class="wrap"><h2>What customers say.</h2><p class="lead">Short excerpts from public reviews on Thumbtack. The live site could pull in your latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“I'm so impressed with the results.”<cite>Muna K., Thumbtack review</cite></blockquote>
+<blockquote>“The contractor was professional, arrived on time, and completed the work as promised.”<cite>Felicia H., Thumbtack review</cite></blockquote>
+<blockquote>“The price was great too!”<cite>Lisa S., Thumbtack review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free quote.</h2><p class="lead">Tell us what needs cleaning and where. We'll get back to you with a quote.</p>
+<p class="contact">Phone: <a href="tel:+19084000531">(908) 400-0531</a><br>Email: <a href="mailto:vrnexteriors@gmail.com">vrnexteriors@gmail.com</a><br>Linden, NJ</p></div>
+<form id="qform" novalidate>
+<label>Name<input name="name" autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Town<select name="town"><option>Linden</option><option>Elizabeth</option><option>Rahway</option><option>Union</option><option>Woodbridge</option><option>Somewhere else</option></select></label>
+<label>What needs cleaning?<select name="svc"><option>House washing</option><option>Roof cleaning</option><option>Driveway, patio or walkway</option><option>Gutter cleaning</option><option>Deck or fence</option><option>Commercial property</option><option>Something else</option></select></label>
+<label>Details<textarea name="details" placeholder="Size of the house, surfaces, timing..."></textarea></label>
+<button class="btn dark" type="submit">Request my quote</button>
+<p class="form-note">Demo only - this form doesn't send.</p>
+<p class="form-msg" role="status" aria-live="polite"></p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>VRN LLC</b> Power Washing &amp; Exterior Services · Linden, NJ · <a href="tel:+19084000531">(908) 400-0531</a></span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn dark" href="tel:+19084000531">Call</a><a class="btn solid" href="#quote">Free quote</a></div>
+<script>
+(function(){
+ var ba=document.getElementById('ba'),r=document.getElementById('baRange');
+ function set(v){ba.classList.remove('intro');ba.style.setProperty('--pos',v+'%');}
+ r.addEventListener('input',function(){set(r.value)});
+ r.addEventListener('pointerdown',function(){ba.classList.remove('intro')});
+ document.getElementById('qform').addEventListener('submit',function(e){
+  e.preventDefault();
+  this.querySelector('.form-msg').textContent='Demo only - nothing was sent. On the live site, this would go straight to VRN LLC.';
+ });
+})();
+</script>
+</body></html>

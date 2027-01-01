@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PowerMac LLC, Clifton NJ Electrician (Concept Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#1b1d20;--coal2:#25282c;--coal3:#33373c;--volt:#ffd60a;--volt2:#ffe866;--paper:#f4f3ef;--ink:#1b1d20;--muted:#5d6166;--line:rgba(0,0,0,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--volt);outline-offset:3px;box-shadow:0 0 0 6px var(--coal)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+nav{background:var(--coal);color:#fff}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.brand{font-family:Oswald;font-weight:700;font-size:24px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.brand svg{width:22px;height:30px}
+.call{background:var(--volt);color:var(--coal);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:4px;font-size:15px}
+/* HERO: lights come on */
+.hero{position:relative;background:var(--coal);color:#fff;overflow:hidden;padding:72px 0 84px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 78% 30%,rgba(255,214,10,.28),transparent 60%);opacity:0;animation:glow 1.8s ease .5s forwards}
+.hero .grid{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.kicker{font-weight:700;color:var(--volt);letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.hero h1{font-size:clamp(52px,9vw,112px);margin:14px 0 20px;max-width:10ch}
+.hero h1 .lit{color:#4a4e54;animation:liton 1.8s steps(1,end) .5s forwards}
+.hero p.sub{font-size:19px;max-width:540px;color:rgba(255,255,255,.82)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:4px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.volt{background:var(--volt);color:var(--coal)}
+.btn.volt:hover{background:var(--volt2)}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.rating{margin-top:26px;font-weight:500;color:rgba(255,255,255,.85);font-size:15px}
+.rating b{color:var(--volt);letter-spacing:2px;margin-right:6px}
+.bulb{width:100%;max-width:340px;justify-self:center}
+.bulb .glass{fill:#3a3e44;animation:bulbon 1.8s steps(1,end) .5s forwards}
+.bulb .rays{opacity:0;animation:rays 1.8s steps(1,end) .5s forwards}
+.bulb .fil{stroke:#6b6f75;animation:filon 1.8s steps(1,end) .5s forwards}
+@keyframes liton{0%{color:#4a4e54}10%{color:var(--volt)}16%{color:#4a4e54}26%{color:var(--volt)}30%{color:#4a4e54}40%,100%{color:var(--volt)}}
+@keyframes bulbon{0%{fill:#3a3e44}10%{fill:var(--volt)}16%{fill:#3a3e44}26%{fill:var(--volt)}30%{fill:#3a3e44}40%,100%{fill:var(--volt)}}
+@keyframes filon{0%{stroke:#6b6f75}40%,100%{stroke:#fff8c4}}
+@keyframes rays{0%{opacity:0}40%,100%{opacity:1}}
+@keyframes glow{to{opacity:1}}
+/* sections */
+section{padding:88px 0}
+h2{font-size:clamp(38px,5.4vw,64px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:600px;margin-top:14px}
+/* PANEL */
+.panel-sec{background:var(--coal2);color:#fff}
+.panel-sec .lead{color:rgba(255,255,255,.72)}
+.panel-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;margin-top:44px;align-items:start}
+.box{background:#8d9197;border-radius:10px;padding:18px;box-shadow:inset 0 0 0 6px #a4a8ad,0 30px 60px -30px rgba(0,0,0,.6)}
+.box-in{background:#2b2e33;border-radius:6px;padding:18px 16px}
+.box-label{font-family:Oswald;color:#cfd2d6;font-size:13px;letter-spacing:.18em;text-align:center;margin-bottom:14px;text-transform:uppercase}
+.breakers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.brk{display:flex;align-items:center;gap:12px;width:100%;background:#15171a;border:2px solid #15171a;color:#e8e9eb;padding:10px 12px;border-radius:5px;cursor:pointer;font:inherit;font-size:14px;text-align:left;line-height:1.25;min-height:58px}
+.brk .sw{flex:none;width:18px;height:34px;border-radius:3px;background:#3a3e44;position:relative;transition:background .2s}
+.brk .sw::after{content:"";position:absolute;left:2px;right:2px;height:14px;top:2px;background:#c9ccd0;border-radius:2px;transition:top .2s}
+.brk[aria-pressed=true]{border-color:var(--volt)}
+.brk[aria-pressed=true] .sw{background:var(--volt)}
+.brk[aria-pressed=true] .sw::after{top:18px;background:#1b1d20}
+.brk:hover{border-color:#555a61}
+.readout{background:var(--coal);border:1px solid var(--coal3);border-radius:10px;padding:28px;min-height:100%}
+.readout .tag{display:inline-block;background:var(--volt);color:var(--coal);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:3px}
+.readout h3{font-size:clamp(30px,3.6vw,42px);margin:16px 0 12px;color:#fff}
+.readout p{color:rgba(255,255,255,.8)}
+.readout .btn{margin-top:22px}
+.readout .hint{font-size:14px;color:rgba(255,255,255,.55);margin-top:16px}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--coal)}
+.svc div{padding:24px 24px 26px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:24px;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:16px}
+.svc h3::before{content:"";display:inline-block;width:10px;height:10px;background:var(--volt);margin-right:10px;vertical-align:4px;box-shadow:0 0 0 2px var(--coal)}
+/* REVIEWS */
+.rev{background:var(--volt)}
+.rev .lead{color:#3c3a2a}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:Oswald;font-size:clamp(24px,2.6vw,32px);font-weight:500;line-height:1.15;text-transform:none;border-top:4px solid var(--coal);padding-top:18px}
+.quotes cite{display:block;font-family:'IBM Plex Sans';font-size:15px;font-weight:500;font-style:normal;color:#3c3a2a;margin-top:12px}
+/* AREA */
+.area .towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.area .towns span{border:2px solid var(--coal);padding:8px 14px;font-weight:700;border-radius:4px;font-size:15px}
+/* QUOTE */
+.quote{background:var(--coal);color:#fff}
+.quote .lead{color:rgba(255,255,255,.75)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.contact{margin-top:26px;font-size:18px;line-height:1.9}
+.contact a{text-decoration:none;color:var(--volt);font-weight:700}
+form{background:#fff;color:var(--ink);border-radius:8px;padding:28px;display:grid;gap:14px;border-top:6px solid var(--volt)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd0d2;border-radius:5px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{box-shadow:none;outline-offset:1px;outline-color:var(--coal)}
+textarea{min-height:96px}
+.formnote{font-size:13px;color:var(--muted)}
+.sent{font-weight:700;color:var(--coal);background:#fff6bf;border-left:4px solid var(--volt);padding:10px 12px;display:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}}
+@media(max-width:820px){
+ .hero{padding:48px 0 60px}.hero .grid,.panel-grid,.quote .grid{grid-template-columns:1fr}
+ .hero .grid{gap:18px}.bulb{max-width:96px;order:-1;justify-self:start}
+ section{padding:64px 0}.svc{grid-template-columns:1fr}.svc div{padding-right:0}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--coal);box-shadow:0 -6px 20px rgba(0,0,0,.25);z-index:30}
+ .callbar a{flex:1}.callbar .est{background:#fff;color:var(--coal)}
+ body{padding-bottom:76px}nav .call{display:none}
+}
+@media(max-width:380px){.breakers{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .hero::before{animation:none;opacity:1}
+ .hero h1 .lit{animation:none;color:var(--volt)}
+ .bulb .glass{animation:none;fill:var(--volt)}.bulb .fil{animation:none;stroke:#fff8c4}.bulb .rays{animation:none;opacity:1}
+ .brk .sw,.brk .sw::after{transition:none}
+}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for PowerMac LLC by <a href="https://curbsidesites.github.io/"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 22 30" aria-hidden="true"><path d="M13 0 0 17h8l-3 13L22 11h-9z" fill="#ffd60a"/></svg>PowerMac</a><a class="call" href="tel:+19738151000">(973) 815-1000</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap grid">
+<div><div class="kicker">Electrical contractor · Clifton, NJ</div>
+<h1>Power on. <span class="lit">Problem solved.</span></h1>
+<p class="sub">Repairs, panel upgrades, lighting and generator service for homes and businesses across Passaic, Essex and Bergen counties.</p>
+<div class="btns"><a class="btn volt" href="#quote">Request service</a><a class="btn ghost" href="tel:+19738151000">Call (973) 815-1000</a></div>
+<div class="rating"><b>★★★★★</b>4.9 from 39 reviews on HomeAdvisor</div></div>
+<svg class="bulb" viewBox="0 0 200 260" role="img" aria-label="Light bulb switching on">
+<g class="rays" stroke="#ffd60a" stroke-width="8" stroke-linecap="round"><line x1="100" y1="8" x2="100" y2="30"/><line x1="30" y1="38" x2="45" y2="53"/><line x1="170" y1="38" x2="155" y2="53"/><line x1="6" y1="105" x2="28" y2="105"/><line x1="194" y1="105" x2="172" y2="105"/></g>
+<path class="glass" d="M100 48c-34 0-60 26-60 58 0 22 11 36 22 48 8 9 12 17 12 27v9h52v-9c0-10 4-18 12-27 11-12 22-26 22-48 0-32-26-58-60-58z"/>
+<path class="fil" d="M84 188v-40l8-14 8 14 8-14 8 14v40" fill="none" stroke-width="5" stroke-linejoin="round"/>
+<rect x="72" y="194" width="56" height="12" rx="3" fill="#8d9197"/><rect x="74" y="210" width="52" height="12" rx="3" fill="#a4a8ad"/><rect x="78" y="226" width="44" height="12" rx="3" fill="#8d9197"/><path d="M88 242h24l-6 12h-12z" fill="#5d6166"/>
+</svg>
+</div></header>
+
+<section class="panel-sec" id="panel"><div class="wrap">
+<h2>What's going on at your place?</h2>
+<p class="lead">Flip the breaker that sounds like your problem. We'll point you to the right service and fill in your request.</p>
+<div class="panel-grid">
+<div class="box"><div class="box-in"><div class="box-label">Main panel</div>
+<div class="breakers" role="group" aria-label="Pick your problem">
+<button class="brk" aria-pressed="false" data-k="trip"><span class="sw"></span>Breaker keeps tripping</button>
+<button class="brk" aria-pressed="false" data-k="dead"><span class="sw"></span>Outlet or switch is dead</button>
+<button class="brk" aria-pressed="false" data-k="panel"><span class="sw"></span>Old panel, not enough power</button>
+<button class="brk" aria-pressed="false" data-k="gen"><span class="sw"></span>Generator won't start</button>
+<button class="brk" aria-pressed="false" data-k="light"><span class="sw"></span>Rooms feel too dark</button>
+<button class="brk" aria-pressed="false" data-k="out"><span class="sw"></span>Dark driveway or yard</button>
+<button class="brk" aria-pressed="false" data-k="fan"><span class="sw"></span>Want a ceiling fan</button>
+<button class="brk" aria-pressed="false" data-k="reno"><span class="sw"></span>Remodel or addition</button>
+</div></div></div>
+<div class="readout" aria-live="polite"><span class="tag" id="r-tag">Pick a breaker</span><h3 id="r-title">Start with the symptom</h3><p id="r-body">Every switch on this panel lines up with a service PowerMac already offers. Pick one and we'll show you what usually helps.</p><a class="btn volt" id="r-btn" href="#quote">Request service</a><p class="hint">Something sparking, smoking or smelling like it's burning? Call right away: <a href="tel:+19738151000" style="color:var(--volt)">(973) 815-1000</a>.</p></div>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<h2>Residential and commercial work</h2>
+<p class="lead">No job is too small or too big. Here's what PowerMac handles.</p>
+<div class="svc">
+<div><h3>Electrical repair</h3><p>Outlets, panels, wiring and circuit breakers, fixed properly.</p></div>
+<div><h3>Panel upgrades</h3><p>More capacity when an older home can't keep up with today's appliances.</p></div>
+<div><h3>Generator service</h3><p>Repair and maintenance so your backup power is ready when you need it.</p></div>
+<div><h3>Lighting upgrades</h3><p>New fixtures and brighter, more efficient lighting inside.</p></div>
+<div><h3>Outdoor &amp; motion lighting</h3><p>Security and outdoor lighting for driveways, yards and entries.</p></div>
+<div><h3>Surge protection</h3><p>Protect electronics and appliances from power spikes.</p></div>
+<div><h3>Ceiling fans</h3><p>New fan installations and replacements.</p></div>
+<div><h3>Home automation</h3><p>TV and home network wiring and smart-home setups.</p></div>
+<div><h3>Remodels &amp; new construction</h3><p>Electrical work for additions, renovations and new builds.</p></div>
+</div></div></section>
+
+<section class="rev"><div class="wrap">
+<h2>What customers say</h2>
+<p class="lead">Short excerpts from public HomeAdvisor reviews. The live site would show your latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“The best electricians - bar none - and also the nicest people to deal with.”<cite>Kathleen G., HomeAdvisor</cite></blockquote>
+<blockquote>“Great company very polite. Will use again.”<cite>Chris W., HomeAdvisor</cite></blockquote>
+<blockquote>“Totally reliable”<cite>Mark L., HomeAdvisor</cite></blockquote>
+</div></div></section>
+
+<section class="area"><div class="wrap">
+<h2>Based in Clifton</h2>
+<p class="lead">Serving homes and businesses across three North Jersey counties.</p>
+<div class="towns"><span>Clifton</span><span>Passaic County</span><span>Essex County</span><span>Bergen County</span></div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap grid">
+<div><h2>Request service</h2><p class="lead">Tell us what's going on. We'll call you back to talk it through and set up a visit.</p>
+<p class="contact"><a href="tel:+19738151000">(973) 815-1000</a><br><a href="mailto:powermacllc@gmail.com">powermacllc@gmail.com</a><br>838 Broad Street, Clifton, NJ 07013</p></div>
+<form id="f" novalidate>
+<label>Name<input name="name" autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Town<input name="town" autocomplete="address-level2" placeholder="Clifton"></label>
+<label>What do you need?<select id="svc-select" name="service">
+<option>Electrical repair</option><option>Panel upgrade</option><option>Generator repair &amp; maintenance</option><option>Lighting upgrade</option><option>Outdoor &amp; motion lighting</option><option>Surge protection</option><option>Ceiling fan installation</option><option>Home automation</option><option>Remodel or new construction</option><option>Something else</option></select></label>
+<label>Details<textarea id="details" name="details" placeholder="What's happening, where in the house, how long it's been going on…"></textarea></label>
+<button class="btn volt" type="submit">Send my request</button>
+<p class="sent" id="sent" role="status">Demo only - this form doesn't send. On the live site, this request would go straight to PowerMac.</p>
+<p class="formnote">Demo only - this form doesn't send.</p>
+</form>
+</div></section>
+
+<footer><div class="wrap"><span><b>PowerMac LLC</b> · Clifton, NJ · <a href="tel:+19738151000">(973) 815-1000</a></span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn volt" href="tel:+19738151000">Call</a><a class="btn est" href="#quote">Request service</a></div>
+<script>
+const M={
+ trip:["Electrical repair","Breakers that keep tripping","A breaker that won't stay on is telling you something. PowerMac tracks down the overloaded circuit or bad wiring behind it and repairs it.","Electrical repair","My breaker keeps tripping."],
+ dead:["Electrical repair","Dead outlets and switches","Outlets, switches, wiring and breakers: PowerMac repairs all of it, in homes and in commercial spaces.","Electrical repair","An outlet or switch stopped working."],
+ panel:["Panel upgrades","Out of capacity","If your older home can't handle today's appliances, a panel upgrade gives it room to grow.","Panel upgrade","I think my panel needs an upgrade."],
+ gen:["Generator service","Backup power that actually starts","PowerMac repairs and maintains generators so they're ready before the next outage, not after.","Generator repair & maintenance","My generator needs service."],
+ light:["Lighting upgrades","Brighter rooms","New fixtures and lighting upgrades to make the rooms you use every day easier to live in.","Lighting upgrade","I'd like better lighting in some rooms."],
+ out:["Outdoor & motion lighting","Light the way home","Security, motion and outdoor lighting for driveways, yards and entries.","Outdoor & motion lighting","I need outdoor or motion lighting."],
+ fan:["Ceiling fans","Fan installation","PowerMac installs new ceiling fans and swaps out old ones.","Ceiling fan installation","I want a ceiling fan installed."],
+ reno:["Remodels & new construction","Building or renovating?","Electrical work for additions, remodels and new construction, residential or commercial.","Remodel or new construction","I'm planning a remodel or addition."]
+};
+let pick=null;
+document.querySelectorAll('.brk').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.brk').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const m=M[b.dataset.k];pick=m;
+ document.getElementById('r-tag').textContent=m[0];
+ document.getElementById('r-title').textContent=m[1];
+ document.getElementById('r-body').textContent=m[2];
+ document.getElementById('r-btn').textContent='Request '+m[0].toLowerCase();
+ if(window.innerWidth<=820){const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;document.querySelector('.readout').scrollIntoView({behavior:rm?'auto':'smooth',block:'center'});}
+}));
+document.getElementById('r-btn').addEventListener('click',()=>{
+ if(!pick)return;
+ const s=document.getElementById('svc-select');
+ [...s.options].forEach(o=>{if(o.text===pick[3])s.value=o.value});
+ const d=document.getElementById('details');if(!d.value)d.value=pick[4]+' ';
+});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').style.display='block';});
+</script>
+</body></html>

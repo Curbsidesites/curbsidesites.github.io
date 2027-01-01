@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A&amp;K Artistic Masonry, Garfield NJ — Concept Preview</title>
+<meta name="description" content="Concept preview for A&amp;K Artistic Masonry: steps, walkways, driveways, patios and retaining walls in Garfield and Bergen County, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--brick:#9c3a2b;--brick-d:#6b2318;--stone:#8b837a;--stone-l:#d9d3cb;--paper:#f6f3ef;--ink:#2a2320;--muted:#615953;--gold:#f0b94a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Roboto Slab',Georgia,serif;line-height:1.05;letter-spacing:-.015em}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto;gap:12px}
+.brand{font-family:'Roboto Slab';font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:26px;height:18px;border-radius:2px;background:var(--brick);box-shadow:inset 0 -4px 0 var(--brick-d)}
+.call{background:var(--brick);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;font-size:15px;white-space:nowrap}
+/* HERO: quiet brick course texture */
+.hero{position:relative;background:var(--brick-d);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.22;background:
+ repeating-linear-gradient(0deg,transparent 0 28px,rgba(0,0,0,.55) 28px 31px),
+ repeating-linear-gradient(90deg,transparent 0 86px,rgba(0,0,0,.55) 86px 89px);
+ -webkit-mask-image:linear-gradient(100deg,transparent 35%,#000 85%);mask-image:linear-gradient(100deg,transparent 35%,#000 85%)}
+.hero .content{position:relative;padding:76px 22px 84px;max-width:1120px;margin:0 auto}
+.hero h1{font-size:clamp(44px,8.4vw,104px);font-weight:800;max-width:12ch}
+.hero p{font-size:20px;max-width:540px;margin:20px 0 28px;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:8px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:30px;font-weight:700}
+.rating span{color:var(--gold);letter-spacing:2px;margin-right:6px}
+section{padding:88px 0}
+h2{font-size:clamp(32px,5vw,54px);font-weight:800;max-width:17ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SIGNATURE: lay-a-walkway pattern picker */
+.lay{background:var(--ink);color:#fff}
+.lay h2{color:#fff}.lay .lead{color:rgba(255,255,255,.75)}
+.lay-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center;margin-top:40px}
+.scene{width:100%;height:auto;border-radius:14px;display:block;background:#4f6b3f}
+.controls fieldset{border:0;margin-bottom:22px}
+.controls legend{font-family:'Roboto Slab';font-weight:700;font-size:18px;margin-bottom:10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.14);color:#fff;padding:10px 12px;border-radius:10px;cursor:pointer;font:inherit;font-size:15px;text-align:left;min-height:48px}
+.opt[aria-pressed=true]{border-color:var(--gold);background:rgba(240,185,74,.12)}
+.opt svg,.opt i{flex:none;width:28px;height:28px;border-radius:5px}
+.note{font-size:14px;color:rgba(255,255,255,.62);margin-top:6px}
+#pavers rect{transform-box:fill-box;transform-origin:center}
+.laying #pavers rect{animation:drop .45s cubic-bezier(.2,.8,.3,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(-10px) scale(.9)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.laying #pavers rect{animation:none}html{scroll-behavior:auto}}
+/* SERVICES */
+.svc{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svc div{display:grid;grid-template-columns:38px 1fr;gap:16px;padding:22px 0;border-top:1px solid rgba(0,0,0,.12)}
+.svc .b{width:38px;height:24px;margin-top:6px;border-radius:2px;background:var(--brick);box-shadow:inset 0 -5px 0 var(--brick-d)}
+.svc div:nth-child(3n+2) .b{background:var(--stone);box-shadow:inset 0 -5px 0 #6c655d}
+.svc div:nth-child(3n) .b{background:#b5553f;box-shadow:inset 0 -5px 0 #803526}
+.svc h3{font-size:21px;margin-bottom:4px}.svc p{color:var(--muted);font-size:16px}
+.also{margin-top:28px;color:var(--muted);font-size:16px}
+/* REVIEWS */
+.rev{background:var(--stone-l)}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:'Roboto Slab';font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.2;border-top:8px solid var(--brick);padding-top:18px}
+.quotes cite{display:block;font-family:'Source Sans 3';font-size:15px;font-weight:600;font-style:normal;color:var(--muted);margin-top:12px}
+/* QUOTE FORM */
+.quote{background:var(--brick)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote h2{color:#fff}.quote .lead{color:#fff;opacity:.88}
+form{background:#fff;border-radius:14px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfc8c0;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.formnote{font-size:14px;color:var(--muted)}
+.formnote.done{color:var(--brick-d);font-weight:700}
+.contact{margin-top:24px;color:#fff;font-weight:600;line-height:1.9}.contact a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:860px){.svc,.lay-grid,.quote .grid,.quotes{grid-template-columns:1fr}section{padding:64px 0}
+.hero .content{padding:56px 22px 64px}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1}body{padding-bottom:76px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for A&amp;K Artistic Masonry by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#"><i aria-hidden="true"></i>A&amp;K Artistic Masonry</a><a class="call" href="tel:+18622648871">(862) 264-8871</a></nav>
+
+<header class="hero"><div class="content">
+<h1>Steps, walks and drives, laid right.</h1>
+<p>Masonry and paving from Garfield, NJ, for homes across Bergen County. Front steps, walkways, driveways, patios and retaining walls.</p>
+<div class="btns"><a class="btn solid" href="#quote">Get a free quote</a><a class="btn line" href="tel:+18622648871">Call (862) 264-8871</a></div>
+<div class="rating"><span aria-hidden="true">★★★★★</span>4.8 stars from 145 Google reviews</div>
+</div></header>
+
+<section class="lay" id="lay"><div class="wrap">
+<h2>Lay your walkway</h2>
+<p class="lead">Pick a pattern and a material, and watch the pavers go down from the front steps to the sidewalk. It's a quick way to picture the finished job before the estimate.</p>
+<div class="lay-grid">
+<svg class="scene" id="scene" viewBox="0 0 600 420" role="img" aria-labelledby="sceneTitle">
+<title id="sceneTitle">Top-down view of a front walkway. Current pattern: running bond, red clay brick.</title>
+<defs><clipPath id="walk"><rect x="210" y="96" width="180" height="290"/></clipPath>
+<pattern id="grass" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#5a7747"/><path d="M3 10l2-5M9 12l1-6" stroke="#4a6639" stroke-width="1.6"/></pattern></defs>
+<rect width="600" height="420" fill="url(#grass)"/>
+<!-- house + steps -->
+<rect x="0" y="0" width="600" height="58" fill="#cfc7bd"/><rect x="0" y="54" width="600" height="6" fill="#a79d92"/>
+<rect x="260" y="6" width="80" height="50" fill="#6b2318"/><rect x="266" y="12" width="68" height="44" fill="#3a2c27"/>
+<g id="steps"><rect x="200" y="60" width="200" height="12" fill="#a8412f"/><rect x="200" y="72" width="200" height="12" fill="#933727"/><rect x="200" y="84" width="200" height="12" fill="#7e2e20"/>
+<path d="M200 72h200M200 84h200" stroke="#5e2015" stroke-width="1.5"/></g>
+<!-- sidewalk -->
+<rect x="0" y="386" width="600" height="34" fill="#bdb6ad"/><path d="M0 386h600M120 386v34M240 386v34M360 386v34M480 386v34" stroke="#9c948a" stroke-width="2"/>
+<rect x="210" y="96" width="180" height="290" fill="#5c534c"/>
+<g clip-path="url(#walk)"><g id="pavers"></g></g>
+<rect id="border" x="204" y="102" width="192" height="278" fill="none" stroke="#7d766f" stroke-width="12" opacity="0"/>
+<!-- shrubs -->
+<circle cx="150" cy="110" r="30" fill="#3f5a31"/><circle cx="450" cy="112" r="28" fill="#3f5a31"/><circle cx="120" cy="150" r="18" fill="#466537"/><circle cx="480" cy="152" r="18" fill="#466537"/>
+</svg>
+<div class="controls">
+<fieldset><legend>Pattern</legend><div class="opts" id="pat">
+<button class="opt" type="button" data-v="running" aria-pressed="true"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" fill="#9c3a2b"/><path d="M0 7h28M0 14h28M0 21h28M14 0v7M7 7v7M21 7v7M14 14v7M7 21v7M21 21v7" stroke="#f6f3ef" stroke-width="1.5"/></svg>Running bond</button>
+<button class="opt" type="button" data-v="herring" aria-pressed="false"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" fill="#9c3a2b"/><path d="M0 7h7v7h7v7h7v7M7 0v7M14 7v7M21 14v7M0 14h7v7h7v7M14 0h7v7h7" stroke="#f6f3ef" stroke-width="1.5" fill="none"/></svg>Herringbone</button>
+<button class="opt" type="button" data-v="basket" aria-pressed="false"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" fill="#9c3a2b"/><path d="M0 7h14M0 14h28M14 21h14M14 0v28M21 0v14M7 14v14" stroke="#f6f3ef" stroke-width="1.5"/></svg>Basketweave</button>
+<button class="opt" type="button" data-v="stack" aria-pressed="false"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" fill="#9c3a2b"/><path d="M0 7h28M0 14h28M0 21h28M14 0v28" stroke="#f6f3ef" stroke-width="1.5"/></svg>Stack bond</button>
+</div></fieldset>
+<fieldset><legend>Material</legend><div class="opts" id="mat">
+<button class="opt" type="button" data-v="clay" aria-pressed="true"><i style="background:linear-gradient(135deg,#a8412f,#7e2e20)"></i>Red clay brick</button>
+<button class="opt" type="button" data-v="gray" aria-pressed="false"><i style="background:linear-gradient(135deg,#a39b92,#6f6860)"></i>Gray paver</button>
+<button class="opt" type="button" data-v="tumble" aria-pressed="false"><i style="background:linear-gradient(135deg,#b88a6a,#8b837a 55%,#9c3a2b)"></i>Tumbled blend</button>
+<button class="opt" type="button" data-v="border" aria-pressed="false"><i style="background:repeating-linear-gradient(90deg,#7d766f 0 8px,#5f5952 8px 10px)"></i>Add block border</button>
+</div></fieldset>
+<p class="note">Just a sketch. Real colors, sizes and layouts get settled on site.</p>
+</div></div></div></section>
+
+<section><div class="wrap"><h2>Masonry and paving for the whole property</h2>
+<p class="lead">From a crumbling front stoop to a new paver driveway, it's one call for the whole job.</p>
+<div class="svc">
+<div><span class="b"></span><span><h3>Steps &amp; porches</h3><p>Repair or full rebuild of front steps and porches, concrete or brick.</p></span></div>
+<div><span class="b"></span><span><h3>Walkways</h3><p>New walkways in pavers, brick or concrete, laid to the pattern you pick.</p></span></div>
+<div><span class="b"></span><span><h3>Driveways</h3><p>Driveway paving and replacement, including Belgian block edging.</p></span></div>
+<div><span class="b"></span><span><h3>Patios</h3><p>New patios, plus patio repair and remodeling.</p></span></div>
+<div><span class="b"></span><span><h3>Retaining walls</h3><p>Walls that hold back the slope and clean up the yard.</p></span></div>
+<div><span class="b"></span><span><h3>Drainage &amp; waterproofing</h3><p>Drainage solutions, basement waterproofing and foundation repair.</p></span></div>
+<div><span class="b"></span><span><h3>Outdoor kitchens &amp; fire pits</h3><p>Outdoor kitchens, fireplaces and fire pits in stone and brick.</p></span></div>
+<div><span class="b"></span><span><h3>Chimneys &amp; fireplaces</h3><p>Chimney masonry and fireplace repair.</p></span></div>
+</div>
+<p class="also">Also available: roofing, siding, gutters, windows and front door installation.</p>
+</div></section>
+
+<section class="rev"><div class="wrap"><h2>4.8 stars from 145 Google reviews</h2>
+<p class="lead">Short excerpts from public Google reviews. The live site would show your newest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“The entire build is rock-solid.”<cite>Frank M., Google review</cite></blockquote>
+<blockquote>“His pricing was fair and he is easy to work with.”<cite>Mark F., Google review</cite></blockquote>
+<blockquote>“Professional, precise and easy to communicate with!”<cite>Nita S., Google review</cite></blockquote>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Get a free quote</h2><p class="lead">Tell us what you need done. We'll call you back to set up a time to look at the job.</p>
+<p class="contact">Phone: <a href="tel:+18622648871">(862) 264-8871</a><br>Email: <a href="mailto:akmasonry12@gmail.com">akmasonry12@gmail.com</a><br>Based in Garfield, NJ · Serving Bergen County</p></div>
+<form id="qform" novalidate>
+<label>Name<input name="name" autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Town<input name="town" autocomplete="address-level2" placeholder="e.g. Garfield"></label>
+<label>Project<select name="project"><option>Steps or porch</option><option>Walkway</option><option>Driveway</option><option>Patio</option><option>Retaining wall</option><option>Drainage or waterproofing</option><option>Outdoor kitchen or fire pit</option><option>Chimney or fireplace</option><option>Something else</option></select></label>
+<label>Details<textarea name="details" placeholder="Size, condition, timing…"></textarea></label>
+<button class="btn solid" type="submit">Request my quote</button>
+<p class="formnote" id="fnote" role="status">Demo only - this form doesn't send.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>A&amp;K Artistic Masonry LLC</b> · Garfield, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+18622648871">Call</a><a class="btn" style="background:var(--brick);color:#fff" href="#quote">Free quote</a></div>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg',g=document.getElementById('pavers'),scene=document.getElementById('scene'),border=document.getElementById('border');
+var X0=210,Y0=96,W=180,H=290,U=14; /* U = half a brick */
+var state={pat:'running',mat:'clay',border:false};
+var mats={clay:['#a8412f','#9c3a2b','#b04a35','#8f3324','#a23d2d'],gray:['#a39b92','#968e85','#8b837a','#aca59c','#9a9289'],tumble:['#b88a6a','#8b837a','#9c3a2b','#a37459','#7f776f','#b0563f']};
+var names={running:'running bond',herring:'herringbone',basket:'basketweave',stack:'stack bond',clay:'red clay brick',gray:'gray paver',tumble:'tumbled blend'};
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function bricks(p){var out=[],r,c,k,m;
+ if(p==='running'){for(r=0;r*U<H+U;r++)for(c=-1;c*2*U<W+2*U;c++)out.push([c*2*U+(r%2?U:0),r*U,2*U,U]);}
+ else if(p==='stack'){for(r=0;r*U<H;r++)for(c=0;c*2*U<W;c++)out.push([c*2*U,r*U,2*U,U]);}
+ else if(p==='basket'){for(r=0;r*2*U<H+2*U;r++)for(c=0;c*2*U<W+2*U;c++){var x=c*2*U,y=r*2*U;if((r+c)%2){out.push([x,y,2*U,U]);out.push([x,y+U,2*U,U]);}else{out.push([x,y,U,2*U]);out.push([x+U,y,U,2*U]);}}}
+ else{for(m=-12;m<=20;m++)for(k=-4;k<=26;k++){var ox=m*4+k,oy=k;out.push([ox*U,oy*U,2*U,U]);out.push([ox*U,(oy+1)*U,U,2*U]);}
+  out=out.filter(function(b){return b[0]+b[2]>0&&b[0]<W&&b[1]+b[3]>0&&b[1]<H;});}
+ return out;}
+function draw(){
+ var list=bricks(state.pat),cols=mats[state.mat],seed=7;
+ while(g.firstChild)g.removeChild(g.firstChild);
+ scene.classList.remove('laying');void scene.getBoundingClientRect();
+ list.forEach(function(b,i){seed=(seed*9301+49297)%233280;var rc=document.createElementNS(NS,'rect');
+  rc.setAttribute('x',X0+b[0]+1);rc.setAttribute('y',Y0+b[1]+1);rc.setAttribute('width',b[2]-2);rc.setAttribute('height',b[3]-2);rc.setAttribute('rx',1.5);
+  rc.setAttribute('fill',cols[seed%cols.length]);
+  if(!reduce)rc.style.animationDelay=(b[1]/H*0.9+(b[0]/W)*0.12).toFixed(3)+'s';
+  g.appendChild(rc);});
+ if(!reduce)scene.classList.add('laying');
+ border.setAttribute('opacity',state.border?1:0);
+ document.getElementById('sceneTitle').textContent='Top-down view of a front walkway. Current pattern: '+names[state.pat]+', '+names[state.mat]+(state.border?', with a block border.':'.');
+}
+function wire(id,key){document.querySelectorAll('#'+id+' .opt').forEach(function(b){b.addEventListener('click',function(){
+ if(b.dataset.v==='border'){state.border=!state.border;b.setAttribute('aria-pressed',state.border);draw();return;}
+ state[key]=b.dataset.v;document.querySelectorAll('#'+id+' .opt').forEach(function(x){if(x.dataset.v!=='border')x.setAttribute('aria-pressed',x===b);});draw();});});}
+wire('pat','pat');wire('mat','mat');
+/* lay the first walkway when the section scrolls into view */
+if('IntersectionObserver' in window&&!reduce){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){draw();io.disconnect();}},{threshold:.35});io.observe(scene);draw();scene.classList.remove('laying');}else draw();
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('fnote');n.textContent='Demo only - this form doesn\'t send. On the live site, your request would go straight to A&K.';n.classList.add('done');});
+})();
+</script>
+</body></html>

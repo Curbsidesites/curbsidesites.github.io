@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Al's Service Center, Edison NJ | Concept Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gun:#22292e;--gun2:#2f383e;--steel:#4a555c;--red:#d7263d;--red2:#b01e31;--paper:#f3f4f5;--ink:#1a1f23;--muted:#5b656c;--line:rgba(0,0,0,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif;line-height:1.02;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid #ffb703;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.top{background:var(--gun);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Chakra Petch',system-ui,sans-serif;font-weight:700;font-size:21px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.brand b{color:var(--red)}
+.call{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px;white-space:nowrap}
+/* HERO */
+.hero{background:var(--gun);color:#fff;position:relative;overflow:hidden;padding:56px 0 76px}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 40px,transparent 40px 56px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
+.kicker{font-family:'Chakra Petch',system-ui,sans-serif;font-weight:600;color:#ff8a98;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+.hero h1{font-size:clamp(44px,8.4vw,100px);font-weight:700;margin-top:12px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p.sub{font-size:19px;max-width:520px;margin:18px 0 26px;color:rgba(255,255,255,.82)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red2)}
+.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+.rating{margin-top:26px;font-weight:600;color:#fff}.rating span{color:#ffc53d;letter-spacing:2px;margin-right:6px}
+/* gauge */
+.gauge{width:100%;max-width:360px;justify-self:center}
+.needle{transform-origin:150px 150px;transform:rotate(-120deg);animation:rev 1.8s cubic-bezier(.3,.1,.2,1) .3s forwards}
+@keyframes rev{55%{transform:rotate(95deg)}100%{transform:rotate(-20deg)}}
+@media (prefers-reduced-motion:reduce){.needle{animation:none;transform:rotate(-20deg)}html{scroll-behavior:auto}*{transition:none!important}}
+section{padding:84px 0}
+h2{font-size:clamp(32px,5vw,54px);font-weight:700;max-width:18ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* SYMPTOM PICKER */
+.noise{background:#fff}
+.picker{margin-top:38px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sym{font:inherit;font-weight:600;font-size:16px;text-align:left;background:var(--paper);border:2px solid transparent;border-radius:10px;padding:16px;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:112px}
+.sym svg{width:30px;height:30px;color:var(--steel)}
+.sym:hover{border-color:var(--steel)}
+.sym[aria-pressed=true]{background:var(--gun);color:#fff;border-color:var(--gun)}.sym[aria-pressed=true] svg{color:var(--red)}
+.result{margin-top:22px;background:var(--gun);color:#fff;border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border-left:8px solid var(--red)}
+.result h3{font-size:26px}.result p{color:rgba(255,255,255,.8);margin-top:6px;max-width:60ch}
+.result .tag{display:inline-block;font-family:'Chakra Petch',system-ui,sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#ff8a98}
+.small{font-size:14px;color:var(--muted);margin-top:14px}
+/* SERVICES */
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.svc div{padding:18px 0;border-top:1px solid var(--line)}
+.svc h3{font-size:19px;margin-bottom:4px}.svc p{color:var(--muted);font-size:16px}
+.makes{margin-top:30px;font-weight:600}
+/* REVIEWS */
+.rev{background:var(--gun2);color:#fff}.rev .lead{color:rgba(255,255,255,.72)}
+.quotes{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-family:'Chakra Petch',system-ui,sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.15;border-top:6px solid var(--red);padding-top:18px}
+.quotes cite{display:block;font-family:Barlow,system-ui,sans-serif;font-size:15px;font-weight:500;font-style:normal;color:rgba(255,255,255,.65);margin-top:10px}
+/* BOOK */
+.book .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.info{margin-top:24px;display:grid;gap:14px}
+.info div{border-top:1px solid var(--line);padding-top:12px}
+.info b{display:block;font-family:'Chakra Petch',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--muted)}
+.info a{font-weight:700;text-decoration:none}
+form{background:#fff;border-radius:14px;padding:28px;display:grid;gap:12px;box-shadow:0 30px 60px -34px rgba(0,0,0,.45);border-top:6px solid var(--red)}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfd4d7;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.formnote{font-size:14px;color:var(--muted)}
+.sent{font-weight:700;color:var(--red2)}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:900px){.picker{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}}
+@media(max-width:820px){.hero .wrap,.book .grid{grid-template-columns:1fr}.gauge{max-width:170px;order:-1;justify-self:start}section{padding:62px 0}.hero{padding:36px 0 62px}
+.result{grid-template-columns:1fr}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);z-index:30}.callbar a{flex:1}body{padding-bottom:74px}nav .call{display:none}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}.sym{min-height:96px;font-size:15px;padding:14px}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Al's Service Center by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<div class="top"><nav><a class="brand" href="#">Al's <b>Service</b> Center</a><a class="call" href="tel:+17329859646">(732) 985-9646</a></nav></div>
+
+<header class="hero"><div class="wrap">
+<div><div class="kicker">Complete auto repair · Edison, NJ</div>
+<h1>Fixed right. <em>Priced fair.</em></h1>
+<p class="sub">Brakes, tune-ups, transmissions, A/C, exhaust and engine work for domestic, European and foreign cars. Serving Edison since 1983 at Woodbridge Ave &amp; Old Post Road.</p>
+<div class="btns"><a class="btn red" href="#noise">What's that noise?</a><a class="btn line" href="tel:+17329859646">Call (732) 985-9646</a></div>
+<div class="rating"><span aria-hidden="true">★★★★★</span>4.7 stars from 56 Google reviews</div></div>
+<svg class="gauge" viewBox="0 0 300 300" aria-hidden="true">
+<circle cx="150" cy="150" r="138" fill="#1a2024" stroke="#3b464d" stroke-width="6"/>
+<path d="M60.9 240.1A126 126 0 1 1 239.1 240.1" fill="none" stroke="#3b464d" stroke-width="12" stroke-linecap="round"/>
+<path d="M207.3 38.1A126 126 0 0 1 239.1 240.1" fill="none" stroke="#d7263d" stroke-width="12" stroke-linecap="round"/>
+<g stroke="#cfd6da" stroke-width="3">
+<line x1="150" y1="40" x2="150" y2="58" transform="rotate(-120 150 150)"/><line x1="150" y1="40" x2="150" y2="58" transform="rotate(-80 150 150)"/><line x1="150" y1="40" x2="150" y2="58" transform="rotate(-40 150 150)"/><line x1="150" y1="40" x2="150" y2="58"/><line x1="150" y1="40" x2="150" y2="58" transform="rotate(40 150 150)"/><line x1="150" y1="40" x2="150" y2="58" transform="rotate(80 150 150)"/><line x1="150" y1="40" x2="150" y2="58" transform="rotate(120 150 150)"/></g>
+<text x="150" y="212" text-anchor="middle" fill="#9aa6ad" font-family="Chakra Petch, sans-serif" font-size="16" letter-spacing="3">RPM x1000</text>
+<g class="needle"><line x1="150" y1="150" x2="150" y2="52" stroke="#d7263d" stroke-width="6" stroke-linecap="round"/></g>
+<circle cx="150" cy="150" r="16" fill="#cfd6da"/><circle cx="150" cy="150" r="6" fill="#22292e"/>
+</svg>
+</div></header>
+
+<section class="noise" id="noise"><div class="wrap">
+<h2>What's your car telling you?</h2>
+<p class="lead">Pick the symptom that sounds most like yours. We'll point you to the right service and start your appointment request.</p>
+<div class="picker" role="group" aria-label="Choose a symptom">
+<button class="sym" type="button" aria-pressed="false" data-s="Brakes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>Squealing or grinding when I brake</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Check engine light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h3l2-2h5l2 2h2v3h2v4h-2v2H7l-3-3z"/></svg>Check engine light is on</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Batteries, starters & alternators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 7V5M17 7V5M8 13h3M14 13h3M15.5 11.5v3"/></svg>Clicks or won't start</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Radiators & cooling"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v11M9 6h3M9 10h3"/><circle cx="12" cy="17" r="3"/><path d="M4 21c2-1 3 1 5 0s3 1 5 0 3 1 5 0"/></svg>Running hot or overheating</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Mufflers & exhaust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="12" height="6" rx="3"/><path d="M15 12h4M19 9c1.5 1 1.5 5 0 6M21 7c2.5 2 2.5 8 0 10"/></svg>Loud rumble from underneath</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Struts, shocks & alignment"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M8 6h8v4H8zM9 10l6 2-6 2 6 2-6 2"/></svg>Clunks over bumps or pulls to one side</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Air conditioning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M4 7l16 10M20 7L4 17"/></svg>A/C is blowing warm</button>
+<button class="sym" type="button" aria-pressed="false" data-s="Transmission service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><path d="M6 8v8M12 8v8M18 8v4H6"/></svg>Slipping or rough shifting</button>
+</div>
+<div class="result" id="result" aria-live="polite">
+<div><span class="tag" id="r-tag">Start here</span><h3 id="r-title">Tap a symptom above</h3><p id="r-text">Not sure what it is? That's what diagnostics are for. Give the shop a call and describe what you're hearing.</p></div>
+<a class="btn red" id="r-btn" href="#book">Request an appointment</a>
+</div>
+<p class="small">This is a general guide, not a diagnosis. The shop will inspect the car before recommending any repair.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Everything under the hood</h2>
+<p class="lead">One shop for scheduled maintenance and the repairs nobody plans for.</p>
+<div class="svc">
+<div><h3>Oil changes &amp; tune-ups</h3><p>Scheduled maintenance to keep things running smoothly.</p></div>
+<div><h3>Brakes</h3><p>Pads, rotors and brake inspections.</p></div>
+<div><h3>Check engine light</h3><p>Electrical diagnostics to find the actual cause.</p></div>
+<div><h3>Transmission service</h3><p>Service and repair for shifting problems.</p></div>
+<div><h3>Engine repair</h3><p>Repair and replacement.</p></div>
+<div><h3>Exhaust &amp; mufflers</h3><p>Leaks, rattles and worn-out mufflers.</p></div>
+<div><h3>Suspension &amp; alignment</h3><p>Struts, shocks and wheel alignment.</p></div>
+<div><h3>Cooling &amp; A/C</h3><p>Radiators, belts, hoses and air conditioning.</p></div>
+<div><h3>Batteries &amp; tires</h3><p>Batteries, alternators, starters and tire service.</p></div>
+</div>
+<p class="makes">Domestic, European and foreign makes welcome.</p>
+</div></section>
+
+<section class="rev"><div class="wrap">
+<h2>Edison drivers keep coming back</h2>
+<p class="lead">Short excerpts from public Google reviews. The live site would pull in your latest reviews automatically.</p>
+<div class="quotes">
+<blockquote>“Excellent place. Fast and quality of work.”<cite>Igor B., Google review</cite></blockquote>
+<blockquote>“Always great service”<cite>Alex K., Google review</cite></blockquote>
+<blockquote>“SUPER AFFORDABLE!”<cite>Brittney J., Google review</cite></blockquote>
+</div></div></section>
+
+<section class="book" id="book"><div class="wrap grid">
+<div><h2>Request an appointment</h2><p class="lead">Tell us what's going on with the car and we'll call you back to set a time.</p>
+<div class="info">
+<div><b>Phone</b><a href="tel:+17329859646">(732) 985-9646</a></div>
+<div><b>Email</b><a href="mailto:aadamato1957@gmail.com">aadamato1957@gmail.com</a></div>
+<div><b>Shop</b>6 Old Post Road, Edison, NJ 08817<br>At Woodbridge Ave &amp; Old Post Road</div>
+<div><b>Hours</b>Sunday – Friday, 7 AM – 4 PM<br>Saturday: Closed</div>
+</div></div>
+<form id="f" novalidate>
+<label>Name<input autocomplete="name" name="n"></label>
+<label>Phone<input type="tel" autocomplete="tel" name="p"></label>
+<label>Vehicle<input name="v" placeholder="Year, make and model"></label>
+<label>Service<select id="svcsel"><option>Not sure yet / diagnostics</option><option>Oil change or tune-up</option><option>Brakes</option><option>Check engine light</option><option>Batteries, starters &amp; alternators</option><option>Radiators &amp; cooling</option><option>Mufflers &amp; exhaust</option><option>Struts, shocks &amp; alignment</option><option>Air conditioning</option><option>Transmission service</option><option>Tires</option></select></label>
+<label>What's happening?<textarea id="desc" placeholder="When does it happen? Any noises or warning lights?"></textarea></label>
+<button class="btn red" type="submit">Send request</button>
+<p class="formnote" id="fn">Demo only - this form doesn't send.</p>
+</form></div></section>
+
+<footer><div class="wrap"><span><b>Al's Service Center</b> · 6 Old Post Road, Edison, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn red" href="tel:+17329859646">Call</a><a class="btn" style="background:var(--gun);color:#fff" href="#book">Book service</a></div>
+<script>
+const info={
+"Brakes":["Brakes","Squeals usually mean worn pads. Grinding can mean metal on metal, so it's worth getting looked at soon."],
+"Check engine light":["Electrical diagnostics","A check engine light can mean anything from a loose gas cap to an engine problem. Diagnostics read the code and find the real cause."],
+"Batteries, starters & alternators":["Batteries & alternators","A click with no crank often points to the battery, starter or alternator. The shop can test the charging system."],
+"Radiators & cooling":["Radiators & cooling","Overheating can come from a radiator, hose or belt. Pull over and let it cool before driving further."],
+"Mufflers & exhaust":["Exhaust & mufflers","A deep rumble or rattle underneath is often an exhaust leak or a failing muffler."],
+"Struts, shocks & alignment":["Suspension & alignment","Clunks over bumps point to struts or shocks. Pulling to one side usually means it's time for an alignment."],
+"Air conditioning":["Air conditioning","Warm air can mean low refrigerant, a leak or a compressor issue. An A/C check finds out which."],
+"Transmission service":["Transmission service","Slipping, delayed or harsh shifts are signs the transmission needs attention."]};
+const opts={"Brakes":"Brakes","Check engine light":"Check engine light","Batteries, starters & alternators":"Batteries, starters & alternators","Radiators & cooling":"Radiators & cooling","Mufflers & exhaust":"Mufflers & exhaust","Struts, shocks & alignment":"Struts, shocks & alignment","Air conditioning":"Air conditioning","Transmission service":"Transmission service"};
+const btns=document.querySelectorAll('.sym');
+btns.forEach(b=>b.addEventListener('click',()=>{
+ btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const k=b.dataset.s,d=info[k];
+ document.getElementById('r-tag').textContent='Sounds like';
+ document.getElementById('r-title').textContent=d[0];
+ document.getElementById('r-text').textContent=d[1];
+ document.getElementById('r-btn').textContent='Book '+d[0].toLowerCase();
+ const sel=document.getElementById('svcsel');
+ [...sel.options].forEach(o=>{if(o.text===opts[k])sel.value=o.value});
+ document.getElementById('desc').value=b.textContent.trim()+'. ';
+}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn');n.textContent='Demo only - this form doesn\'t send. On the live site, this request would go straight to the shop.';n.className='formnote sent';});
+</script>
+</body></html>
