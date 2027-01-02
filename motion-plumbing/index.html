@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Motion Plumbing &amp; Heating — Concept Preview</title>
+<meta name="description" content="Plumbing, heating, air conditioning and backflow testing from Passaic, NJ. Concept preview.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0e2238;--deep:#081626;--copper:#d9793b;--ice:#e8f3fb;--muted:#5f6f7e}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--navy);background:#fbfcfd;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1;letter-spacing:-.025em;font-weight:700}
+a{color:inherit}:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Space Grotesk';font-weight:700;font-size:20px;text-decoration:none}.brand b{color:var(--copper)}
+.call{background:var(--copper);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:10px;font-size:15px}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.pipe{position:absolute;right:6%;top:0;width:min(34vw,320px);height:100%;opacity:.95}
+.drop{animation:drip 2.2s ease-in 0.6s infinite}
+@keyframes drip{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{transform:translateY(190px);opacity:1}100%{transform:translateY(210px);opacity:0}}
+.ripple{transform-origin:center;transform-box:fill-box;animation:rip 2.2s ease-out 0.6s infinite;opacity:0}
+@keyframes rip{0%,75%{transform:scale(.2);opacity:0}80%{opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.hero .content{position:relative;padding:80px 22px 90px;max-width:1120px;margin:0 auto}
+.hero h1{font-size:clamp(48px,9.5vw,118px);max-width:10ch}.hero h1 span{color:var(--copper)}
+.hero p{font-size:19px;max-width:520px;margin:20px 0 28px;color:#c9d6e3}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 24px;border-radius:10px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.c{background:var(--copper);color:#fff}.btn.line{border:2px solid #fff;color:#fff}
+.rating{margin-top:26px;font-weight:600}.rating span{color:#ffc53d;letter-spacing:2px}
+.badge{display:inline-block;margin-top:14px;background:rgba(255,255,255,.1);padding:6px 12px;border-radius:999px;font-size:14px}
+@media (prefers-reduced-motion:reduce){.drop,.ripple{animation:none}.ripple{opacity:0}*{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(34px,5.4vw,60px);max-width:16ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+.picker{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:40px;align-items:start}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:#fff;border:2px solid #dbe4ec;border-radius:14px;padding:16px 18px;font:inherit;font-size:18px;font-weight:600;color:var(--navy);cursor:pointer}
+.opt span{font-size:26px}.opt[aria-pressed=true]{border-color:var(--copper);background:#fff6ef}
+.answer{background:var(--ice);border-radius:18px;padding:30px;min-height:260px}
+.answer h3{font-size:30px;margin-bottom:10px}.answer p{color:#33475a;margin-bottom:18px}
+.svc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc div{border-top:4px solid var(--copper);padding-top:16px}.svc h3{font-size:22px;margin-bottom:6px}.svc p{color:var(--muted);font-size:16px}
+.band{background:var(--deep);color:#fff}.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.band .big{font-family:'Space Grotesk';font-weight:700;font-size:clamp(64px,12vw,140px);line-height:.9;color:var(--copper)}
+.towns{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}.towns span{background:#fff;border:1px solid #dbe4ec;border-radius:999px;padding:6px 14px;font-size:15px}
+.quote{background:var(--ice)}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:16px;padding:28px;display:grid;gap:12px;box-shadow:0 10px 30px rgba(14,34,56,.08)}
+label{font-size:14px;font-weight:600}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfdae4;border-radius:10px;font:inherit;font-size:16px}
+.contact{margin-top:22px;font-weight:500;line-height:1.9}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:820px){.picker,.svc,.quote .grid{grid-template-columns:1fr}section{padding:64px 0}.pipe{opacity:.25;right:-10%}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:var(--deep);box-shadow:0 -6px 20px rgba(0,0,0,.3);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Motion Plumbing &amp; Heating by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Motion <b>Plumbing</b> &amp; Heating</a><a class="call" href="tel:+19735639744">973-563-9744</a></nav>
+<header class="hero">
+<svg class="pipe" viewBox="0 0 200 400" aria-hidden="true"><rect x="70" y="0" width="60" height="90" fill="#8ea3b6"/><rect x="60" y="86" width="80" height="18" rx="4" fill="#b7c6d3"/><rect x="88" y="104" width="24" height="26" fill="#8ea3b6"/><circle class="drop" cx="100" cy="140" r="7" fill="#6cc3ff"/><ellipse class="ripple" cx="100" cy="345" rx="40" ry="8" fill="none" stroke="#6cc3ff" stroke-width="3"/></svg>
+<div class="content"><h1>No heat? Leak? <span>Call Moe.</span></h1><p>Residential, commercial and industrial plumbing, heating, air conditioning and fire protection, from Passaic, NJ.</p>
+<div class="btns"><a class="btn c" href="tel:+19735639744">Call 973-563-9744</a><a class="btn line" href="#help">What's wrong?</a></div>
+<div class="rating"><span>★★★★★</span> 5.0 stars on Google</div><span class="badge">24-hour emergency service</span></div></header>
+
+<section id="help"><div class="wrap"><h2>What's going on at your place?</h2><p class="lead">Tap what you're seeing and we'll point you to the fastest next step.</p>
+<div class="picker"><div class="opts" role="group" aria-label="Problem">
+<button class="opt" data-k="heat" aria-pressed="true"><span>🥶</span>No heat</button>
+<button class="opt" data-k="frozen" aria-pressed="false"><span>🧊</span>Frozen or burst pipe</button>
+<button class="opt" data-k="leak" aria-pressed="false"><span>💧</span>Leak or drip</button>
+<button class="opt" data-k="ac" aria-pressed="false"><span>❄️</span>AC not cooling</button>
+<button class="opt" data-k="backflow" aria-pressed="false"><span>📋</span>Backflow test due</button>
+</div><div class="answer" aria-live="polite"><h3 id="aT"></h3><p id="aP"></p><a class="btn c" id="aB" href="tel:+19735639744">Call now</a></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Services</h2>
+<div class="svc"><div><h3>Residential plumbing</h3><p>Repairs, leaks, fixtures and emergencies at home.</p></div><div><h3>Commercial &amp; industrial</h3><p>Plumbing for businesses and buildings.</p></div><div><h3>Heating</h3><p>Get the heat back on.</p></div><div><h3>Air conditioning</h3><p>Cooling service and repair.</p></div><div><h3>Fire protection</h3><p>Fire suppression systems.</p></div><div><h3>Backflow testing</h3><p>Backflow preventer testing.</p></div></div>
+<div class="towns" aria-label="Areas served"><span>Passaic</span><span>Clifton</span><span>Montclair</span><span>Jersey City</span><span>Newark</span><span>Bloomfield</span><span>Hackensack</span><span>Elmwood Park</span><span>+ Hudson, Essex, Union, Somerset, Morris &amp; Bergen</span></div></div></section>
+
+<section class="band"><div class="wrap"><div class="big">5.0★</div><div style="max-width:520px"><h2 style="font-size:clamp(28px,4vw,44px)">on Google</h2><p style="margin-top:10px;color:#c9d6e3">The live site would pull your Google reviews in right here, so people see them before they call.</p></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap grid"><div><h2>Book a visit</h2><p class="lead">Emergency? Call. Everything else, send the details.</p>
+<p class="contact">📞 <a href="tel:+19735639744">973-563-9744</a><br>✉️ <a href="mailto:moeplumbing123@gmail.com">moeplumbing123@gmail.com</a><br>📍 Passaic, NJ<br>🕗 Mon–Fri 8 AM – 8 PM · Sat 8 AM – 12 PM · Sun 10 AM – 12 PM</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Problem<select id="sel"><option>No heat</option><option>Frozen or burst pipe</option><option>Leak or drip</option><option>AC not cooling</option><option>Backflow test due</option><option>Something else</option></select></label>
+<label>Town<input></label><label>Details<textarea rows="3"></textarea></label>
+<button class="btn c" type="submit">Send request</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Motion Plumbing &amp; Heating LLC</b> · Passaic, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn c" href="tel:+19735639744">Call</a><a class="btn line" style="border-color:#fff" href="#quote">Book</a></div>
+<script>
+const A={heat:['No heat','Call now and we\'ll get someone out. Heating service is one of our core jobs.','Call now','tel:+19735639744'],
+frozen:['Frozen or burst pipe','Shut off the main water valve if you can, then call. 24-hour emergency service is available.','Call for emergency service','tel:+19735639744'],
+leak:['Leak or drip','Send a photo and the details, or call if water is spreading.','Book a visit','#quote'],
+ac:['AC not cooling','We service air conditioning too. Tell us what the unit is doing.','Book a visit','#quote'],
+backflow:['Backflow test due','We test backflow preventers. Send the address and when the test is due.','Schedule a test','#quote']};
+const L={heat:'No heat',frozen:'Frozen or burst pipe',leak:'Leak or drip',ac:'AC not cooling',backflow:'Backflow test due'};
+function show(k){const a=A[k];aT.textContent=a[0];aP.textContent=a[1];aB.textContent=a[2];aB.href=a[3];sel.value=L[k];document.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>show(b.dataset.k));show('heat');
+</script>
+</body></html>

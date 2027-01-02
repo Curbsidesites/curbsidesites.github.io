@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Byrne Electrical Contracting — Concept Preview</title>
+<meta name="description" content="Electrical repairs, panels, EV chargers and knob-and-tube replacement in Bloomfield, NJ and nearby towns. Concept preview.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0d0f;--panel:#1a1a1e;--amber:#ffb629;--warm:#fff4dc;--muted:#9a9aa2}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:#f2f2f4;background:var(--night);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Big Shoulders Display',system-ui,sans-serif;line-height:.92;letter-spacing:.005em;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#fff;color:#111;font-size:13px;text-align:center;padding:8px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:1120px;margin:0 auto}
+.brand{font-family:'Big Shoulders Display';font-weight:900;font-size:24px;text-decoration:none;text-transform:uppercase}.brand b{color:var(--amber)}
+.call{background:var(--amber);color:#111;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;font-size:15px}
+.hero{position:relative;overflow:hidden;background:#050506}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(255,182,41,.55),rgba(255,182,41,.08) 35%,transparent 60%);opacity:0;animation:on .2s steps(1) .6s forwards,flick 1s .6s}
+@keyframes on{to{opacity:1}}@keyframes flick{0%{opacity:.3}10%{opacity:0}20%{opacity:.8}30%{opacity:.1}45%{opacity:1}}
+.bulb{position:absolute;right:12%;top:0;width:min(26vw,220px)}
+.filament{stroke:#444;transition:stroke .2s;animation:fil .2s steps(1) .6s forwards}@keyframes fil{to{stroke:var(--amber)}}
+.hero .content{position:relative;padding:86px 22px 96px;max-width:1120px;margin:0 auto}
+.hero h1{font-size:clamp(58px,11vw,144px);font-weight:900;max-width:9ch}.hero h1 span{color:var(--amber)}
+.hero p{font-size:19px;max-width:520px;margin:18px 0 28px;color:#d5d5da}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:6px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.a{background:var(--amber);color:#111}.btn.line{border:2px solid #f2f2f4;color:#f2f2f4}
+.rating{margin-top:26px;font-weight:700}.rating span{color:var(--amber);letter-spacing:2px}
+@media (prefers-reduced-motion:reduce){.glow{animation:none;opacity:1}.filament{animation:none;stroke:var(--amber)}*{scroll-behavior:auto}}
+section{padding:88px 0}
+h2{font-size:clamp(40px,6vw,72px);font-weight:900;max-width:14ch}
+.lead{color:var(--muted);font-size:19px;max-width:580px;margin-top:14px}
+/* breaker panel */
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:start}
+.box{background:#2a2a30;border-radius:14px;padding:22px;border:3px solid #3a3a42}
+.box .label{font-size:12px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+.breakers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.brk{display:flex;align-items:center;gap:12px;background:#111114;border:2px solid #3a3a42;border-radius:8px;padding:12px;font:inherit;color:#f2f2f4;font-weight:600;cursor:pointer;text-align:left}
+.brk i{width:16px;height:30px;border-radius:3px;background:#555;position:relative;flex:none}
+.brk i::after{content:"";position:absolute;left:2px;right:2px;height:12px;top:2px;background:#ccc;border-radius:2px;transition:top .2s}
+.brk[aria-pressed=true]{border-color:var(--amber)}.brk[aria-pressed=true] i{background:var(--amber)}.brk[aria-pressed=true] i::after{top:16px}
+.out{background:var(--panel);border-radius:14px;padding:30px;border-left:6px solid var(--amber)}
+.out h3{font-size:40px;margin-bottom:10px;color:var(--amber)}.out ul{margin:10px 0 20px 18px;color:#d5d5da}
+.owner{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--warm);color:#1a1a1e;border-radius:16px;padding:36px}
+.owner .mono{width:110px;height:110px;border-radius:50%;background:#1a1a1e;color:var(--amber);display:grid;place-items:center;font-family:'Big Shoulders Display';font-weight:900;font-size:48px}
+.owner h2{font-size:clamp(32px,4.5vw,52px);max-width:none}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.towns span{border:1px solid #3a3a42;border-radius:999px;padding:6px 14px;font-size:15px}
+.quote .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#f2f2f4;color:#111;border-radius:12px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:700}
+input,select,textarea{width:100%;margin-top:5px;padding:13px;border:1.5px solid #cfcfd6;border-radius:8px;font:inherit;font-size:16px}
+.contact{margin-top:22px;font-weight:600;line-height:1.9}.contact a{text-decoration:none}
+footer{padding:34px 0;font-size:14px;color:var(--muted);border-top:1px solid #222}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:820px){.lab,.quote .grid,.owner{grid-template-columns:1fr}section{padding:64px 0}.bulb{opacity:.35;right:-6%}
+.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;padding:10px;background:#000;box-shadow:0 -6px 20px rgba(0,0,0,.5);z-index:30}.callbar a{flex:1;text-align:center}body{padding-bottom:74px}nav .call{display:none}}
+</style><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head><body>
+<div class="demo-bar">Concept preview made for Byrne Electrical Contracting by <a href="https://curbsidesites.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap"><img src="/assets/favicon.svg" alt="" width="16" height="16" style="width:16px;height:16px;vertical-align:-3px;margin-right:5px;border-radius:4px;display:inline-block">Curbside Sites</a>. This is not the official website, and nothing on this page is live.</div>
+<nav><a class="brand" href="#">Byrne <b>Electrical</b></a><a class="call" href="tel:+19732502224">(973) 250-2224</a></nav>
+<header class="hero"><div class="glow" aria-hidden="true"></div>
+<svg class="bulb" viewBox="0 0 100 200" aria-hidden="true"><line x1="50" y1="0" x2="50" y2="70" stroke="#333" stroke-width="3"/><rect x="40" y="68" width="20" height="18" fill="#555"/><path d="M50 86 C20 90 20 140 38 150 L62 150 C80 140 80 90 50 86Z" fill="rgba(255,255,255,.08)" stroke="#666" stroke-width="2"/><path class="filament" d="M42 140 L46 110 L50 125 L54 110 L58 140" fill="none" stroke-width="3"/></svg>
+<div class="content"><h1>Power, <span>handled.</span></h1><p>Repairs, panels, EV chargers, generators and knob-and-tube replacement for homes and businesses in Bloomfield and nearby towns.</p>
+<div class="btns"><a class="btn a" href="#quote">Request service</a><a class="btn line" href="tel:+19732502224">Call (973) 250-2224</a></div>
+<div class="rating"><span>★★★★★</span> 4.8 stars from 20 reviews</div></div></header>
+
+<section><div class="wrap"><h2>Flip a breaker</h2><p class="lead">Pick what you need and see what the job covers.</p>
+<div class="lab"><div class="box"><div class="label">Main panel</div><div class="breakers" role="group" aria-label="Services">
+<button class="brk" data-k="repair" aria-pressed="true"><i></i>Repairs</button>
+<button class="brk" data-k="panel" aria-pressed="false"><i></i>Panels &amp; fixtures</button>
+<button class="brk" data-k="kt" aria-pressed="false"><i></i>Knob &amp; tube</button>
+<button class="brk" data-k="ev" aria-pressed="false"><i></i>EV &amp; generators</button>
+<button class="brk" data-k="insp" aria-pressed="false"><i></i>Inspections</button>
+<button class="brk" data-k="comm" aria-pressed="false"><i></i>Commercial</button>
+</div></div><div class="out" aria-live="polite"><h3 id="oT"></h3><ul id="oL"></ul><a class="btn a" href="#quote">Request this</a></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="owner"><div class="mono" aria-hidden="true">PB</div><div><h2>Meet Paul Byrne</h2><p style="margin-top:10px;font-size:18px">Owner &amp; operator, with over 33 years in electrical contracting. Emergency service available after hours.</p></div></div>
+<div class="towns" aria-label="Areas served"><span>Bloomfield</span><span>Cedar Grove</span><span>Montclair</span><span>Glen Ridge</span><span>Clifton</span><span>Essex Fells</span><span>Passaic</span><span>Union</span><span>+ surrounding areas</span></div></div></section>
+
+<section class="quote" id="quote" style="background:#121215"><div class="wrap grid"><div><h2>Request service</h2><p class="lead">Tell us what's going on. For an emergency, call.</p>
+<p class="contact">📞 <a href="tel:+19732502224">(973) 250-2224</a> · Mobile <a href="tel:+18622024459">(862) 202-4459</a><br>✉️ <a href="mailto:pbelectric@optonline.net">pbelectric@optonline.net</a><br>📍 Bloomfield, NJ</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this would send the request to you';">
+<label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label>
+<label>Service<select id="sel"><option>Repairs</option><option>Panels &amp; fixtures</option><option>Knob &amp; tube</option><option>EV &amp; generators</option><option>Inspections</option><option>Commercial</option></select></label>
+<label>Town<input></label><label>Details<textarea rows="3"></textarea></label>
+<button class="btn a" type="submit">Send request</button></form></div></section>
+
+<footer><div class="wrap"><span><b>Byrne Electrical Contracting Inc.</b> · Bloomfield, NJ</span><span>Concept preview by Curbside Sites. Not the official site.</span></div></footer>
+<div class="callbar"><a class="btn a" href="tel:+19732502224">Call</a><a class="btn line" href="#quote">Estimate</a></div>
+<script>
+const S={repair:['Repairs',['Circuit breaker repair','Wiring repair','Emergency electrical service']],panel:['Panels & fixtures',['Electrical panel installation','Light fixture installation','Home electrical installations']],kt:['Knob & tube',['Knob and tube replacement','Wiring installation']],ev:['EV & generators',['Electric car charger installation','Generator installation','Outdoor lighting installation']],insp:['Inspections',['Electrical inspections']],comm:['Commercial',['Commercial wiring']]};
+function show(k){oT.textContent=S[k][0];oL.innerHTML=S[k][1].map(x=>'<li>'+x+'</li>').join('');sel.value=S[k][0];document.querySelectorAll('.brk').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+document.querySelectorAll('.brk').forEach(b=>b.onclick=()=>show(b.dataset.k));show('repair');
+</script>
+</body></html>
